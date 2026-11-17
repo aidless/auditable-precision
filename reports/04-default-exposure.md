@@ -55,3 +55,27 @@ python3 exactness-audit/scanner/exposure.py --search --max-pages 10   # ~2.5 min
 python3 exactness-audit/scanner/exposure.py --fetch                    # ~40 min，sha 去重续跑
 python3 exactness-audit/scanner/exposure.py --judge
 ```
+
+## 7. 追加：归因层（2026-11-17 二轮分析）
+
+把「静默吃默认」的调用按**名字来自哪个实现**归因（import 实测：强 `from X import mcnemar` > 弱 `import statsmodels`；`def mcnemar(` 开头的按自写实现计）：
+
+**mcnemar DEFAULT 407 条的归因**：
+
+| 归因 | 条数 | 占 407 | 走向 |
+|---|---|---|---|
+| 自写实现 `def mcnemar(` | 316 | 77.6% | 其中 271 条按 docstring/代码段判定为**自己写了精确版**、35 条 χ² 版、10 条不明、91 条源码缺（fetch 截断） |
+| 无法归因 | 87 | 21.4% | 文件里无 mlxtend/statsmodels import 痕迹 |
+| statsmodels（默认=精确） | 2 | 0.5% | 精确 |
+| mlxtend（默认=Yates χ²） | 2 | 0.5% | **χ² 路径** |
+
+**wilcoxon DEFAULT 505 条**：scipy 明确/弱引用 403（79.8%，走 auto 正态近似）、自写 99、不明 3。
+
+**这个归因改写了第 4 节的结论强度**：
+
+1. 「85.3% 静默吃默认」里，**绝大多数（77.6%）根本不是在调库**——他们自己手写 `def mcnemar(`，而且抽样看 docstring，多数人手写的是精确版（271/316 有 exact/binom 痕迹）。也就是说：**API 名字误导的风险敞口（mlxtend 默认 χ²）实测只有 2 条调用**。
+2. 真正暴露在渐近近似下的是 **wilcoxon：403/884（45.6%）的公开调用静默走 scipy auto 正态近似**——这部分是实打实的「别人写的库替你选了近似」。
+3. 自写 χ² 版 mcnemar 有 35 条——这不是「被 API 默认误导」，是**作者主动选了 χ² 路径**（或抄了某处错误模板）。误导来源不同，但错误率后果相同（42.3% 配置超标）。
+4. 修正后的叙述：**「名字带 exact 的 API 默认不精确」是真实存在的设计缺陷（42.3% 理论超标 + 2 条 mlxtend 直接暴露 + 35 条主动 χ²），而「实践中人们不知道自己在用什么」的主要受害者是 wilcoxon（45.6% 静默近似）**。论文若引用本普查，应引用分层归因，不是 85.3% 这个总数。
+
+归因方法局限：只看文件级 import（一个文件可能 import 了 mlxtend 却在别处 statsmodels），弱引用归因在多库共存文件里可能错；`def mcnemar(` 重名遮蔽判定是文件级的，同名不同类会误归。

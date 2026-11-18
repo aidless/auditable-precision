@@ -6,7 +6,7 @@
   "files": [
     {
       "path": "README.md",
-      "sha256": "1e69f459260f31ac4a62beead2b98e1a0aa1d72f17514c6dcd0daa195d84970f",
+      "sha256": "ad73ddccb7d2fe5d60299ab3d3fd3f992105df3b843a253b88084b2921c979d5",
       "bytes": 4914
     },
     {
@@ -242,7 +242,7 @@
     {
       "path": "paper/main.tex",
       "sha256": "7136578cec211b09c553b3644f7ff3bcddb57e51a051047612c05cf704701ba4",
-      "bytes": 18365
+      "bytes": 18684
     },
     {
       "path": "paper/tmlr.bst",

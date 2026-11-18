@@ -23,8 +23,8 @@
         "[CAPTION-PAIRED] caption_claim 已与稿件 label tab:wilcoxon 自己的 \\caption{} 对上"
       ],
       "covered_lines": [
-        "L159",
-        "L174",
+        "L160",
+        "L175",
         "L44"
       ]
     },
@@ -37,7 +37,7 @@
         "[CAPTION-PAIRED] caption_claim 已与稿件 label tab:attrib 自己的 \\caption{} 对上"
       ],
       "covered_lines": [
-        "L211",
+        "L212",
         "L51"
       ]
     }

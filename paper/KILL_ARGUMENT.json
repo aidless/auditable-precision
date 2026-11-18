@@ -1,0 +1,38 @@
+{
+  "audit_skill": "kill-argument",
+  "paper": "exactness-audit",
+  "verdict": "DEFENDED",
+  "reason_code": "attack_misquotes_paper_strawman",
+  "summary": "The attack claims the paper calls scipy method='auto' an approximating default and the 402 calls 'the population exposed to invisible approximation'. The paper states the opposite (auto selects exact for n<=50 without ties) in five places; the cited anchors contain no 'approximates' claim. Strawman; no change required.",
+  "generated_at": "2026-11-18T11:54:52Z",
+  "reviewer_channel": "fresh zero-context local subagent (no external model credential; aris-kill-argument codex MCP backend not configured on this host)",
+  "audited_input_hashes": {
+    "main.tex@audited": "6b2660dca26627765c2ba42f0919aa180193f6cda6d28d0b854f482560690a04",
+    "KILL_ARGUMENT_attack.md": "f0c0448cd7facb39589c1b65267aef1e4e0babdaf87e9198de25ffd078bc2da5"
+  },
+  "details": {
+    "attack_word_count": 198,
+    "decomposed_points": [
+      {
+        "id": "P_1",
+        "label": "scipy auto is exact on small samples, reversing the core contrast",
+        "attack_claim": "The paper calls method='auto' an approximating default and the 402 calls 'the population actually exposed to invisible approximation'; auto is exact for n<=50 without ties, so the contrast collapses.",
+        "verdict": "answered_by_current_text_strawman",
+        "evidence": "main.tex:54-56, 95-96, 224-225, 395-396, 444-447 all state auto selects the exact test for short samples without ties and that the call site cannot reveal which path ran. The memo's cited lines 53-54 and 388-389 contain no 'approximates' claim, and the phrase 'population actually exposed to invisible approximation' is absent from the manuscript. The paper's claim is a visibility/affordance contrast (string vs boolean default), which survives.",
+        "severity": "critical_as_framed",
+        "fix": "None; attack misquotes the paper."
+      },
+      {
+        "id": "P_2",
+        "label": "0.8% McNemar residue after writing off 21% as unattributable",
+        "attack_claim": "The 0.8% figure is computed after 87 of 407 defaults (21%) were written off as unattributable, a residue an order of magnitude larger than the effect it dismisses.",
+        "verdict": "answered_by_current_text",
+        "evidence": "The 87 unattributable calls are disclosed in Limitations (main.tex:449-450), and tab:census C1 row reports naive 85.3% and attributed 0.8% side by side, so the write-off and its effect are both visible to the reader.",
+        "severity": "minor",
+        "fix": "None; disclosure already present."
+      }
+    ],
+    "counts": {"answered_by_current_text_strawman": 1, "answered_by_current_text": 1, "still_unresolved": 0},
+    "net_assessment": "The attack refutes a sentence the manuscript does not print. The paper already documents that auto is exact for short tie-free samples and frames its result as call-site invisibility, not silent approximation. No factual error; no change to paper, gates, or bundle."
+  }
+}

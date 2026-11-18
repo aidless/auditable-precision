@@ -7,7 +7,7 @@
     {
       "path": "README.md",
       "bytes": 4914,
-      "sha256": "ad73ddccb7d2fe5d60299ab3d3fd3f992105df3b843a253b88084b2921c979d5"
+      "sha256": "a6c2117e1e2f1edd9294d6006ee0e01c07628840914ea0a41f34ff8307282cb9"
     },
     {
       "path": "data/callsites/attribution.json",
@@ -110,14 +110,24 @@
       "sha256": "bc0b3b0dfae11af2081abdfcced15b0d7edd0acd43b6698091bb35c9d9e3688e"
     },
     {
+      "path": "paper/KILL_ARGUMENT.json",
+      "sha256": "6afb6728fc103823ea9d8b753958dfe3727a272a29fe850c8cb0eb8b530216f8",
+      "bytes": 3032
+    },
+    {
+      "path": "paper/KILL_ARGUMENT.md",
+      "sha256": "e79f6694413e4c7e07e0a4e1f53e3e1c8b112cb6d5503ae95705bacb980a76df",
+      "bytes": 3919
+    },
+    {
       "path": "paper/audit_numbers.py",
       "bytes": 8992,
       "sha256": "920fcaf30a5e563d16d1e0d78457f5f60764a4573c359e21ef24bb22b4e1daf5"
     },
     {
       "path": "paper/evidence/figure_trace_manifest_exactness.json",
-      "bytes": 4261,
-      "sha256": "7af5ec3e0ec36f763071830bea7f7b9825ef5e2fd80aaf0867bd3e817f10c181"
+      "bytes": 4325,
+      "sha256": "2b67228cf17b073c3ae61ecc1529eb9e4d7ed67e90c52b620a52adb8217d9e2e"
     },
     {
       "path": "paper/evidence/gate1_final.json",
@@ -132,22 +142,22 @@
     {
       "path": "paper/evidence/gate2_final.json",
       "bytes": 5985,
-      "sha256": "b7cc64683cbf1211d5d4fd8c6e2802e48c4b6f37ae56afed1ffe17072da7b669"
+      "sha256": "800e63838d635a4e9173072d295897c551d63134c7ba896cd76e59b3cc1b7743"
     },
     {
       "path": "paper/evidence/gate2_provenance.json",
       "bytes": 5985,
-      "sha256": "8417616f0e81fb5259e1baa19bdbd3ddab180e29981aa4498f1cd74e0327c955"
+      "sha256": "34846e0688012a4583392f2039c5d89a57037ed11a422069c4bd0c41a18dcd87"
     },
     {
       "path": "paper/evidence/gate3_figures.json",
-      "bytes": 3007,
-      "sha256": "4207d568150b4e1829910c19888df159069fd43daed0c1f9cd0445f9841fc7af"
+      "bytes": 3947,
+      "sha256": "7d88bd0f5a0843cce4015c107abb8a04e2150a13b6a8dfce2afa129c0cd9a2c2"
     },
     {
       "path": "paper/evidence/gate3_final.json",
-      "bytes": 3887,
-      "sha256": "7ececddcf6d6bae3c0ed4d0d278c34fcc2fa23312be9ee9da3f9a125be85d94b"
+      "bytes": 3947,
+      "sha256": "7135b9d6cc9ad7787e1e29a30df5b6ebd3782aab449b65587b459ffac865aab1"
     },
     {
       "path": "paper/evidence/integrity_declaration_exactness.json",
@@ -241,8 +251,8 @@
     },
     {
       "path": "paper/main.tex",
-      "bytes": 23905,
-      "sha256": "41087bc28a981f04a9c48b03e1d8f8f5a012214e4d292b428561e6048bfd3872"
+      "bytes": 24785,
+      "sha256": "6b2660dca26627765c2ba42f0919aa180193f6cda6d28d0b854f482560690a04"
     },
     {
       "path": "paper/tmlr.bst",

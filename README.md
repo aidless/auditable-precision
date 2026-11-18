@@ -85,7 +85,7 @@ python3 scripts/research_failure_mode_gate.py \
   --root . --json-out /tmp/g1.json
 ```
 
-`paper/evidence/artifact_manifest.json` records the SHA-256 of all 70
+`paper/evidence/artifact_manifest.json` records the SHA-256 of all 72
 self-generated files. Third-party downloads (full texts, vendored repository
 sources) are excluded; their id lists and derived summaries are included.
 

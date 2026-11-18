@@ -1,0 +1,125 @@
+{
+ "h0": {
+  "n_configs": 20540,
+  "alpha": 0.05,
+  "over": {
+   "exact": 0,
+   "yates": 40,
+   "raw": 8687
+  },
+  "pooled": {
+   "weight": 20540.0,
+   "exact": 0.018733402319510782,
+   "yates": 0.010734690181066858,
+   "raw": 0.04718037637071763
+  },
+  "worst_raw": {
+   "n": 4,
+   "r1": 2,
+   "c1": 2,
+   "exact": 0.0,
+   "yates": 0.0,
+   "raw": 0.33333333333333337
+  },
+  "n_raw_over": 8687,
+  "share_raw_over": 0.4229
+ },
+ "wilcoxon": {
+  "pooled": {
+   "exact": 0.024474918093345448,
+   "approx": 0.04896214640857388,
+   "approx_cc": 0.0474241900997176
+  },
+  "max_flip_mass": 0.0625,
+  "max_flip_n": 5,
+  "flip_outcomes": 1296,
+  "toward": 1296,
+  "away": 0,
+  "worst": {
+   "n": 5,
+   "w": 0,
+   "mass": 0.03125,
+   "p_exact": 0.0625,
+   "p_approx": 0.043114446783075355,
+   "toward_reject": true
+  },
+  "per_n_5": {
+   "n": 5,
+   "exact": 0.0,
+   "approx": 0.0625,
+   "approx_cc": 0.0
+  }
+ },
+ "mcnemar_grid": {
+  "tables": 3320,
+  "flip_yates": 6,
+  "flip_raw": 74,
+  "share_yates": 0.0018,
+  "share_raw": 0.0223
+ },
+ "exposure": {
+  "mcnemar": {
+   "calls": 477,
+   "explicit": 70,
+   "default": 407,
+   "default_share": 0.8532,
+   "attribution": {
+    "own_def": 316,
+    "unknown": 87,
+    "statsmodels": 2,
+    "mlxtend": 2
+   },
+   "own_def_exact_hint": 279,
+   "own_def_no_hint": 37
+  },
+  "wilcoxon": {
+   "calls": 884,
+   "explicit": 379,
+   "default": 505,
+   "default_share": 0.5713,
+   "attribution": {
+    "scipy": 372,
+    "own_def": 99,
+    "statsmodels": 30,
+    "unknown": 4
+   },
+   "own_def_exact_hint": 79,
+   "own_def_no_hint": 20,
+   "library": 402,
+   "library_share": 0.4548
+  },
+  "fisher_exact": {
+   "calls": 582,
+   "explicit": 0,
+   "default": 582,
+   "default_share": 1.0,
+   "attribution": {
+    "scipy": 326,
+    "own_def": 212,
+    "unknown": 9,
+    "statsmodels": 34,
+    "mlxtend": 1
+   },
+   "own_def_exact_hint": 212,
+   "own_def_no_hint": 0
+  }
+ },
+ "lit": {
+  "n_papers": 2000,
+  "n_errors": 55,
+  "n_papers_with_hit": 221,
+  "chi2_n": 43,
+  "chi2_papers": 16,
+  "chi2_within": 35,
+  "chi2_flip": 1,
+  "chi2_median_absdiff": 0.00033448903252172174,
+  "pon_n": 417,
+  "pon_papers": 209,
+  "pon_explicit": 144,
+  "pon_sig_n": 167,
+  "pon_sig_papers": 107,
+  "flip_pmcid": "PMC13202937",
+  "flip_reported_p": 0.001,
+  "flip_asym_p": 0.14444
+ }
+}

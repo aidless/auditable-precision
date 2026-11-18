@@ -1,0 +1,8 @@
+{
+ "scipy_version": "1.18.1",
+ "wilcoxon": "(x, y=None, zero_method='wilcox', correction=False, alternative='two-sided', method='auto', *, axis=0, nan_policy='propagate', keepdims=False)",
+ "statsmodels_version": "0.15.0",
+ "sm_mcnemar": "(table, exact=True, correction=True)",
+ "mlxtend_version": "0.25.0",
+ "ml_mcnemar": "(ary, corrected=True, exact=False)"
+}

@@ -1,0 +1,17 @@
+{
+ "script": "scanner/wilcoxon_h0.py",
+ "args": [
+  "--maxn",
+  "30"
+ ],
+ "alpha": 0.05,
+ "n_range": [
+  4,
+  30
+ ],
+ "paths": [
+  "exact (DP over rank sums)",
+  "normal approximation"
+ ],
+ "zero_method": "wilcox"
+}

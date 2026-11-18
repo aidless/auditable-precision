@@ -1,0 +1,1002 @@
+[
+ {
+  "pmcid": "11417414",
+  "caption": "Comparison of duration between APD episodes before and after intervention (n = 37)",
+  "row_label": "&lt; 28 days",
+  "pre": 13,
+  "post": 3,
+  "n": 37,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11417414",
+  "caption": "Comparison of duration between APD episodes before and after intervention (n = 37)",
+  "row_label": "&gt; 28 days",
+  "pre": 24,
+  "post": 34,
+  "n": 37,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11457962",
+  "caption": "Bivariate analysis of the orthodontic treatment plan before and after CBCT information (n=159).",
+  "row_label": "Before and after CBCT",
+  "pre": 97,
+  "post": 62,
+  "n": 159,
+  "p_reported": 0.01,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11457962",
+  "caption": "Bivariate analysis of the orthodontic treatment plan before and after CBCT information (n=159).",
+  "row_label": "Before and after CBCT",
+  "pre": 105,
+  "post": 54,
+  "n": 159,
+  "p_reported": 0.001,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11457962",
+  "caption": "Bivariate analysis of the orthodontic treatment plan before and after CBCT information (n=159).",
+  "row_label": "Before and after CBCT",
+  "pre": 118,
+  "post": 41,
+  "n": 159,
+  "p_reported": 0.001,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11457962",
+  "caption": "Bivariate analysis of the orthodontic treatment plan before and after CBCT information (n=159).",
+  "row_label": "Before and after CBCT",
+  "pre": 125,
+  "post": 34,
+  "n": 159,
+  "p_reported": 0.001,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11457962",
+  "caption": "Bivariate analysis of the orthodontic treatment plan before and after CBCT information (n=159).",
+  "row_label": "Before and after CBCT",
+  "pre": 149,
+  "post": 10,
+  "n": 159,
+  "p_reported": 0.001,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11457962",
+  "caption": "Bivariate analysis of the orthodontic treatment plan before and after CBCT information (n=159).",
+  "row_label": "Before and after CBCT",
+  "pre": 111,
+  "post": 48,
+  "n": 159,
+  "p_reported": 0.001,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11878569",
+  "caption": "",
+  "row_label": "Heartburn",
+  "pre": 3,
+  "post": 10,
+  "n": 58,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11878569",
+  "caption": "",
+  "row_label": "Vomiting",
+  "pre": 7,
+  "post": 6,
+  "n": 58,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11878569",
+  "caption": "",
+  "row_label": "Abdominal pain",
+  "pre": 5,
+  "post": 5,
+  "n": 58,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11878569",
+  "caption": "",
+  "row_label": "PPI only",
+  "pre": 20,
+  "post": 15,
+  "n": 58,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11878569",
+  "caption": "",
+  "row_label": "TS only",
+  "pre": 2,
+  "post": 3,
+  "n": 58,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11878569",
+  "caption": "",
+  "row_label": "PPI + TS",
+  "pre": 30,
+  "post": 12,
+  "n": 58,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11878569",
+  "caption": "",
+  "row_label": "Dupilumab",
+  "pre": 4,
+  "post": 5,
+  "n": 58,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11898083",
+  "caption": "",
+  "row_label": "Good knowledge",
+  "pre": 139,
+  "post": 3,
+  "n": 363,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11898083",
+  "caption": "",
+  "row_label": "Good practice",
+  "pre": 126,
+  "post": 0,
+  "n": 363,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11945599",
+  "caption": "",
+  "row_label": "4A program",
+  "pre": 42,
+  "post": 4,
+  "n": 52,
+  "p_reported": 0.527,
+  "p_lt": false
+ },
+ {
+  "pmcid": "11945599",
+  "caption": "",
+  "row_label": "Human expert",
+  "pre": 48,
+  "post": 0,
+  "n": 52,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12306911",
+  "caption": "McNemar exact test showing the effect of the intervention on substance use at 24 weeks and 48 weeks follow-up (n=37 a ).",
+  "row_label": "No",
+  "pre": 33,
+  "post": 0,
+  "n": 37,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12306911",
+  "caption": "McNemar exact test showing the effect of the intervention on substance use at 24 weeks and 48 weeks follow-up (n=37 a ).",
+  "row_label": "Yes",
+  "pre": 2,
+  "post": 2,
+  "n": 37,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12377240",
+  "caption": "Symptom Trajectories in the Baseline-ADHD Subgroup (n=106)",
+  "row_label": "Nasal Obstruction",
+  "pre": 106,
+  "post": 11,
+  "n": 106,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12377240",
+  "caption": "Symptom Trajectories in the Baseline-ADHD Subgroup (n=106)",
+  "row_label": "Sleep-disordered breathing",
+  "pre": 95,
+  "post": 6,
+  "n": 106,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12377240",
+  "caption": "Symptom Trajectories in the Baseline-ADHD Subgroup (n=106)",
+  "row_label": "ADHD-type behavior",
+  "pre": 106,
+  "post": 55,
+  "n": 106,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12490711",
+  "caption": "Diagnostic Performance of Breast Ultrasound Compared to Cytohistopathology (n = 125)",
+  "row_label": "Malignant (Positive) (n = 61)",
+  "pre": 59,
+  "post": 2,
+  "n": 125,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12490711",
+  "caption": "Diagnostic Performance of Breast Ultrasound Compared to Cytohistopathology (n = 125)",
+  "row_label": "Benign (Negative) (n = 64)",
+  "pre": 5,
+  "post": 59,
+  "n": 125,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12613546",
+  "caption": "",
+  "row_label": "Fruits \u2264 2",
+  "pre": 45,
+  "post": 1,
+  "n": 45,
+  "p_reported": 0.2,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12613546",
+  "caption": "",
+  "row_label": "Vegetables \u2264 2",
+  "pre": 33,
+  "post": 1,
+  "n": 45,
+  "p_reported": 0.2,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12613546",
+  "caption": "",
+  "row_label": "Vegetables \u2265 2",
+  "pre": 12,
+  "post": 44,
+  "n": 45,
+  "p_reported": 0.8,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12613546",
+  "caption": "",
+  "row_label": "Grains \u2264 2",
+  "pre": 40,
+  "post": 4,
+  "n": 45,
+  "p_reported": 0.9,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12613546",
+  "caption": "",
+  "row_label": "Grains \u2265 2",
+  "pre": 5,
+  "post": 41,
+  "n": 45,
+  "p_reported": 0.1,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12613546",
+  "caption": "",
+  "row_label": "Protein \u2264 2",
+  "pre": 41,
+  "post": 1,
+  "n": 45,
+  "p_reported": 0.2,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12613546",
+  "caption": "",
+  "row_label": "Protein \u2265 2",
+  "pre": 4,
+  "post": 44,
+  "n": 45,
+  "p_reported": 0.8,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12613546",
+  "caption": "",
+  "row_label": "Dairy \u2265 2",
+  "pre": 9,
+  "post": 45,
+  "n": 45,
+  "p_reported": 0.0,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12613546",
+  "caption": "",
+  "row_label": "Red light \u2265 2",
+  "pre": 19,
+  "post": 45,
+  "n": 45,
+  "p_reported": 0.0,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12613546",
+  "caption": "",
+  "row_label": "Yellow light \u2264 2",
+  "pre": 26,
+  "post": 2,
+  "n": 45,
+  "p_reported": 0.4,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12613546",
+  "caption": "",
+  "row_label": "Yellow light \u2265 2",
+  "pre": 19,
+  "post": 43,
+  "n": 45,
+  "p_reported": 0.6,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12613546",
+  "caption": "",
+  "row_label": "Green light \u2265 2",
+  "pre": 12,
+  "post": 45,
+  "n": 45,
+  "p_reported": 0.0,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12828310",
+  "caption": "",
+  "row_label": "Total score, mean (SD)",
+  "pre": 25,
+  "post": 26,
+  "n": 258,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12974616",
+  "caption": "Self-rated competencies before and after the yellow wave initiative (n = 48) * .",
+  "row_label": "Presentation skills",
+  "pre": 10,
+  "post": 41,
+  "n": 48,
+  "p_reported": 0.6,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12974616",
+  "caption": "Self-rated competencies before and after the yellow wave initiative (n = 48) * .",
+  "row_label": "Research capabilities",
+  "pre": 12,
+  "post": 38,
+  "n": 48,
+  "p_reported": 0.2,
+  "p_lt": false
+ },
+ {
+  "pmcid": "12974616",
+  "caption": "Self-rated competencies before and after the yellow wave initiative (n = 48) * .",
+  "row_label": "Academic writing",
+  "pre": 10,
+  "post": 40,
+  "n": 48,
+  "p_reported": 0.5,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13108824",
+  "caption": "",
+  "row_label": "Adherent",
+  "pre": 89,
+  "post": 84,
+  "n": 140,
+  "p_reported": 0.166,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13108824",
+  "caption": "",
+  "row_label": "Nonadherent",
+  "pre": 51,
+  "post": 56,
+  "n": 140,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13164718",
+  "caption": "",
+  "row_label": "Low intake",
+  "pre": 79,
+  "post": 78,
+  "n": 88,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13164718",
+  "caption": "",
+  "row_label": "Regular (high) intake",
+  "pre": 9,
+  "post": 10,
+  "n": 88,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13200218",
+  "caption": "Blood pressure and blood sugar screening coverage and missed opportunity prevalence, Nigeria DHS 2023\u20132024",
+  "row_label": "Blood sugar screened, %",
+  "pre": 18,
+  "post": 19,
+  "n": 39,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13200218",
+  "caption": "Blood pressure and blood sugar screening coverage and missed opportunity prevalence, Nigeria DHS 2023\u20132024",
+  "row_label": "Absolute difference (percentage points)",
+  "pre": 33,
+  "post": 15,
+  "n": 39,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13200218",
+  "caption": "Blood pressure and blood sugar screening coverage and missed opportunity prevalence, Nigeria DHS 2023\u20132024",
+  "row_label": "Valid cases (DK excluded)",
+  "pre": 38,
+  "post": 11,
+  "n": 39,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13282546",
+  "caption": "",
+  "row_label": "No",
+  "pre": 3162,
+  "post": 3146,
+  "n": 3590,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13282546",
+  "caption": "",
+  "row_label": "Yes",
+  "pre": 428,
+  "post": 444,
+  "n": 3590,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13282546",
+  "caption": "",
+  "row_label": "No",
+  "pre": 3370,
+  "post": 3445,
+  "n": 3590,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13282546",
+  "caption": "",
+  "row_label": "Yes",
+  "pre": 220,
+  "post": 145,
+  "n": 3590,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13282546",
+  "caption": "",
+  "row_label": "No",
+  "pre": 2967,
+  "post": 3016,
+  "n": 3590,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13282546",
+  "caption": "",
+  "row_label": "Yes",
+  "pre": 623,
+  "post": 574,
+  "n": 3590,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13308744",
+  "caption": "",
+  "row_label": "Vitamin B12",
+  "pre": 312,
+  "post": 297,
+  "n": 376,
+  "p_reported": 0.001,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13308744",
+  "caption": "",
+  "row_label": "B12 deficient, n (%)",
+  "pre": 31,
+  "post": 46,
+  "n": 376,
+  "p_reported": 0.0499,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13357704",
+  "caption": "",
+  "row_label": "Q2",
+  "pre": 4,
+  "post": 5,
+  "n": 6,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13357704",
+  "caption": "",
+  "row_label": "Q4",
+  "pre": 3,
+  "post": 4,
+  "n": 6,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13357704",
+  "caption": "",
+  "row_label": "Q6",
+  "pre": 4,
+  "post": 4,
+  "n": 6,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13357704",
+  "caption": "",
+  "row_label": "Q8",
+  "pre": 4,
+  "post": 4,
+  "n": 6,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13357704",
+  "caption": "",
+  "row_label": "Q10",
+  "pre": 5,
+  "post": 5,
+  "n": 6,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13359660",
+  "caption": "",
+  "row_label": "LightGBM vs. GA Hybrid ( w \u2605 = 0.5024 )",
+  "pre": 2,
+  "post": 0,
+  "n": 347,
+  "p_reported": 0.1213,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13393406",
+  "caption": "",
+  "row_label": "Poor sleep quality",
+  "pre": 51,
+  "post": 32,
+  "n": 77,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13393406",
+  "caption": "",
+  "row_label": "Endovenous ablation + M\u00fcller",
+  "pre": 42,
+  "post": 25,
+  "n": 77,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13393406",
+  "caption": "",
+  "row_label": "Endovenous ablation",
+  "pre": 9,
+  "post": 7,
+  "n": 77,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13447469",
+  "caption": "",
+  "row_label": "Age, years, median (IQR)",
+  "pre": 5,
+  "post": 6,
+  "n": 34,
+  "p_reported": 0.307,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13447469",
+  "caption": "",
+  "row_label": "Male sex, n (%)",
+  "pre": 17,
+  "post": 21,
+  "n": 34,
+  "p_reported": 0.424,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13465265",
+  "caption": "",
+  "row_label": "Fibresolve v2",
+  "pre": 57,
+  "post": 84,
+  "n": 137,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13465265",
+  "caption": "",
+  "row_label": "Fibresolve v1",
+  "pre": 55,
+  "post": 82,
+  "n": 137,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13465265",
+  "caption": "",
+  "row_label": "Fibresolve v2",
+  "pre": 56,
+  "post": 87,
+  "n": 124,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13465265",
+  "caption": "",
+  "row_label": "Fibresolve v1",
+  "pre": 53,
+  "post": 85,
+  "n": 124,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13465265",
+  "caption": "",
+  "row_label": "Fibresolve v2",
+  "pre": 44,
+  "post": 88,
+  "n": 300,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13465265",
+  "caption": "",
+  "row_label": "Fibresolve v1",
+  "pre": 41,
+  "post": 86,
+  "n": 300,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13609237",
+  "caption": "",
+  "row_label": "Cefiderocol S or I/colistin-R, n",
+  "pre": 54,
+  "post": 67,
+  "n": 83,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13609237",
+  "caption": "",
+  "row_label": "Cefiderocol-R/colistin-S, n",
+  "pre": 12,
+  "post": 21,
+  "n": 83,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13609237",
+  "caption": "",
+  "row_label": "Cefiderocol-R/colistin-R, n",
+  "pre": 17,
+  "post": 19,
+  "n": 83,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13609237",
+  "caption": "",
+  "row_label": "Observed (raw) agreement",
+  "pre": 47,
+  "post": 58,
+  "n": 83,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13609237",
+  "caption": "",
+  "row_label": "McNemar \u03c7 2 (continuity-corrected), p",
+  "pre": 25,
+  "post": 23,
+  "n": 83,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13609237",
+  "caption": "",
+  "row_label": "Conditional in vitro susceptibility to cefiderocol, n/N (%) [95% CI]",
+  "pre": 54,
+  "post": 67,
+  "n": 83,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13609237",
+  "caption": "",
+  "row_label": "Incremental diagnostic yield",
+  "pre": 1,
+  "post": 1,
+  "n": 83,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13620432",
+  "caption": "",
+  "row_label": "Indication inappropriateness (n=51)",
+  "pre": 31,
+  "post": 50,
+  "n": 51,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13620432",
+  "caption": "",
+  "row_label": "Dosage inappropriateness (n=11)",
+  "pre": 5,
+  "post": 11,
+  "n": 51,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13620432",
+  "caption": "",
+  "row_label": "Therapeutic duplication (n=5)",
+  "pre": 1,
+  "post": 5,
+  "n": 51,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13623200",
+  "caption": "Endoscopic findings and urease test results before and after PEG (N=42).",
+  "row_label": "Esophagitis",
+  "pre": 24,
+  "post": 2,
+  "n": 42,
+  "p_reported": 0.001,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13623200",
+  "caption": "Endoscopic findings and urease test results before and after PEG (N=42).",
+  "row_label": "Gastritis",
+  "pre": 22,
+  "post": 4,
+  "n": 42,
+  "p_reported": 0.001,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13623200",
+  "caption": "Endoscopic findings and urease test results before and after PEG (N=42).",
+  "row_label": "Positive Urease Test",
+  "pre": 10,
+  "post": 5,
+  "n": 42,
+  "p_reported": 0.154,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13639421",
+  "caption": "",
+  "row_label": "Base correct",
+  "pre": 5,
+  "post": 7,
+  "n": 42,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13639421",
+  "caption": "",
+  "row_label": "Base incorrect",
+  "pre": 1,
+  "post": 29,
+  "n": 42,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13671684",
+  "caption": "Comparison of device preference, usability, and workload between InteractiSense and the Xbox controller (n=15).",
+  "row_label": "Preference, n (%)",
+  "pre": 10,
+  "post": 5,
+  "n": 15,
+  "p_reported": 0.3,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13711901",
+  "caption": "",
+  "row_label": "Yes",
+  "pre": 195,
+  "post": 210,
+  "n": 458,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13711901",
+  "caption": "",
+  "row_label": "No",
+  "pre": 34,
+  "post": 19,
+  "n": 458,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13711901",
+  "caption": "",
+  "row_label": "Yes",
+  "pre": 195,
+  "post": 210,
+  "n": 458,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13711901",
+  "caption": "",
+  "row_label": "No",
+  "pre": 34,
+  "post": 19,
+  "n": 458,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13711901",
+  "caption": "",
+  "row_label": "Yes",
+  "pre": 189,
+  "post": 204,
+  "n": 458,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13711901",
+  "caption": "",
+  "row_label": "No",
+  "pre": 40,
+  "post": 25,
+  "n": 458,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13711901",
+  "caption": "",
+  "row_label": "Yes",
+  "pre": 193,
+  "post": 209,
+  "n": 458,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13711901",
+  "caption": "",
+  "row_label": "No",
+  "pre": 36,
+  "post": 20,
+  "n": 458,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13711901",
+  "caption": "",
+  "row_label": "Yes",
+  "pre": 200,
+  "post": 216,
+  "n": 458,
+  "p_reported": null,
+  "p_lt": false
+ },
+ {
+  "pmcid": "13711901",
+  "caption": "",
+  "row_label": "No",
+  "pre": 29,
+  "post": 13,
+  "n": 458,
+  "p_reported": null,
+  "p_lt": false
+ }
+]

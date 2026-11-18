@@ -1,0 +1,50 @@
+[
+ {
+  "b": 10,
+  "c": 0,
+  "snippet": "Post hoc analysis (McNemar test with Bonferroni correction, adjusted \u03b1 = 0.017) confirmed that Cases 1, 4, and 7 were significantly more difficult to diagnose compared to Case 16 (b = 10, c = 0, p = 0.002 for all three comparisons), where b represents the number of physicians who correctly identified Case 16 but not the target case, and c represents the reverse.",
+  "pmcid": "13362388"
+ },
+ {
+  "b": 10,
+  "c": 5,
+  "snippet": "Neither YOLOv8-m ( b = 10, c = 5; exact McNemar p = 0.302) nor YOLOv11-n ( b = 9, c = 2; exact McNemar p = 0.065) showed statistically significant differences in paired classification outcomes compared with the clinical consensus.",
+  "pmcid": "13513927"
+ },
+ {
+  "b": 4,
+  "c": 0,
+  "snippet": "Versus T-SPOT.TB alone, sensitivity rose from 79.5 to 88.6%; because the four discordant pairs all favored the combination ( b = 4, c = 0), the exact two-sided McNemar p = 0.125 and this increase did not reach statistical significance.",
+  "pmcid": "13590741"
+ },
+ {
+  "b": 0,
+  "c": 31,
+  "snippet": "In contrast, the proposed Geo-CTM architecture (B4) maintains an 85.0 % accuracy rate (0 versus 31 discordant tracks, exact McNemar p &lt; 0.0001 ; odds ratio unbounded, 95% exact CI [ 7.9 , \u221e ) ).",
+  "pmcid": "13611203"
+ },
+ {
+  "b": 0,
+  "c": 31,
+  "snippet": "In the 0 \u2192 60 \u00b0 perspective scan, CTM (red) collapses to 33.3%\u2014dropping below the fusionless baseline (grey, 83.3%)\u2014whereas the geometry-constrained method (blue) maintains 85.0% ( + 51.7 points; 0 versus 31 discordant tracks, exact McNemar p &lt; 10 \u2212 4 ; odds ratio in favor of the proposed method = \u221e , 95% exact CI [ 7.9 , \u221e ) ).",
+  "pmcid": "13611203"
+ },
+ {
+  "b": 28,
+  "c": 1,
+  "snippet": "McNemar\u2019s test for MLP under MNAR yields p = 0.0000 (b = 28, c = 1), confirming the difference is statistically significant and not due to sampling variability.",
+  "pmcid": "13623145"
+ },
+ {
+  "b": 8,
+  "c": 7,
+  "snippet": "Statistical precision Only six patients had abnormal T1 cytology, and the T0-to-T1 and T1-to-T2 McNemar analyses contained only 8 and 7 discordant pairs, respectively.",
+  "pmcid": "13729636"
+ },
+ {
+  "b": 17,
+  "c": 0,
+  "snippet": "In the matched analysis, all mismatched pairs favored TESA (b = 17, c = 0); the difference was highly statistically significant (McNemar exact test, two-sided p = 1.53 \u00d7 10\u22125).",
+  "pmcid": "13751379"
+ }
+]

@@ -37,11 +37,11 @@ conventions make visible. We measure both halves of this invisibility. On the
 theoretical side we enumerate every $2\times2$ table with $n\le 40$ (20{,}540
 designs) under a hypergeometric null and compute each path's realised type-I
 error rate: the uncorrected $\chi^2$ exceeds the nominal level in 42.3\% of
-designs, up to 6.7 times nominal at $n=4$, while the exact path never exceeds it
-in any of the 20{,}540 designs. The pooled rate, 0.0472, is below nominal and
+designs, up to 6.7 times nominal at $n=4$, while the exact path stays within
+nominal in all 20{,}540 designs. The pooled rate, 0.0472, is below nominal and
 would have hidden this entirely. For the Wilcoxon signed-rank test the
 normal approximation's worst case is 1.25 times nominal at $n=5$, where the exact
-test cannot reject at all: its smallest attainable $p$ is 0.0625. On the
+test has no rejection region: its smallest attainable $p$ is 0.0625. On the
 empirical side we attribute 1{,}943 calls harvested from public Python
 repositories to the implementation they resolve to. The headline share of
 silently defaulted McNemar calls, 85.3\%, collapses under attribution: 316 of
@@ -79,8 +79,8 @@ precision argument answers the wrong question, because a call that omits the
 argument may not be calling a library at all. We attribute every call to the
 implementation it resolves to before reporting any share.
 
-\emph{Third}, can the published record be audited? A reader cannot recompute a
-test from a $p$ value. We look for what is recomputable in open-access full
+\emph{Third}, can the published record be audited? A $p$ value on its own leaves a
+reader with no way to recompute the test. We look for what is recomputable in open-access full
 texts and report both what we find and what we fail to find.
 
 The three answers point in the same direction, and it is not the direction the
@@ -108,14 +108,14 @@ continuity correction, and the uncorrected $\chi^2$ test.
 Two summaries must be reported separately. \emph{Per design} asks on what share
 of designs the realised level exceeds nominal. \emph{Pooled} asks what happens
 on average when a table is drawn from the null. Our first implementation
-reported only the pooled figure, obtained 0.0472 for the uncorrected path, and
-concluded that nothing was wrong. The designs that exceed nominal happen to
+reported only the pooled figure, obtained 0.0472 for the uncorrected path, and we
+read that as showing nothing was wrong. The designs that exceed nominal happen to
 carry little null mass, so pooling hid them. This is the reason both columns
 appear in Table~\ref{tab:h0}.
 
 \begin{table}[t]
 \caption{Realised type-I error over all $2\times2$ designs with $n\le 40$
-(20{,}540 designs, nominal $\alpha=0.05$). The exact path never exceeds nominal,
+(20{,}540 designs, nominal $\alpha=0.05$). The exact path stays within nominal,
 which is a theorem and therefore also a check on the weights; the uncorrected
 path exceeds it on 42.3\% of designs while its pooled rate stays below nominal.}
 \label{tab:h0}
@@ -156,9 +156,9 @@ $n=4,\dots,30$.
 
 \begin{table}[t]
 \caption{Realised type-I error of the Wilcoxon signed-rank test, nominal
-$\alpha=0.05$. At $n=5$ the exact test cannot reject at any outcome because its
+$\alpha=0.05$. At $n=5$ the exact test has no rejection region at this level because its
 smallest attainable $p$ is 0.0625, while the normal approximation rejects on
-6.25\% of null outcomes. Across all $n$ the approximation is never worse than
+6.25\% of null outcomes. Across all $n$ the approximation's worst case is
 1.25 times nominal, one order of magnitude below the $2\times2$ case.}
 \label{tab:wilcoxon}
 \begin{tabular}{lrrr}
@@ -280,8 +280,8 @@ interval on the reversal rate, $[0.004, 0.121]$), and 35 of 43 agree to within
 0.005, with a median absolute difference of 0.00033.
 
 The reversal is a genuine reporting error rather than a path difference. One
-paper states $\chi^2=2.13$ with $p=0.001$; the $\chi^2$ value cannot produce
-that $p$, whose correct value is 0.144. The preceding sentence in the same
+paper states $\chi^2=2.13$ with $p=0.001$; that $p$ is not attainable from this
+statistic, whose correct value is 0.144. The preceding sentence in the same
 paragraph reports $\chi^2=5.89$ with $p=0.001$, whose correct value is 0.015, so
 the two $p$ values appear to have been carried over between rows. This is the
 failure mode that sentence-level checking is designed to catch, and it is rare:

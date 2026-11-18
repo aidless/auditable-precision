@@ -1,0 +1,152 @@
+{
+ "packages": [
+  "scipy",
+  "statsmodels",
+  "sklearn"
+ ],
+ "rows": [
+  {
+   "qualname": "scipy.stats._binomtest._binom_exact_conf_int",
+   "signature": "(k, n, confidence_level, alternative, *, xp)",
+   "source_lines": 26,
+   "body_span": [
+    7,
+    25
+   ],
+   "approx_signals": [],
+   "flagged": false
+  },
+  {
+   "qualname": "scipy.stats._hypotests.barnard_exact",
+   "signature": "(table, alternative='two-sided', pooled=True, n=32)",
+   "source_lines": 267,
+   "body_span": [
+    194,
+    266
+   ],
+   "approx_signals": [
+    {
+     "line": 194,
+     "why": "threshold on n",
+     "text": "if n <= 0:"
+    }
+   ],
+   "flagged": true
+  },
+  {
+   "qualname": "scipy.stats._hypotests.boschloo_exact",
+   "signature": "(table, alternative='two-sided', n=32)",
+   "source_lines": 209,
+   "body_span": [
+    133,
+    208
+   ],
+   "approx_signals": [
+    {
+     "line": 135,
+     "why": "threshold on n",
+     "text": "if n <= 0:"
+    }
+   ],
+   "flagged": true
+  },
+  {
+   "qualname": "scipy.stats._mstats_basic._kendall_p_exact",
+   "signature": "(n, c, alternative='two-sided')",
+   "source_lines": 66,
+   "body_span": [
+    10,
+    65
+   ],
+   "approx_signals": [
+    {
+     "line": 16,
+     "why": "threshold on n",
+     "text": "if n <= 0:"
+    },
+    {
+     "line": 27,
+     "why": "threshold on n",
+     "text": "prob = 2.0/math.factorial(n) if n < 171 else 0.0"
+    },
+    {
+     "line": 30,
+     "why": "threshold on n",
+     "text": "prob = 2.0/math.factorial(n-1) if n < 172 else 0.0"
+    },
+    {
+     "line": 36,
+     "why": "threshold on n",
+     "text": "elif n < 171:"
+    }
+   ],
+   "flagged": true
+  },
+  {
+   "qualname": "scipy.stats._page_trend_test._l_p_exact",
+   "signature": "(L, m, n)",
+   "source_lines": 8,
+   "body_span": [
+    5,
+    7
+   ],
+   "approx_signals": [],
+   "flagged": false
+  },
+  {
+   "qualname": "scipy.stats._stats_py._attempt_exact_2kssamp",
+   "signature": "(n1, n2, g, d, alternative)",
+   "source_lines": 47,
+   "body_span": [
+    10,
+    46
+   ],
+   "approx_signals": [],
+   "flagged": false
+  },
+  {
+   "qualname": "scipy.stats._stats_py._fisher_exact_monte_carlo_method",
+   "signature": "(table, method)",
+   "source_lines": 33,
+   "body_span": [
+    2,
+    32
+   ],
+   "approx_signals": [],
+   "flagged": false
+  },
+  {
+   "qualname": "scipy.stats._stats_py._fisher_exact_permutation_method",
+   "signature": "(table, method)",
+   "source_lines": 17,
+   "body_span": [
+    2,
+    16
+   ],
+   "approx_signals": [],
+   "flagged": false
+  },
+  {
+   "qualname": "scipy.stats._stats_py._fisher_exact_rxc",
+   "signature": "(table, alternative, method)",
+   "source_lines": 27,
+   "body_span": [
+    2,
+    26
+   ],
+   "approx_signals": [],
+   "flagged": false
+  },
+  {
+   "qualname": "scipy.stats._stats_py.fisher_exact",
+   "signature": "(table, alternative=None, *, method=None)",
+   "source_lines": 287,
+   "body_span": [
+    220,
+    286
+   ],
+   "approx_signals": [],
+   "flagged": false
+  }
+ ]
+}

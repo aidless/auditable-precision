@@ -38,7 +38,9 @@ node_modules/
 *.sqlite
 *.db
 vendor/
-data/
+data/pmc/
+data/callsites/raw/
+data/callsites/search_*
 paper/main.aux
 paper/main.log
 paper/main.out

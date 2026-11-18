@@ -1,0 +1,2186 @@
+[
+ {
+  "sha": "039d806d39cd966afa3d358e493bd2af31d17499",
+  "repo": "igormorais123/vila-inteia",
+  "path": "engine/fisher_exact.py",
+  "html_url": "https://github.com/igormorais123/vila-inteia/blob/eac2f7bbe9f73f6f36c4e2f310e10739e0df3fb8/engine/fisher_exact.py"
+ },
+ {
+  "sha": "dae350051528501f7c1dfc950ec737ed9ce2ea56",
+  "repo": "HorvathLab/NGS",
+  "path": "common/src/fisher.py",
+  "html_url": "https://github.com/HorvathLab/NGS/blob/faf40fa6f8faa952d11fdbbdf6e309bc069a8929/common/src/fisher.py"
+ },
+ {
+  "sha": "8936cec6bf5a0b18bca61489c87d36ae03ab94ba",
+  "repo": "JoseBlanca/seq_crumbs",
+  "path": "crumbs/vcf/ld.py",
+  "html_url": "https://github.com/JoseBlanca/seq_crumbs/blob/87008bba7f45c372ce63de824ef503aea3196ec6/crumbs/vcf/ld.py"
+ },
+ {
+  "sha": "57116085aaf19ea4875867215712723826d39b10",
+  "repo": "emreg00/toolbox",
+  "path": "stat_utilities.py",
+  "html_url": "https://github.com/emreg00/toolbox/blob/b662ce66f5e0825eadca02aeed8844a39de43b16/stat_utilities.py"
+ },
+ {
+  "sha": "42da1ef89e3e3fc27868cba0877ac68db7dea485",
+  "repo": "brianrisk/simphile-text-similarity-nlp",
+  "path": "simphile/fisher.py",
+  "html_url": "https://github.com/brianrisk/simphile-text-similarity-nlp/blob/d354f0ceaedce16bb7eb3a7cb4e64ef958b5fa22/simphile/fisher.py"
+ },
+ {
+  "sha": "4a724e99d9dad31f7e6f78763d1c78fd16dac150",
+  "repo": "broadinstitute/cms",
+  "path": "cms/util/stats.py",
+  "html_url": "https://github.com/broadinstitute/cms/blob/4743ffd3feac08f02be7719c82b3371cb94a4d6b/cms/util/stats.py"
+ },
+ {
+  "sha": "f07ae7f0523224c5ba0657472b57db78a3d49f05",
+  "repo": "rtidatascience/star",
+  "path": "star/analysis.py",
+  "html_url": "https://github.com/rtidatascience/star/blob/de8737a0ba7b0a61b75f928d882120624f2a4170/star/analysis.py"
+ },
+ {
+  "sha": "6e7cf3b00ca7f8af0cce00e1ee1fadeaec3b5a76",
+  "repo": "matteobiagiola/drl-testing-experiments",
+  "path": "stats/wilcoxon.py",
+  "html_url": "https://github.com/matteobiagiola/drl-testing-experiments/blob/b1afed834f2a82d6f8a267217b31f8e375855ed1/stats/wilcoxon.py"
+ },
+ {
+  "sha": "d895a8e1fd423cd3c93628f9e045602eda8e3e88",
+  "repo": "getzlab/SMM_clustering_2020",
+  "path": "funcs/smm_utils.py",
+  "html_url": "https://github.com/getzlab/SMM_clustering_2020/blob/833cf4d52605dcfa82da6c21bd34124455aeda43/funcs/smm_utils.py"
+ },
+ {
+  "sha": "4b818924fc751fc062f4c59c92825e02b92c477b",
+  "repo": "JoseBlanca/ngs_crumbs",
+  "path": "crumbs/vcf/ld.py",
+  "html_url": "https://github.com/JoseBlanca/ngs_crumbs/blob/445e7a5314a0d3b748244dfc27c45a7118a22e88/crumbs/vcf/ld.py"
+ },
+ {
+  "sha": "2d6be3d1c935d3a16f966d97088d32b8885f3237",
+  "repo": "fartashf/gvar_code",
+  "path": "models/loss.py",
+  "html_url": "https://github.com/fartashf/gvar_code/blob/2c3c1b5e7f8cb1d1492ea2e943b3a1e1f0e9e197/models/loss.py"
+ },
+ {
+  "sha": "23f57a48e1c8a6b9357dccc51356724b817175ac",
+  "repo": "qatration/qatration",
+  "path": "redteam/stats.py",
+  "html_url": "https://github.com/qatration/qatration/blob/03896309b9c41ccc7bdb0615ee1931f968baf7a3/redteam/stats.py"
+ },
+ {
+  "sha": "2f8a12ba07106594ddb9fc39c9b5ff5fd610d0dc",
+  "repo": "ritamgh/nemogate",
+  "path": "replay/exact.py",
+  "html_url": "https://github.com/ritamgh/nemogate/blob/2c3412733c5fbcdfd420791076fcce0ed02fc76b/replay/exact.py"
+ },
+ {
+  "sha": "dde3db0522e2c0504e37226f2b4131931249e9a1",
+  "repo": "data2code/msbio",
+  "path": "stats.py",
+  "html_url": "https://github.com/data2code/msbio/blob/604af374b8685d1bdd8150bd6e0da2a606711fce/stats.py"
+ },
+ {
+  "sha": "7fd4b6175fe5ff8d949a5022711c4ff675fde2c7",
+  "repo": "MJFF-ResearchCommunity/PIE",
+  "path": "pie/stats/compare.py",
+  "html_url": "https://github.com/MJFF-ResearchCommunity/PIE/blob/953037dc2ee3f1f93b89364c148c752870938f9e/pie/stats/compare.py"
+ },
+ {
+  "sha": "fef55133671d77cda3cd06475e81baa609c6a016",
+  "repo": "rezaduty/autogen-guard-placement",
+  "path": "src/stats.py",
+  "html_url": "https://github.com/rezaduty/autogen-guard-placement/blob/1da92ac75869c18ec24635902e4db1a1ad826279/src/stats.py"
+ },
+ {
+  "sha": "8acaaa65613f9d13ed40b91c51ff969bb14292fc",
+  "repo": "theunissenlab/zebra-finch-semantic-category",
+  "path": "code/stats.py",
+  "html_url": "https://github.com/theunissenlab/zebra-finch-semantic-category/blob/4a3c6ef36d143ab27284b965a55d1be460e503d9/code/stats.py"
+ },
+ {
+  "sha": "d62dbf96b2e610f90c3fe2609a79068acc52f569",
+  "repo": "data2code/Metascape",
+  "path": "mylib/stats.py",
+  "html_url": "https://github.com/data2code/Metascape/blob/261901657bef5e1060f1ae86a2a3913d1e4c87c4/mylib/stats.py"
+ },
+ {
+  "sha": "14e768c33948fea018d15c97dd289e4a2ddb2a3b",
+  "repo": "JoseBlanca/vcf_crumbs",
+  "path": "vcf_crumbs/ld.py",
+  "html_url": "https://github.com/JoseBlanca/vcf_crumbs/blob/067e88e31e937201ba0cd124f84c574f61767ee2/vcf_crumbs/ld.py"
+ },
+ {
+  "sha": "76943433b835128e4c8ca4f49318359c2cf02d8f",
+  "repo": "sourav-ydv/havoc",
+  "path": "havoc/stats.py",
+  "html_url": "https://github.com/sourav-ydv/havoc/blob/f40d5f67d5d24555b1d0ada329e1a5b4f9986e2b/havoc/stats.py"
+ },
+ {
+  "sha": "9a449e42b6e4eb17af690758d16d5e29aba62491",
+  "repo": "theunissenlab/zebra-finch-memory",
+  "path": "code/stats.py",
+  "html_url": "https://github.com/theunissenlab/zebra-finch-memory/blob/68a52c100898ca7f932064d59a1c3b75a0fcc023/code/stats.py"
+ },
+ {
+  "sha": "8c8d9dbf9d3bc2f5322dc256f2f8944d959953f2",
+  "repo": "Braszczynski/CNN-surrogate-reloaded",
+  "path": "stats/wilcoxon.py",
+  "html_url": "https://github.com/Braszczynski/CNN-surrogate-reloaded/blob/cafc00110c2c825a6b704c63e1552935ebb062b2/stats/wilcoxon.py"
+ },
+ {
+  "sha": "08dd32fe0ed8345a2749c4fb7f1b72cb7d5255f0",
+  "repo": "Nickhil-Sethi/Fisher",
+  "path": "main.py",
+  "html_url": "https://github.com/Nickhil-Sethi/Fisher/blob/9c75f194ec88c667bd03be6974b6d6c8e83db6b5/main.py"
+ },
+ {
+  "sha": "6953f54ce39576209e3c6623d0a6c3a81b75c1a8",
+  "repo": "MKRWW/agent-coordination-experiment",
+  "path": "stats.py",
+  "html_url": "https://github.com/MKRWW/agent-coordination-experiment/blob/c8e97e329be7c1453e9727852fd05a30ed93027a/stats.py"
+ },
+ {
+  "sha": "c275979a1d6b99672950c8dec678113738ead059",
+  "repo": "theunissenlab/zebra-finch-memory-lesions",
+  "path": "zf_data/stats.py",
+  "html_url": "https://github.com/theunissenlab/zebra-finch-memory-lesions/blob/b73f9364cefc87bda7f3bba5a57fcf3a5e1b7ba2/zf_data/stats.py"
+ },
+ {
+  "sha": "21afffce843d4d70143ad090a1337b02d105f804",
+  "repo": "theunissenlab/pecking_analysis",
+  "path": "analysis/stats.py",
+  "html_url": "https://github.com/theunissenlab/pecking_analysis/blob/d097bcd5102e16b7c0e56f44732d9aa9fbf3f190/analysis/stats.py"
+ },
+ {
+  "sha": "2a60a64bc760fd19d635bbd02e16b95f7a346459",
+  "repo": "habitlab/habitlab-website",
+  "path": "pyserver.py",
+  "html_url": "https://github.com/habitlab/habitlab-website/blob/d85ebf81a62ad89867e6c52eecf28ee05d871d3e/pyserver.py"
+ },
+ {
+  "sha": "93b34a9ca2bd38cfee4553a177ccfeab93471f50",
+  "repo": "sandeepsirodia/lucky",
+  "path": "lucky.py",
+  "html_url": "https://github.com/sandeepsirodia/lucky/blob/907a12bcd468eefb70a7dbabbd5245be5ca36544/lucky.py"
+ },
+ {
+  "sha": "59da0272f5543cb7a3da139bbf5e70dbcaa46e99",
+  "repo": "algofairness/info-access-clusters",
+  "path": "main_pipelines.py",
+  "html_url": "https://github.com/algofairness/info-access-clusters/blob/282c4d0c654030d4c199b5c93970666ec36aca56/main_pipelines.py"
+ },
+ {
+  "sha": "0c8861ec09be6b57812d231c59ae2e5e989aaaef",
+  "repo": "mcfbytes/Seedy_MiSTer",
+  "path": "seedy/stats.py",
+  "html_url": "https://github.com/mcfbytes/Seedy_MiSTer/blob/12621038d1d985bcfef216d99cd361633b9fea17/seedy/stats.py"
+ },
+ {
+  "sha": "f3f9cbd1a32c4f390503d02ca4061e1ffad3f2e1",
+  "repo": "IzicTemi/llm_detection_risk",
+  "path": "drm/stats.py",
+  "html_url": "https://github.com/IzicTemi/llm_detection_risk/blob/d78903764c0ee144f4c7e0275453018f143bd3fe/drm/stats.py"
+ },
+ {
+  "sha": "8d364715fbec44f0459e214965763d2a08d27fd6",
+  "repo": "theunissenlab/zebra-finch-memory-lesions",
+  "path": "zf_data/analysis.py",
+  "html_url": "https://github.com/theunissenlab/zebra-finch-memory-lesions/blob/b73f9364cefc87bda7f3bba5a57fcf3a5e1b7ba2/zf_data/analysis.py"
+ },
+ {
+  "sha": "5c9bb61ffb8ee5ff4bc940894adcfebb21f24614",
+  "repo": "OjasMarathe/chorus",
+  "path": "src/chorus/stats.py",
+  "html_url": "https://github.com/OjasMarathe/chorus/blob/3acb4dde979deb4b98c5887cd30c502ee5d71a18/src/chorus/stats.py"
+ },
+ {
+  "sha": "723916682f799b657fe0585f72958b2f0ab40021",
+  "repo": "SamarthPD-21/Outreach_engine",
+  "path": "outreach/stats.py",
+  "html_url": "https://github.com/SamarthPD-21/Outreach_engine/blob/24452a1e11a7a36b5d0e78be0ca0526552f808e7/outreach/stats.py"
+ },
+ {
+  "sha": "1d935ebb068a898763a32b4e71eedf6c7e06f8d7",
+  "repo": "maximilianh/maxtools",
+  "path": "bedOverlapSignificance",
+  "html_url": "https://github.com/maximilianh/maxtools/blob/b1b8b8045befe3b8cbcf799572c5c519a164b52d/bedOverlapSignificance"
+ },
+ {
+  "sha": "d99ca563a820c3031ab796d26c4adc24812fb924",
+  "repo": "tbj128/mian",
+  "path": "mian/main.py",
+  "html_url": "https://github.com/tbj128/mian/blob/0136f9ff37bcf4e6b3def5684c736fce1fad27b1/mian/main.py"
+ },
+ {
+  "sha": "223f31ece67455c687442fdcddeb0e363225c95b",
+  "repo": "PNNL-Comp-Mass-Spec/LINCS-Finder",
+  "path": "bsf_server.py",
+  "html_url": "https://github.com/PNNL-Comp-Mass-Spec/LINCS-Finder/blob/5f5df368565c90ee67b2a83ede23914237d6d2a6/bsf_server.py"
+ },
+ {
+  "sha": "e21ae9ae760f14ed028e1926ef3394b64142952c",
+  "repo": "ziggyzims1-jpg/water-mill",
+  "path": "watermill/stats.py",
+  "html_url": "https://github.com/ziggyzims1-jpg/water-mill/blob/69684fcb46f0dd3e9e55ee0134abcac84738f2d4/watermill/stats.py"
+ },
+ {
+  "sha": "b81b3ec0b4e0b3f9366f5f630f94e18a98e40fbd",
+  "repo": "broadinstitute/cms2",
+  "path": "util/stats.py",
+  "html_url": "https://github.com/broadinstitute/cms2/blob/aa25e4fdea45e2b4ccf3352f798b458b5ce2c022/util/stats.py"
+ },
+ {
+  "sha": "ee04c26554cc93362b4a3d8136fd62c62fa05f86",
+  "repo": "vitaldb/table1",
+  "path": "table1/__init__.py",
+  "html_url": "https://github.com/vitaldb/table1/blob/a79314ee01da8ae3d6c5c4fd91236d2e94d09792/table1/__init__.py"
+ },
+ {
+  "sha": "a14d819c70ae6d6e4f75ccb1e6c24be2b3d6436e",
+  "repo": "xaerogonzo/OpenChem-Studio",
+  "path": "tools/crash_rate.py",
+  "html_url": "https://github.com/xaerogonzo/OpenChem-Studio/blob/34b8940f248b634813d3af72830c6fdcd9f0f506/tools/crash_rate.py"
+ },
+ {
+  "sha": "29bab4b84b9ab2735c77842489e2c29000db1f46",
+  "repo": "StuartYo/gemma4-edit-anchor",
+  "path": "extra_analysis.py",
+  "html_url": "https://github.com/StuartYo/gemma4-edit-anchor/blob/177624889ad3637db1d7455033185680c3ddb646/extra_analysis.py"
+ },
+ {
+  "sha": "c44f64b81c2d27ee7e9121a5a947077093ff793b",
+  "repo": "datpro12345/analysis-da-job-shift",
+  "path": "src/stats.py",
+  "html_url": "https://github.com/datpro12345/analysis-da-job-shift/blob/9bb1be973eb4e0a3c4b409e23bd4b2ba34a986d6/src/stats.py"
+ },
+ {
+  "sha": "1d7a3a6267d96962f2186d205b6f01c4cfc77326",
+  "repo": "andrewradin/duma",
+  "path": "web1/dtk/stats.py",
+  "html_url": "https://github.com/andrewradin/duma/blob/676a6d454ea5562f179be88c14a251e2cdafa498/web1/dtk/stats.py"
+ },
+ {
+  "sha": "2de081c720c250ee952625bcd634563648b7b7d0",
+  "repo": "advitrocks9/coding-model-eval",
+  "path": "scripts/summary.py",
+  "html_url": "https://github.com/advitrocks9/coding-model-eval/blob/4b165d44f9af38d576fcf1c18708efb5d19fb2bc/scripts/summary.py"
+ },
+ {
+  "sha": "953d93d86130aefd4ff87209c1a6118bd4c1f1d7",
+  "repo": "AditiChaudharyy14/cot-hint-verbalization",
+  "path": "explain.py",
+  "html_url": "https://github.com/AditiChaudharyy14/cot-hint-verbalization/blob/07bb50a68ad56e163cfb107fe0f4e67079eba4d0/explain.py"
+ },
+ {
+  "sha": "f44668ac7ca2df1bb484220a6499c84c8e6602d4",
+  "repo": "pathfinder-oncology/wiqd",
+  "path": "wiqd/stats.py",
+  "html_url": "https://github.com/pathfinder-oncology/wiqd/blob/47d2241ce02e0ff294e59403b6a1269d5a35d05f/wiqd/stats.py"
+ },
+ {
+  "sha": "aed5ba5eb147fc128c44da40a400f2eed5c3c307",
+  "repo": "tbj128/gene-expression-analyzer",
+  "path": "gene/main.py",
+  "html_url": "https://github.com/tbj128/gene-expression-analyzer/blob/a6c69577266f38b8978dfee513a67b929ad88d18/gene/main.py"
+ },
+ {
+  "sha": "72cfd1a68764a07fd5bd2038150228788056696b",
+  "repo": "Muhayyuddin/cc-cbf",
+  "path": "core/evaluation.py",
+  "html_url": "https://github.com/Muhayyuddin/cc-cbf/blob/bf67b794ae671d71412b16429ee38396b7faf93e/core/evaluation.py"
+ },
+ {
+  "sha": "db98e6bb05e7ea364dd4a6555a8c86ffd94c8a92",
+  "repo": "JiachengWu591/zh-ipi-bench",
+  "path": "src/zhipi/stats.py",
+  "html_url": "https://github.com/JiachengWu591/zh-ipi-bench/blob/485286d6af1e6404efaff1af5ea99f254fcd0974/src/zhipi/stats.py"
+ },
+ {
+  "sha": "e8d37c9e81fd71e4667e75e3c22d1f38f431c322",
+  "repo": "jackiectl/research-agent-pitfalls",
+  "path": "evals/grade.py",
+  "html_url": "https://github.com/jackiectl/research-agent-pitfalls/blob/6e4c5c0a6938bc5fa97437fcc6d909343641c9cc/evals/grade.py"
+ },
+ {
+  "sha": "0f91c5508d6ae70e3d45cb80cb4327dea6e1c66a",
+  "repo": "michaelseiranian/safe-rl-carla",
+  "path": "lagu/analyze.py",
+  "html_url": "https://github.com/michaelseiranian/safe-rl-carla/blob/de259cabe4954cddd20bfefd9383f6753f067627/lagu/analyze.py"
+ },
+ {
+  "sha": "31e9006b19c89ee43adea30f9de8573d5c67e2be",
+  "repo": "shankara-a/amyloidosis_bmc_2023",
+  "path": "funcs/utils.py",
+  "html_url": "https://github.com/shankara-a/amyloidosis_bmc_2023/blob/f5035b3563d203d425cbdbba0f03492c7a2abd6e/funcs/utils.py"
+ },
+ {
+  "sha": "a16068a2a2fca05cd9a0af5f2b2d0e394faa6dd4",
+  "repo": "glott1993/peer-critique-panel",
+  "path": "pilot/report.py",
+  "html_url": "https://github.com/glott1993/peer-critique-panel/blob/e1ce1f2565b3f613ec82d6d07f6a1bf06c82e97e/pilot/report.py"
+ },
+ {
+  "sha": "8567aa698227098edb8917aab99f340139b33350",
+  "repo": "JaviMaligno/agent-code-practices",
+  "path": "src/acp/stats.py",
+  "html_url": "https://github.com/JaviMaligno/agent-code-practices/blob/a7f3517c0336113b3ecd9d136a8b8bc0660672ec/src/acp/stats.py"
+ },
+ {
+  "sha": "c0e4290ade2cb40708441f9937ffbe5baf83d0d0",
+  "repo": "owizdom/pester",
+  "path": "analysis/classify.py",
+  "html_url": "https://github.com/owizdom/pester/blob/691b91324e5e71684999595611a41a4a8587fed2/analysis/classify.py"
+ },
+ {
+  "sha": "783f86f705ed4af98a4c36d714209998f00bf5a8",
+  "repo": "john20xdoe/unix-primitives",
+  "path": "eval/run_ab.py",
+  "html_url": "https://github.com/john20xdoe/unix-primitives/blob/ad080e6d51a831f24d05c0c45ef33dc34fb4e248/eval/run_ab.py"
+ },
+ {
+  "sha": "c7cabb786543dfb274eca1716a5da863720803e8",
+  "repo": "swallace21/StatsHCI",
+  "path": "statshci.py",
+  "html_url": "https://github.com/swallace21/StatsHCI/blob/8453a38f311b0ca8ec41fc3040b8a7c93274713f/statshci.py"
+ },
+ {
+  "sha": "acd492b71016dc968b2317d7da48dee6edbb90e2",
+  "repo": "marienbaum77/vrt",
+  "path": "metrics/stats.py",
+  "html_url": "https://github.com/marienbaum77/vrt/blob/ce32e48bf980dd04ab5abdf115cb8da1bf9b3183/metrics/stats.py"
+ },
+ {
+  "sha": "2f2f25ffef1efa3f27f3798f815cbdea422fe51f",
+  "repo": "rlrq/misc_scripts",
+  "path": "scd.py",
+  "html_url": "https://github.com/rlrq/misc_scripts/blob/d694ec064b4dd7a91d4fdaaa04f291168e04765b/scd.py"
+ },
+ {
+  "sha": "24a9531995c7fd51812f03f64ab48941f98d7382",
+  "repo": "sandeepsirodia/ghosted",
+  "path": "ghosted.py",
+  "html_url": "https://github.com/sandeepsirodia/ghosted/blob/06d6afb871a6a13a1742e7c96b7c34f3e0ad1f50/ghosted.py"
+ },
+ {
+  "sha": "20a340566d900e1260dd9226afb1357ec7f061f8",
+  "repo": "JaviMaligno/agent-abstractions",
+  "path": "src/aa/stats.py",
+  "html_url": "https://github.com/JaviMaligno/agent-abstractions/blob/666e3625d43e6a5172a1dad706ced94cb637c99f/src/aa/stats.py"
+ },
+ {
+  "sha": "7f457ab6dcc6d77c64dcc8399fc2c94492fbe30d",
+  "repo": "Mehul-bisht-0/Driftbench--AI-regression-testing-harness",
+  "path": "driftbench/stats.py",
+  "html_url": "https://github.com/Mehul-bisht-0/Driftbench--AI-regression-testing-harness/blob/8da3c3d9a63f15e5731cc773f464c79039fcf86a/driftbench/stats.py"
+ },
+ {
+  "sha": "7f194b0b0c8de5de911e424e830c82435bb117ea",
+  "repo": "ShahaDeven/discharge-safety-gate",
+  "path": "agentgate/stats.py",
+  "html_url": "https://github.com/ShahaDeven/discharge-safety-gate/blob/6d61ee9a65ea5b5b866ec8fcad785e715e50a265/agentgate/stats.py"
+ },
+ {
+  "sha": "f3089202a1c01e20b0a9ab5566fc4cd3fa5564e8",
+  "repo": "Dremix10/hackathon-mit",
+  "path": "coop/eval/stats.py",
+  "html_url": "https://github.com/Dremix10/hackathon-mit/blob/7b84972bc834edd41e58f76db4d87564968763af/coop/eval/stats.py"
+ },
+ {
+  "sha": "73b284c34d1a6d95e1616a1ff3d8a07e088b12c3",
+  "repo": "doeve/41-old",
+  "path": "eval/verdicts.py",
+  "html_url": "https://github.com/doeve/41-old/blob/b89f1b58358e4b9886d4c63e6d2e3045430178fa/eval/verdicts.py"
+ },
+ {
+  "sha": "c5c8debbf177e7e7dcd3bc1871fa85952547032d",
+  "repo": "franzosa/zopy",
+  "path": "zopy/stats.py",
+  "html_url": "https://github.com/franzosa/zopy/blob/1ede85a01bdebc8b2bb3e83cae338b520516bef7/zopy/stats.py"
+ },
+ {
+  "sha": "79e58ac1aa9d851c1f0b99e9f170e35c06588395",
+  "repo": "Abhishek992001/code-backup",
+  "path": "association.py",
+  "html_url": "https://github.com/Abhishek992001/code-backup/blob/65157499e9752b2dcd2d6ee45564087494310173/association.py"
+ },
+ {
+  "sha": "b7010f1f4dd39c122a263aff5d243b3c19c52822",
+  "repo": "haddad9/KG-LLM",
+  "path": "association.py",
+  "html_url": "https://github.com/haddad9/KG-LLM/blob/060843add5a3730d489e696bae9f2706c26a3af2/association.py"
+ },
+ {
+  "sha": "f48ad1c83312be663bc795c25002eaea18e20898",
+  "repo": "Roh00t/PE201_Project_G2606819F",
+  "path": "evals/metrics.py",
+  "html_url": "https://github.com/Roh00t/PE201_Project_G2606819F/blob/457bfd6de7ec0046c528d09aecee8d920a0ac986/evals/metrics.py"
+ },
+ {
+  "sha": "50d73d19d834b3ce7d27a9d410dd9c65d3c664f8",
+  "repo": "ypeleg/scipy",
+  "path": "scipy/stats/stats.py",
+  "html_url": "https://github.com/ypeleg/scipy/blob/dbe50f0b8d3e17382d01a0045adc99929310732c/scipy/stats/stats.py"
+ },
+ {
+  "sha": "2fbd3f72db6908340154516f4612fdafd8785880",
+  "repo": "espenmeidell/lambda-dependencies",
+  "path": "scipy/stats/stats.py",
+  "html_url": "https://github.com/espenmeidell/lambda-dependencies/blob/49b2f5480f1894effc307b1ac62a82608750ce11/scipy/stats/stats.py"
+ },
+ {
+  "sha": "e657de1ede5498d512b47c2f67211a34f13a9525",
+  "repo": "Zasaz/cpp-llm-context-study",
+  "path": "harness/stats.py",
+  "html_url": "https://github.com/Zasaz/cpp-llm-context-study/blob/a8b14e548d30774fc1a129a9438f081cca708748/harness/stats.py"
+ },
+ {
+  "sha": "49cc913c59a95ff65e0ec7655aa0c4f472c9a626",
+  "repo": "hiramaral/Scipy",
+  "path": "scipy/stats/stats.py",
+  "html_url": "https://github.com/hiramaral/Scipy/blob/d4705cca2b3cdbb9d0de5f3b378122dd5f623401/scipy/stats/stats.py"
+ },
+ {
+  "sha": "6a4f379bdfcb33f936aba83a0c940efc5af61741",
+  "repo": "superphy/PanPredic",
+  "path": "fisher_exact.py",
+  "html_url": "https://github.com/superphy/PanPredic/blob/59eb60253859abd61c7a1f44e0e7fd2ec9bf7e40/fisher_exact.py"
+ },
+ {
+  "sha": "5cf01dfcb7e3b49cd8527cb4a4e5538a36caffc6",
+  "repo": "jlanej/NGS-DOSE-1000G",
+  "path": "report/report.py",
+  "html_url": "https://github.com/jlanej/NGS-DOSE-1000G/blob/8ae3d4b02dab68f4acce47a79ead0fc28b74aaf4/report/report.py"
+ },
+ {
+  "sha": "0cdfbd93ba94b5560d12ca076b6c006e95ac9130",
+  "repo": "Gabinap/agent_smith",
+  "path": "srcs/bench_report.py",
+  "html_url": "https://github.com/Gabinap/agent_smith/blob/cca15d3cd369d1e0c84c3905ec384c367b22e150/srcs/bench_report.py"
+ },
+ {
+  "sha": "2a7a27d34c0007999e126876197c17f814bc37bd",
+  "repo": "dannyhw/img-detective-lambda-function-example",
+  "path": "scipy/stats/stats.py",
+  "html_url": "https://github.com/dannyhw/img-detective-lambda-function-example/blob/898345a8f65899483cb7be5a3392361cee6e8168/scipy/stats/stats.py"
+ },
+ {
+  "sha": "2a8d7540d6fe05beb6dbab32d85dc3ef0e15e689",
+  "repo": "tkazusa/lambda_calls_sagemaker",
+  "path": "scipy/stats/stats.py",
+  "html_url": "https://github.com/tkazusa/lambda_calls_sagemaker/blob/b7b3cc1a6c972cca9a2dae87fd32bd019eab0c39/scipy/stats/stats.py"
+ },
+ {
+  "sha": "7a4f5bc6831781d01c1b5b18b97d4caa8aff06f9",
+  "repo": "damariskimonge/damaris_SAMMY-codes",
+  "path": "stats_Gary.py",
+  "html_url": "https://github.com/damariskimonge/damaris_SAMMY-codes/blob/964cb43eb3e74bf306621b57b796cdd4d93f7441/stats_Gary.py"
+ },
+ {
+  "sha": "d72f6af3d3846428978bd977255cc0c59d56300c",
+  "repo": "koh-ts/scipy",
+  "path": "stats/_stats_py.py",
+  "html_url": "https://github.com/koh-ts/scipy/blob/9e5da74359c5a6c43641ce2cdf6a2ece1b11f4f7/stats/_stats_py.py"
+ },
+ {
+  "sha": "0d48644831cf8b5511a672ca7d87dc2217f3cc5f",
+  "repo": "pymetrics/audit-ai",
+  "path": "auditai/stats.py",
+  "html_url": "https://github.com/pymetrics/audit-ai/blob/4891b1d3c813a0e6ce657eaee3f1b2ab50e8f429/auditai/stats.py"
+ },
+ {
+  "sha": "8df89d361b5c5d8a5862109cbce3652cb1699775",
+  "repo": "osipovarev/general_file_tools",
+  "path": "run_fisher_exact.py",
+  "html_url": "https://github.com/osipovarev/general_file_tools/blob/9a46383ce4bb59048a31a7e70b6000adefac4458/run_fisher_exact.py"
+ },
+ {
+  "sha": "c0dd7dc22587cb13fb241e2b848d06c5f97147b1",
+  "repo": "brianrisk/Stock-Prediction-Neural-Network-and-Machine-Learning-Examples",
+  "path": "common.py",
+  "html_url": "https://github.com/brianrisk/Stock-Prediction-Neural-Network-and-Machine-Learning-Examples/blob/2c72253d90547760194938360d2f76a57d728646/common.py"
+ },
+ {
+  "sha": "c444eae800765087a58d456675a8549e53f50714",
+  "repo": "pymetrics/audit-ai",
+  "path": "auditai/misc.py",
+  "html_url": "https://github.com/pymetrics/audit-ai/blob/4891b1d3c813a0e6ce657eaee3f1b2ab50e8f429/auditai/misc.py"
+ },
+ {
+  "sha": "d95890ed619eb3b2bb273a2607c5539601aeffe1",
+  "repo": "zqfang/GSEApy",
+  "path": "gseapy/stats.py",
+  "html_url": "https://github.com/zqfang/GSEApy/blob/fedb6015200adc21ed06cb2ca143ca272373a240/gseapy/stats.py"
+ },
+ {
+  "sha": "c72b0a5dff71d79c218153a4e5d469a0877e50d7",
+  "repo": "ARM-software/lisa",
+  "path": "lisa/regression.py",
+  "html_url": "https://github.com/ARM-software/lisa/blob/bb5ff50d0ff5f5e3620634dc3342103dcfa1d6d2/lisa/regression.py"
+ },
+ {
+  "sha": "87470762f693ac87ae0cc0624b4efd15085ca108",
+  "repo": "kazukiosawa/asdl",
+  "path": "examples/esd.py",
+  "html_url": "https://github.com/kazukiosawa/asdl/blob/b7afcaabd6d9c4501f1466f8d4610d238bfc2e87/examples/esd.py"
+ },
+ {
+  "sha": "aa79c67100b2e6e7b41820658bdd23fe23b4682c",
+  "repo": "brentp/hts-python",
+  "path": "hts/fisher.py",
+  "html_url": "https://github.com/brentp/hts-python/blob/d27f873f7e8e770f6afd5630beb253edc2f7ca05/hts/fisher.py"
+ },
+ {
+  "sha": "9e17e62fe5b6b4f3c5e90ee82d6b8e008a622535",
+  "repo": "brentp/hts-python",
+  "path": "hts/__init__.py",
+  "html_url": "https://github.com/brentp/hts-python/blob/d27f873f7e8e770f6afd5630beb253edc2f7ca05/hts/__init__.py"
+ },
+ {
+  "sha": "f55e68e553b05f89b6cb521722dcc6fe29cac224",
+  "repo": "megantosh/fairness_measures_code",
+  "path": "src/main.py",
+  "html_url": "https://github.com/megantosh/fairness_measures_code/blob/9e2d9c15dc691fa2e8db7931f57e5c8a41b603c0/src/main.py"
+ },
+ {
+  "sha": "b086973870a693a30b112d5419a3c4e238725396",
+  "repo": "CGATOxford/cgat",
+  "path": "CGAT/GO.py",
+  "html_url": "https://github.com/CGATOxford/cgat/blob/326aad4694bdfae8ddc194171bb5d73911243947/CGAT/GO.py"
+ },
+ {
+  "sha": "d79d156b7798a2c16138442e068867f594700d0d",
+  "repo": "kazukiosawa/asdl",
+  "path": "asdl/matrices.py",
+  "html_url": "https://github.com/kazukiosawa/asdl/blob/b7afcaabd6d9c4501f1466f8d4610d238bfc2e87/asdl/matrices.py"
+ },
+ {
+  "sha": "95becc6335f4817a40ac67014e743ce43bf6dfd6",
+  "repo": "Ancientea/CannotMax",
+  "path": "simulator/stats.py",
+  "html_url": "https://github.com/Ancientea/CannotMax/blob/7232327f18f49a57c493eebe2f895be16cb9e153/simulator/stats.py"
+ },
+ {
+  "sha": "60a55cbe5e2f60ecd255f5cd7b2a4a28abea57f5",
+  "repo": "h3abionet/h3agwas",
+  "path": "qc/bin/stats_x.py",
+  "html_url": "https://github.com/h3abionet/h3agwas/blob/358abf1d72db1c00f4a6c281bc91740e4fc1a5fd/qc/bin/stats_x.py"
+ },
+ {
+  "sha": "65dd2821be3445190af71c053c0a5fe0757716d8",
+  "repo": "canceromics/MeRIPseqPipe",
+  "path": "bin/meyer.py",
+  "html_url": "https://github.com/canceromics/MeRIPseqPipe/blob/76d8b19f8c3e38aa81a6e19046a041338e8bb77d/bin/meyer.py"
+ },
+ {
+  "sha": "0a74fbf7e700a25c0b5f155fb4d7556a9e86a10c",
+  "repo": "pyranges/pyranges1",
+  "path": "pyranges1/stats.py",
+  "html_url": "https://github.com/pyranges/pyranges1/blob/c07297769dc2ada47e2f342c483941fff1f89814/pyranges1/stats.py"
+ },
+ {
+  "sha": "521a0729b310b1136d2c44d93739dfce677d2756",
+  "repo": "theandygross/TCGA",
+  "path": "src/Stats/Scipy.py",
+  "html_url": "https://github.com/theandygross/TCGA/blob/bf36d5d69b92b09da54b4111c633f7e60cb7e210/src/Stats/Scipy.py"
+ },
+ {
+  "sha": "7e79abb18ea31270dc3c2a61122f3b98e8980f0e",
+  "repo": "SouthGreenPlatform/PanExplorer",
+  "path": "enrichment.py",
+  "html_url": "https://github.com/SouthGreenPlatform/PanExplorer/blob/ae92ebeb316901cea406948f2bcaa3bef2e74c42/enrichment.py"
+ },
+ {
+  "sha": "e4da52114d450842ed8f09f55efddaf829fe5f67",
+  "repo": "colabobio/ebola-predictor",
+  "path": "utils/var_stats.py",
+  "html_url": "https://github.com/colabobio/ebola-predictor/blob/5c0ea769156f315f0a1c2ef7f947b7fb5fde47fb/utils/var_stats.py"
+ },
+ {
+  "sha": "c2638c829eb3c7ef0713313fc2b87ad20efa1505",
+  "repo": "priyansh17/dear-diary",
+  "path": "app/src/main/python/nltk-3.5/nltk/metrics/association.py",
+  "html_url": "https://github.com/priyansh17/dear-diary/blob/169a2ed343a8854db4ee7504461f3b07348eec28/app/src/main/python/nltk-3.5/nltk/metrics/association.py"
+ },
+ {
+  "sha": "991935f91e31e763e498e4fa37c80f2921b2ca63",
+  "repo": "WenJinfeng/FaaSLight",
+  "path": "Modified FaaS applications/App9p/scipy/stats/_stats_py.py",
+  "html_url": "https://github.com/WenJinfeng/FaaSLight/blob/65babd2d8f219ce7bed7788a807c131ed494e2eb/Modified FaaS applications/App9p/scipy/stats/_stats_py.py"
+ },
+ {
+  "sha": "a0661bcfec63dcbfb62f19facdbe7708455b0b7e",
+  "repo": "alialk-s/AdvancedProgramingInPython",
+  "path": "labs/lab3/myvenv/Lib/site-packages/scipy/stats/stats.py",
+  "html_url": "https://github.com/alialk-s/AdvancedProgramingInPython/blob/e72f68a90e594ce5042882519dd261b055731339/labs/lab3/myvenv/Lib/site-packages/scipy/stats/stats.py"
+ },
+ {
+  "sha": "6a108bd8e322ad631fa8f1af4810f10ff0789044",
+  "repo": "Rohkumsingh/CYBERBULLING_MENTALHEALTH_DETECTION-_SYSTEM",
+  "path": "ai-cyber-mental-system/ml-service/.packages/nltk/metrics/association.py",
+  "html_url": "https://github.com/Rohkumsingh/CYBERBULLING_MENTALHEALTH_DETECTION-_SYSTEM/blob/06686a1e4b8fdf59a041766d1c7097502061038f/ai-cyber-mental-system/ml-service/.packages/nltk/metrics/association.py"
+ },
+ {
+  "sha": "2b7dac89c87aecc550a7cae26887a46cd382a419",
+  "repo": "mikael1813/University-Homework",
+  "path": "4th Semester/Artificial Inteligence/lab10/Lib/site-packages/scipy/stats/stats.py",
+  "html_url": "https://github.com/mikael1813/University-Homework/blob/9631cfea300b3da8052d07d0a324ecebcdf3886c/4th Semester/Artificial Inteligence/lab10/Lib/site-packages/scipy/stats/stats.py"
+ },
+ {
+  "sha": "545d6a3333c9122cc7c72bd51a3c902305a1f5e3",
+  "repo": "BiomedSciAI/causallib",
+  "path": "causallib/contrib/bicause_tree/bicause_tree.py",
+  "html_url": "https://github.com/BiomedSciAI/causallib/blob/267e0c72df81ea8264ece46496107f99a599b60d/causallib/contrib/bicause_tree/bicause_tree.py"
+ },
+ {
+  "sha": "68cc2669985fd76fa3b6ca00bfc9191350552212",
+  "repo": "omidard/LactoPanGEM",
+  "path": "niche_reactions.py",
+  "html_url": "https://github.com/omidard/LactoPanGEM/blob/3da230f16f6f04a621da371ac0767e35b75a782f/niche_reactions.py"
+ },
+ {
+  "sha": "797e9e3a083a5187a6df3a0f19058232e73419e1",
+  "repo": "diogo-cruz/alloy-agents-neurips2026",
+  "path": "scripts/canonical_table.py",
+  "html_url": "https://github.com/diogo-cruz/alloy-agents-neurips2026/blob/f367cbd6059c13d5617b27148cab189dcabc2a31/scripts/canonical_table.py"
+ },
+ {
+  "sha": "0a72b3475f12b7966901c7bd2b2f90785a3dfc57",
+  "repo": "PlasteredCrab/Halo-CR4B-Tool",
+  "path": "Python_Modules/scipy/stats/_morestats.py",
+  "html_url": "https://github.com/PlasteredCrab/Halo-CR4B-Tool/blob/f476facf6b5fad157fe9e2c189529f33a73eb0de/Python_Modules/scipy/stats/_morestats.py"
+ },
+ {
+  "sha": "d5d278e209ce8d487235ee281620af8520d76d87",
+  "repo": "zjuwangrui/report_image",
+  "path": ".env/Lib/site-packages/scipy/stats/stats.py",
+  "html_url": "https://github.com/zjuwangrui/report_image/blob/f39b941c01e83f28b491784796a1b09cb5f8377e/.env/Lib/site-packages/scipy/stats/stats.py"
+ },
+ {
+  "sha": "6d6c7c587818de164b1d91812fc48aa18ac59c0c",
+  "repo": "sdsdsrd/real-time-recommend",
+  "path": "flask-server/venv/Lib/site-packages/scipy/stats/contingency.py",
+  "html_url": "https://github.com/sdsdsrd/real-time-recommend/blob/2e267a9bb99f5f4620256c7f0204fca407db82cc/flask-server/venv/Lib/site-packages/scipy/stats/contingency.py"
+ },
+ {
+  "sha": "f6dc3bff2c37c08e55a873e61c20019932756b29",
+  "repo": "EpistasisLab/BaseAgent",
+  "path": "template/src/parsers/medline_parser.py",
+  "html_url": "https://github.com/EpistasisLab/BaseAgent/blob/16b3cf8742608e69ed62709481cb8f91757ed81c/template/src/parsers/medline_parser.py"
+ },
+ {
+  "sha": "ea8537afdabedd88c034c2dcbf4eb0a5ce877462",
+  "repo": "carlosdenner/governance-readiness",
+  "path": "data/astalabs_experiments_session1/EXP_095_node_5_24/code.py",
+  "html_url": "https://github.com/carlosdenner/governance-readiness/blob/42461c9224bb0232d2d0f1b325696c8a6bc1e557/data/astalabs_experiments_session1/EXP_095_node_5_24/code.py"
+ },
+ {
+  "sha": "12f5cd7403164ced52c96157ca58d57129dd54ce",
+  "repo": "ersilia-os/ersilia-model-hub-paper",
+  "path": "src/default.py",
+  "html_url": "https://github.com/ersilia-os/ersilia-model-hub-paper/blob/3ee6c59fd2b2dbb63bf8a42f8cab0693935583e3/src/default.py"
+ },
+ {
+  "sha": "6f86afaf22754b266f5cb32b29d3472166e03d17",
+  "repo": "BioNanomics/ConvergentDecidua",
+  "path": "src/cis_regulatory/te_overlap.py",
+  "html_url": "https://github.com/BioNanomics/ConvergentDecidua/blob/41abbd0e6172cd0b51639112fe4525946b7e1476/src/cis_regulatory/te_overlap.py"
+ },
+ {
+  "sha": "399322475b08953a26a23135d0244d87890467bc",
+  "repo": "deepin-community/scipy",
+  "path": "scipy/stats/contingency.py",
+  "html_url": "https://github.com/deepin-community/scipy/blob/592105d980a680f8652021c2cba8f511546a1578/scipy/stats/contingency.py"
+ },
+ {
+  "sha": "a19e30c9e97b4d572cf9351167c626509ba95560",
+  "repo": "subhajit-dutta-bio/MitoTemporal",
+  "path": "revision14/analyze_cistrome.py",
+  "html_url": "https://github.com/subhajit-dutta-bio/MitoTemporal/blob/c215ca8561e0390d055b27fe131c0c3d622d2164/revision14/analyze_cistrome.py"
+ },
+ {
+  "sha": "d93904971b4440d7138d9f29fefe3b540c005fe6",
+  "repo": "GiorgioRicciardiello/CataplexyQuestionnaire",
+  "path": "src/generate_table_one.py",
+  "html_url": "https://github.com/GiorgioRicciardiello/CataplexyQuestionnaire/blob/07ce17ea339bd7b044f9095c7b572a503bc97f04/src/generate_table_one.py"
+ },
+ {
+  "sha": "a2a306144d32669c66d0493b1959b4294844a403",
+  "repo": "agartland/TBVPX203_RNA",
+  "path": "wgcna/adaptive_predictions.py",
+  "html_url": "https://github.com/agartland/TBVPX203_RNA/blob/2d269111b408e3cf2cd8351045c2b3cd3d24e777/wgcna/adaptive_predictions.py"
+ },
+ {
+  "sha": "fde8daabf66bcd3cda44b1863073e52f9befa5c3",
+  "repo": "crhodes2/Get-Rich",
+  "path": "tensorflow/Lib/site-packages/scipy/stats/contingency.py",
+  "html_url": "https://github.com/crhodes2/Get-Rich/blob/9890900cdfe8df7c10604db15ccc519e8906aacb/tensorflow/Lib/site-packages/scipy/stats/contingency.py"
+ },
+ {
+  "sha": "11f876737eddba20b64ea5bf9001c15894b6aaf2",
+  "repo": "audurierth/ue5-englishproject",
+  "path": "_Intermediate/PipInstall/Lib/site-packages/scipy/stats/stats.py",
+  "html_url": "https://github.com/audurierth/ue5-englishproject/blob/07af8621fa0812d01127be213ab954e5025b79d3/_Intermediate/PipInstall/Lib/site-packages/scipy/stats/stats.py"
+ },
+ {
+  "sha": "4873c2d7f373aabc5cd2070d7a502e1353755fa8",
+  "repo": "EvelynEZ/MedicAnalysis",
+  "path": "MPN/filter_data.py",
+  "html_url": "https://github.com/EvelynEZ/MedicAnalysis/blob/afa8dbe8d496534b9c6aaf90b388ab2781379edf/MPN/filter_data.py"
+ },
+ {
+  "sha": "5a51930848be6dbc51986a0ebef4dfa982621e83",
+  "repo": "sangchun1/Movie_Rating_Predict",
+  "path": "Web/venvs/movie_rating_predict/Lib/site-packages/scipy/stats/stats.py",
+  "html_url": "https://github.com/sangchun1/Movie_Rating_Predict/blob/194f8fc1cc8ce5ff736bd07788a2190de287ca14/Web/venvs/movie_rating_predict/Lib/site-packages/scipy/stats/stats.py"
+ },
+ {
+  "sha": "b6a73e7b7814175c9e19977fc2ebff2367fc1dca",
+  "repo": "Mate1Coll/Eurovision_Contest_Analysis",
+  "path": ".venv/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/Mate1Coll/Eurovision_Contest_Analysis/blob/28efe90c5b087d433962fba7407ac82e66ac6709/.venv/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "905d37ab620bff7500fb5a484c96a2396e201506",
+  "repo": "Torm198/datasci4health",
+  "path": "project3/pipeline/build_kegg_ko_dict.py",
+  "html_url": "https://github.com/Torm198/datasci4health/blob/fb10c8f6dc4ca1fc55ed072c4bb5787b0c3d54d3/project3/pipeline/build_kegg_ko_dict.py"
+ },
+ {
+  "sha": "c660957c1b20c5cb32f59fb2ab9a551772736e66",
+  "repo": "yassinekolsi/solaira-webapp",
+  "path": "backend/tf_env/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/yassinekolsi/solaira-webapp/blob/ce5b1c51c2a0691abe5d0e50e2a98acbcb66aa0e/backend/tf_env/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "d445c5494fccbf99455218315a8caa1a675efeaf",
+  "repo": "HARSHITAUPPALAPATI/Real-Time-EV-Fleet-Monitoring-and-Predictive-Analytics-Solution",
+  "path": "Management/Lib/site-packages/scipy/stats/_hypotests.py",
+  "html_url": "https://github.com/HARSHITAUPPALAPATI/Real-Time-EV-Fleet-Monitoring-and-Predictive-Analytics-Solution/blob/f103bbe8478033fcbff78595cbe281aaa8dcce40/Management/Lib/site-packages/scipy/stats/_hypotests.py"
+ },
+ {
+  "sha": "9a78501fcdab8ac1036ed0b6548bce73fee263e2",
+  "repo": "chhetribsurya/interval_tree_implementation",
+  "path": "interval_tree_scripts/interval_tree_interesect_python.py",
+  "html_url": "https://github.com/chhetribsurya/interval_tree_implementation/blob/cd6d5d702159e811dbb66272699f14653c634a44/interval_tree_scripts/interval_tree_interesect_python.py"
+ },
+ {
+  "sha": "33cb0970d9eb2d30217b98387494e67411acee05",
+  "repo": "obrien-lab-psu/Failure-to-Form_Native_Entanglements",
+  "path": "Modeling_Odds_of_Misfolding/src/data/RegressionBufferPooled.py",
+  "html_url": "https://github.com/obrien-lab-psu/Failure-to-Form_Native_Entanglements/blob/f226fcacd2c7b0ad6dec2559eebe5a0d5e3ca2aa/Modeling_Odds_of_Misfolding/src/data/RegressionBufferPooled.py"
+ },
+ {
+  "sha": "809df62e3cdaa2887fab2164afbe01e496ac6315",
+  "repo": "Sanjana-web24/datool-analysis",
+  "path": "pro/Lib/site-packages/scipy/stats/contingency.py",
+  "html_url": "https://github.com/Sanjana-web24/datool-analysis/blob/98b94ed4db323c2bc603438fddf58182426fd727/pro/Lib/site-packages/scipy/stats/contingency.py"
+ },
+ {
+  "sha": "bc593f5adc9a700c618c721b6c37c801809d868b",
+  "repo": "JD3M0N/GymResearch-Statistics-Final-Project",
+  "path": "stats_proyect_env/Lib/site-packages/scipy/stats/_odds_ratio.py",
+  "html_url": "https://github.com/JD3M0N/GymResearch-Statistics-Final-Project/blob/a6fb44f75ef921118e56bd57f347e76ebc47c63b/stats_proyect_env/Lib/site-packages/scipy/stats/_odds_ratio.py"
+ },
+ {
+  "sha": "9e440e85e4d210597e0ce833135f1388b23cb478",
+  "repo": "Ulixes-8/Novel-Clustering-Algorithm-Threshold-Binning",
+  "path": "tb_venv/Lib/site-packages/scipy/stats/contingency.py",
+  "html_url": "https://github.com/Ulixes-8/Novel-Clustering-Algorithm-Threshold-Binning/blob/ff61df48d58800534c0d78fbc18c285dc20668fe/tb_venv/Lib/site-packages/scipy/stats/contingency.py"
+ },
+ {
+  "sha": "3764b96bdcacd38c44cda9aa841103f8cff67a0b",
+  "repo": "jainarein/GreenKisan",
+  "path": "CNN/cnn_env/Lib/site-packages/scipy/stats/_hypotests.py",
+  "html_url": "https://github.com/jainarein/GreenKisan/blob/f43d290ff9c73915fa18c5c352a01e28cc5766b0/CNN/cnn_env/Lib/site-packages/scipy/stats/_hypotests.py"
+ },
+ {
+  "sha": "2217dbc82aa402fe464c37434b4dd682fa74fa88",
+  "repo": "KirushnanKithurshika/Computer_Vision_Ass02_4023",
+  "path": "cv_env/Lib/site-packages/scipy/stats/_morestats.py",
+  "html_url": "https://github.com/KirushnanKithurshika/Computer_Vision_Ass02_4023/blob/dc70c27b724765b80a66734357c6f6b9f10b6ecf/cv_env/Lib/site-packages/scipy/stats/_morestats.py"
+ },
+ {
+  "sha": "4973f03338f6cf72a83257fb77b6928502480324",
+  "repo": "xinihe/stock_ambiguity_analysis",
+  "path": "doc/ext/03_Ambiguity_Moments/code/moments_analysis.py",
+  "html_url": "https://github.com/xinihe/stock_ambiguity_analysis/blob/ca8d3a768b19771bcecfe6846660b9737af7dd94/doc/ext/03_Ambiguity_Moments/code/moments_analysis.py"
+ },
+ {
+  "sha": "7cc270dce156fbf03bc002c76e3aaea1ee801515",
+  "repo": "govind72/Brain-stroke-prediction",
+  "path": "brain_stroke/env/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/govind72/Brain-stroke-prediction/blob/7ae0091d3c2161f03a0c0c3dfd06b1b94be4de86/brain_stroke/env/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "3b4b0d0a54fddc916bf26621db1075fc27407bf2",
+  "repo": "Le-n-n-ox/why-it-happened",
+  "path": ".venv-research/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/Le-n-n-ox/why-it-happened/blob/05289aa68d6ec287dd0f6631de47489d38659b97/.venv-research/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "511d111bfb7813eecd52b4189344ae33f5215a39",
+  "repo": "padillacoreanolab/diff_fam_social_memory_ephys",
+  "path": "other_peoples_sutff/AC_Rotation/multirecording_spikeanalysis.py",
+  "html_url": "https://github.com/padillacoreanolab/diff_fam_social_memory_ephys/blob/6b8340a46642cf284657580c13eb77b3a017b757/other_peoples_sutff/AC_Rotation/multirecording_spikeanalysis.py"
+ },
+ {
+  "sha": "573d3efa64e2942bd6fb9cd4996236c1851144fe",
+  "repo": "saurav-c/tasc-exps",
+  "path": "lambdas/txn-lambda/scipy/stats/contingency.py",
+  "html_url": "https://github.com/saurav-c/tasc-exps/blob/5a9dc0fb402880b7e1661580483f841e88a11694/lambdas/txn-lambda/scipy/stats/contingency.py"
+ },
+ {
+  "sha": "ebf8cdb4f971b45e023200337b007d7d8fac0eb4",
+  "repo": "H0ll9/Machine-Learning",
+  "path": "GPA-Prediction/env/Lib/site-packages/scipy/stats/_hypotests.py",
+  "html_url": "https://github.com/H0ll9/Machine-Learning/blob/2b8e3c35a19e5600d887c2e5a30f2d041bbdf7f8/GPA-Prediction/env/Lib/site-packages/scipy/stats/_hypotests.py"
+ },
+ {
+  "sha": "6f0c5dde7c31d3d1ee1ae7459e5422e7b68e863d",
+  "repo": "anbu-selvan10/StartupSense_Final",
+  "path": "flask-server/.venv/Lib/site-packages/scipy/stats/_odds_ratio.py",
+  "html_url": "https://github.com/anbu-selvan10/StartupSense_Final/blob/9891b8cbcc48a80465de2225fd048f37d841dc87/flask-server/.venv/Lib/site-packages/scipy/stats/_odds_ratio.py"
+ },
+ {
+  "sha": "34b16b4bbf4cc55f6ba7dd1a6d5a8b9afb5803c5",
+  "repo": "heruyu/another",
+  "path": "server_py/venv/Lib/site-packages/scipy/stats/_morestats.py",
+  "html_url": "https://github.com/heruyu/another/blob/5243cd3a71a5c45cb51bbd5a774648a32365bed7/server_py/venv/Lib/site-packages/scipy/stats/_morestats.py"
+ },
+ {
+  "sha": "a5dd37b08f774d025719b6b2eb94c9a8d9febcd6",
+  "repo": "danielgonzaleelguru/cienciadedatos",
+  "path": "ambienteAph/Lib/site-packages/scipy/stats/_hypotests.py",
+  "html_url": "https://github.com/danielgonzaleelguru/cienciadedatos/blob/bc2ed76392ebc6c89c12eb206ae133ab51f00c3c/ambienteAph/Lib/site-packages/scipy/stats/_hypotests.py"
+ },
+ {
+  "sha": "3943a96a1b3ae0db8678742fee91b6496e6b9c51",
+  "repo": "bajra6/PreSARS",
+  "path": "backend/pro/Lib/site-packages/scipy/stats/_hypotests.py",
+  "html_url": "https://github.com/bajra6/PreSARS/blob/0cf8fdd3c3ced66cfbee86950fba411f67cd634f/backend/pro/Lib/site-packages/scipy/stats/_hypotests.py"
+ },
+ {
+  "sha": "f32cf59103de4cac866df1d0de824ae2a480d21a",
+  "repo": "Sergiofbc/Prueba-tecnica-Rappi",
+  "path": "AnalisisInteligenteOp/venv/Lib/site-packages/scipy/stats/_morestats.py",
+  "html_url": "https://github.com/Sergiofbc/Prueba-tecnica-Rappi/blob/45879fdd9bed0f812254d5e37194c70a1121599f/AnalisisInteligenteOp/venv/Lib/site-packages/scipy/stats/_morestats.py"
+ },
+ {
+  "sha": "1dd724937a66fd04c551bb7cd79220af0f4e847d",
+  "repo": "kylethedrury/physics3p03_mcmaster",
+  "path": "Dark_Matter_Project/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/kylethedrury/physics3p03_mcmaster/blob/f864fef093d1b959ef68c2544b324e232a86ff33/Dark_Matter_Project/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "17dacbc75cecb5c8e56f1f1e550f33c946d9e889",
+  "repo": "Shlok-21/SignLanguageDetection",
+  "path": "tfod/Lib/site-packages/scipy-1.10.1-py3.10-win-amd64.egg/scipy/stats/_odds_ratio.py",
+  "html_url": "https://github.com/Shlok-21/SignLanguageDetection/blob/2a118bdb3a88aa4c71b01395f50b45171d8f0877/tfod/Lib/site-packages/scipy-1.10.1-py3.10-win-amd64.egg/scipy/stats/_odds_ratio.py"
+ },
+ {
+  "sha": "3a690c1ec000642d3ceaf741309a957bf1b7403b",
+  "repo": "dmlabcode/UL_Processor_2223",
+  "path": "UL_Processor_V2020/Python310/Lib/site-packages/scipy/stats/contingency.py",
+  "html_url": "https://github.com/dmlabcode/UL_Processor_2223/blob/84d51badadeb30ad8ebeaed5206820c68bce6874/UL_Processor_V2020/Python310/Lib/site-packages/scipy/stats/contingency.py"
+ },
+ {
+  "sha": "2858a49125998d082280418af338d8f15529c843",
+  "repo": "MuhammadSuheil/Adaptive-IDE",
+  "path": "analysis_sessions/model_training/.venv-window-training/Lib/site-packages/scipy/stats/_morestats.py",
+  "html_url": "https://github.com/MuhammadSuheil/Adaptive-IDE/blob/9ac6930dbc5f75dd88452e364590f276f4b1d9a4/analysis_sessions/model_training/.venv-window-training/Lib/site-packages/scipy/stats/_morestats.py"
+ },
+ {
+  "sha": "b7dd8936018eae2f74cc6f5966235a86fa821793",
+  "repo": "Anas-HK/vercelPython",
+  "path": "api/site-packages/scipy/stats/tests/data/fisher_exact_results_from_r.py",
+  "html_url": "https://github.com/Anas-HK/vercelPython/blob/987364ff4136f7e25a78cacdaf1749600fc747db/api/site-packages/scipy/stats/tests/data/fisher_exact_results_from_r.py"
+ },
+ {
+  "sha": "e896c4c6a351eae9992000dbd95a7ffeafb21fd5",
+  "repo": "ksatvat/EXTRACTOR",
+  "path": "pattern-master/test/test_metrics.py",
+  "html_url": "https://github.com/ksatvat/EXTRACTOR/blob/f868ce1cee1f9f2b3d4fde34bfdc2c6b0080e438/pattern-master/test/test_metrics.py"
+ },
+ {
+  "sha": "d6ad81262434b780683f03c83c0dd78c25f1ad48",
+  "repo": "Adithya6002/ai-image-bias-audit",
+  "path": "tests/test_stats.py",
+  "html_url": "https://github.com/Adithya6002/ai-image-bias-audit/blob/1f3323f4a4ad7b1fce042e0851df856d7adadf79/tests/test_stats.py"
+ },
+ {
+  "sha": "c2571cf27b0fb821a266b91270c1d2da17037568",
+  "repo": "ContextLab/llmXive",
+  "path": "projects/PROJ-820-llmxive-follow-up-extending-visual-gener/tests/unit/test_statistics.py",
+  "html_url": "https://github.com/ContextLab/llmXive/blob/2f97f390d3f6e5f2c2eacfab87bebbe158ea45db/projects/PROJ-820-llmxive-follow-up-extending-visual-gener/tests/unit/test_statistics.py"
+ },
+ {
+  "sha": "07cd10c8bfda6566151149d42108d5a2febff5f7",
+  "repo": "Harshit2539/AI-Architecture-AI-Construction-Takeoff-",
+  "path": "training/labelme_env/Lib/site-packages/scipy/stats/tests/test_resampling.py",
+  "html_url": "https://github.com/Harshit2539/AI-Architecture-AI-Construction-Takeoff-/blob/7507a74209b1e6e9ddf905702ea24745446f18e2/training/labelme_env/Lib/site-packages/scipy/stats/tests/test_resampling.py"
+ },
+ {
+  "sha": "d320209225f85f92beececc18eb4b60e1ebf908d",
+  "repo": "colehanan1/Ramanlab-Auto-Data-Analysis",
+  "path": "tests/test_corrected_stats.py",
+  "html_url": "https://github.com/colehanan1/Ramanlab-Auto-Data-Analysis/blob/7f125a831c3f9f70296cd1d6f9872772acff4974/tests/test_corrected_stats.py"
+ },
+ {
+  "sha": "14b5ca88d0fca9edb8c3c161c06e52054d594e62",
+  "repo": "sri11223/Sparkathon_swarm",
+  "path": "ai-services/ai-env/Lib/site-packages/scipy/stats/tests/test_odds_ratio.py",
+  "html_url": "https://github.com/sri11223/Sparkathon_swarm/blob/671d9df14d892ca4172c52f67b51d3bd6a9c3b6c/ai-services/ai-env/Lib/site-packages/scipy/stats/tests/test_odds_ratio.py"
+ },
+ {
+  "sha": "cdb216b61495272bdceca31ea1b3b804a26437ac",
+  "repo": "Circuits-and-Systems-Lab-CASlab/refEDA",
+  "path": "Tool/build/python/lib64/python3.9/site-packages/scipy/stats/tests/test_resampling.py",
+  "html_url": "https://github.com/Circuits-and-Systems-Lab-CASlab/refEDA/blob/80855ca669529eae91e08ea1e0097b24b69e4ce1/Tool/build/python/lib64/python3.9/site-packages/scipy/stats/tests/test_resampling.py"
+ },
+ {
+  "sha": "ceea9981d3314928da6503e98270604130135e7d",
+  "repo": "zhenjiawang157/transcriptional_condensates",
+  "path": "f7_TF_condensates_test/f1_TF_motif_cluster_cor_SE/f4_cluster_enrichment_at_SE/py2_enrich_stats_heatmap.py",
+  "html_url": "https://github.com/zhenjiawang157/transcriptional_condensates/blob/cbf7da3574b9de95d3283a83c7b895dfc8452b53/f7_TF_condensates_test/f1_TF_motif_cluster_cor_SE/f4_cluster_enrichment_at_SE/py2_enrich_stats_heatmap.py"
+ },
+ {
+  "sha": "cec524596e2dfaeaafc2e4c6145eda279e29393c",
+  "repo": "oluwafemidan/ChurnedPrediction",
+  "path": "envname/Lib/site-packages/scipy/stats/tests/test_resampling.py",
+  "html_url": "https://github.com/oluwafemidan/ChurnedPrediction/blob/07d8f34678a87c37d594e2d449e543f10e32ecdf/envname/Lib/site-packages/scipy/stats/tests/test_resampling.py"
+ },
+ {
+  "sha": "7783c65d8d0ae2cd40803a5257f808f5e918620e",
+  "repo": "wgreenwood12/AirSim-Drone-Racer",
+  "path": "airsimvenv/Lib/site-packages/scipy/stats/tests/test_hypotests.py",
+  "html_url": "https://github.com/wgreenwood12/AirSim-Drone-Racer/blob/ac77557cb61b3dbaa9538499761c9e4636be19e4/airsimvenv/Lib/site-packages/scipy/stats/tests/test_hypotests.py"
+ },
+ {
+  "sha": "8972d626d71627e52fb90e7753bdc4c35a3ebc69",
+  "repo": "hiuhin12/Funny-Coder",
+  "path": "NCKH_final/env/Lib/site-packages/scipy/stats/tests/test_resampling.py",
+  "html_url": "https://github.com/hiuhin12/Funny-Coder/blob/7c34092d92fad3c99d934abaee492f8801e0bf17/NCKH_final/env/Lib/site-packages/scipy/stats/tests/test_resampling.py"
+ },
+ {
+  "sha": "22d5d4d32c7085e038a7f735a01ae9f07008a3ab",
+  "repo": "adithyarajesh17/Semantic-File-Search-Engine",
+  "path": "src-tauri/venv/Lib/site-packages/scipy/stats/tests/test_resampling.py",
+  "html_url": "https://github.com/adithyarajesh17/Semantic-File-Search-Engine/blob/6c9fceacd72f0b318d9cfdcea7e102632fa82879/src-tauri/venv/Lib/site-packages/scipy/stats/tests/test_resampling.py"
+ },
+ {
+  "sha": "074641225e370ad746bb5e8ac700f00e80ca1b18",
+  "repo": "lemonani3466/Harvey-s-Sisigan",
+  "path": "analytics/venv/Lib/site-packages/scipy/stats/tests/test_resampling.py",
+  "html_url": "https://github.com/lemonani3466/Harvey-s-Sisigan/blob/2507adbfb7186701df0215c9f9e078d31f5116d3/analytics/venv/Lib/site-packages/scipy/stats/tests/test_resampling.py"
+ },
+ {
+  "sha": "f4ac7dc89cb102d2414e1df37cd9438dc1ec0590",
+  "repo": "Ja-tin/Emotion-based-Music-Recommender",
+  "path": "venv3.11/Lib/site-packages/scipy/stats/tests/test_stats.py",
+  "html_url": "https://github.com/Ja-tin/Emotion-based-Music-Recommender/blob/c3585bdec63ec13afd8a1b911e151d4d1eeded00/venv3.11/Lib/site-packages/scipy/stats/tests/test_stats.py"
+ },
+ {
+  "sha": "dc9f262edb6d6fd3bd370a131695cbb1be1db0aa",
+  "repo": "daverblair/vlpi",
+  "path": "vlpi/utils/UtilityFunctions.py",
+  "html_url": "https://github.com/daverblair/vlpi/blob/ce9b28b140ec8e35fc373b10a7fe345a0e122c94/vlpi/utils/UtilityFunctions.py"
+ },
+ {
+  "sha": "25de86f19dd6012831d9f94c1b7e77d3b77affc4",
+  "repo": "hgamboa/OpenSignals",
+  "path": "python26/Lib/site-packages/scipy/stats/stats.py",
+  "html_url": "https://github.com/hgamboa/OpenSignals/blob/4b86b4b75707574fe24c0e8654f63abac03b8af1/python26/Lib/site-packages/scipy/stats/stats.py"
+ },
+ {
+  "sha": "129ba35bb5bf8bf9a9e3d794575af05e77c08d5f",
+  "repo": "A-bi/EvidenceEngineStudio",
+  "path": "backend/analysis_backend.py",
+  "html_url": "https://github.com/A-bi/EvidenceEngineStudio/blob/acf08dade6d340fa0b6adeeedb95bfc537373f41/backend/analysis_backend.py"
+ },
+ {
+  "sha": "1ee858a0f6e90f5cd854be8f1b873c4b488cb0bf",
+  "repo": "Meena22p/Cyber-kids-video-game-for-raising-cyber-security-awareness-in-children-s",
+  "path": "cyberenv/Lib/site-packages/nltk/metrics/association.py",
+  "html_url": "https://github.com/Meena22p/Cyber-kids-video-game-for-raising-cyber-security-awareness-in-children-s/blob/cd3f05fda52ef05cbf6e1f83c5737f5dca91132b/cyberenv/Lib/site-packages/nltk/metrics/association.py"
+ },
+ {
+  "sha": "823fb7b653e465d250cddbeda0dcf482d712f231",
+  "repo": "HealthRex/CDSS",
+  "path": "scripts/OrdersetExpectedVsReality/Code/STEP3C_filter_a_la_carte_orders.py",
+  "html_url": "https://github.com/HealthRex/CDSS/blob/fbbac63d90866ec66cf0b6db6385eb93bbef851c/scripts/OrdersetExpectedVsReality/Code/STEP3C_filter_a_la_carte_orders.py"
+ },
+ {
+  "sha": "c5c6f43f9c57ab528b9504d0eea0749ae191c4db",
+  "repo": "anna-alemany/VASAseq",
+  "path": "analysis/sc_aautils.py",
+  "html_url": "https://github.com/anna-alemany/VASAseq/blob/29f86ed70e2bef82d2ae9b3bd0494bafdd91f045/analysis/sc_aautils.py"
+ },
+ {
+  "sha": "5f076c2821403885d1dd49e4e79c906ecde8d929",
+  "repo": "anas-rz/ForensiX",
+  "path": "forensix/fairness.py",
+  "html_url": "https://github.com/anas-rz/ForensiX/blob/ec0e36dcfbcbb92606ba0d688bf8fc99af43597a/forensix/fairness.py"
+ },
+ {
+  "sha": "b53a4eabe114917ff359dacfe975021e3e077235",
+  "repo": "YuuKamegai/massbank-context",
+  "path": "massbank_context/stats/fisher.py",
+  "html_url": "https://github.com/YuuKamegai/massbank-context/blob/a37d5a4bd33792c3843f6d2ad62e5591ebe9329b/massbank_context/stats/fisher.py"
+ },
+ {
+  "sha": "f2c701fc92598cbb7028ac7e16b4a75e4af733b2",
+  "repo": "godmanchang/data-science-projects-2024",
+  "path": "tools/analysis.py",
+  "html_url": "https://github.com/godmanchang/data-science-projects-2024/blob/7e33e269de589162a6d2b7a907aa2fdb906fa328/tools/analysis.py"
+ },
+ {
+  "sha": "f99210f5ac6f0391cc0765a1ba242184cf362e70",
+  "repo": "2imi9/ECCO-DarwinDiff",
+  "path": "scripts/analysis/sham_split_false_positive_rate.py",
+  "html_url": "https://github.com/2imi9/ECCO-DarwinDiff/blob/8220611ea45e33cb3ee3ec01d83244478571cd2b/scripts/analysis/sham_split_false_positive_rate.py"
+ },
+ {
+  "sha": "70c47ab4a7c2746cce8977378bc234c68f196e8f",
+  "repo": "bencan1a/9boxer",
+  "path": "backend/src/ninebox/utils/pure_statistics.py",
+  "html_url": "https://github.com/bencan1a/9boxer/blob/7b3b8de931b81f7b4b6b28eb66681275ce2d6755/backend/src/ninebox/utils/pure_statistics.py"
+ },
+ {
+  "sha": "d88b0c07f22a4e4b1f99eaee1a4834b5ca0c1270",
+  "repo": "Simula-COMPLEX/MORL",
+  "path": "RL/MORL_morl/evaluation.py",
+  "html_url": "https://github.com/Simula-COMPLEX/MORL/blob/7d98c8f1433b3f359d18862f3f44d304f1cad951/RL/MORL_morl/evaluation.py"
+ },
+ {
+  "sha": "9d79002aecfc246bda30ae6af9b102f77212bdbb",
+  "repo": "yusufdxb/ashfall",
+  "path": "src/ashfall/evaluation/significance.py",
+  "html_url": "https://github.com/yusufdxb/ashfall/blob/00e1c1925445d56d495c7541366118feabd0fd09/src/ashfall/evaluation/significance.py"
+ },
+ {
+  "sha": "95be51f04bac3969f1a7d7019a47d0d26b352724",
+  "repo": "adarsh-microsoft/WorkFAST-main",
+  "path": "Cosell_Fabric_workspace/.stubs/pyspark34/scipy/stats/stats.pyi",
+  "html_url": "https://github.com/adarsh-microsoft/WorkFAST-main/blob/9bc19cb8cd93675904333b7729cb1bb5ee2a5876/Cosell_Fabric_workspace/.stubs/pyspark34/scipy/stats/stats.pyi"
+ },
+ {
+  "sha": "2b2f60117bac0a53d89c1af592511f4424acbaa7",
+  "repo": "EnjoyLifeFund/Debian_py36_packages",
+  "path": "scipy/stats/__init__.py",
+  "html_url": "https://github.com/EnjoyLifeFund/Debian_py36_packages/blob/1985d4c73fabd5f08f54b922e73a9306e09c77a5/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "e81a89812de289bf3b733055a72c7113e0a5b281",
+  "repo": "SethTenenbaum/gerizim-paper-a",
+  "path": "tools/generate_audit_tier_sensitivity.py",
+  "html_url": "https://github.com/SethTenenbaum/gerizim-paper-a/blob/0daefbd30481e02f25413b36c51c3243556487ee/tools/generate_audit_tier_sensitivity.py"
+ },
+ {
+  "sha": "e66ba484aa2452e0116781f732ac6f9b8c073108",
+  "repo": "Qiao395369/spr_gq",
+  "path": "vmcnet/train/default_config.py",
+  "html_url": "https://github.com/Qiao395369/spr_gq/blob/131c134433875370928744cbfd83521cfbb162f5/vmcnet/train/default_config.py"
+ },
+ {
+  "sha": "42e1bf430d6eb6e7e0f4fe6edb29df33aa28f60f",
+  "repo": "AllenInstitute/ColumnCensusCSM",
+  "path": "column/pipelines/main/generate_column_cards.py",
+  "html_url": "https://github.com/AllenInstitute/ColumnCensusCSM/blob/4fe19b9ffad6846569a52a9567f7055c4a6daee9/column/pipelines/main/generate_column_cards.py"
+ },
+ {
+  "sha": "769e428c7f5edd6b5e1579c8d2e8f55a7c533725",
+  "repo": "madc1981/Cryptococcus_taxogenomics",
+  "path": "Figs6_and_S7/0_rRNA_pipeline.py",
+  "html_url": "https://github.com/madc1981/Cryptococcus_taxogenomics/blob/6a07717cfe284f2b7c157c38b6be14e3457084bb/Figs6_and_S7/0_rRNA_pipeline.py"
+ },
+ {
+  "sha": "3a37954ba870de7e1def03be49912c5d6db34e49",
+  "repo": "BSLeger/SUD_cross_species",
+  "path": "network_validation_functions.py",
+  "html_url": "https://github.com/BSLeger/SUD_cross_species/blob/8e4cd5369ff10041d1e5e6e61480e7a859f273d4/network_validation_functions.py"
+ },
+ {
+  "sha": "5d4343a9aa8b9390eaac1443fe58e5c900a4a919",
+  "repo": "datascintist-abusufian/TM-AHF-A-Text-Mining-a",
+  "path": "tm_ahf_revision_analysis.py",
+  "html_url": "https://github.com/datascintist-abusufian/TM-AHF-A-Text-Mining-a/blob/ae201e6ea62a4be27172dbc55ce6d97a318d9aed/tm_ahf_revision_analysis.py"
+ },
+ {
+  "sha": "190dd79a264cef3b4ff5e82059f5ca0b0374095f",
+  "repo": "Gdockery/synerex-platform",
+  "path": "venv/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/Gdockery/synerex-platform/blob/2f093723ce063cd40c129537de513996d7032034/venv/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "48e4d532047e9524d1a0e0aade52a1f303966761",
+  "repo": "zmburr/backtester",
+  "path": "research/experiments/filter_sweep.py",
+  "html_url": "https://github.com/zmburr/backtester/blob/64f8559fa3def4469e89c2406829391ef1dcd56d/research/experiments/filter_sweep.py"
+ },
+ {
+  "sha": "637c5a5d95ce1bd44ba8e4139a0937aba8dd3da6",
+  "repo": "ejmockler/indra-omics",
+  "path": "indra_omics/de/peak/motif_enrichment.py",
+  "html_url": "https://github.com/ejmockler/indra-omics/blob/ff857f619c259f4d9128886376ebc1eae49e45cf/indra_omics/de/peak/motif_enrichment.py"
+ },
+ {
+  "sha": "736066fabaf2b682cff496d12ba34878580f4e58",
+  "repo": "Tanmay-Dalvi/StockSmart",
+  "path": "BackEnd/venv/Lib/site-packages/statsmodels/sandbox/multilinear.py",
+  "html_url": "https://github.com/Tanmay-Dalvi/StockSmart/blob/351f7935ecf1fc58f096ece7b2ebbbc7da6c565a/BackEnd/venv/Lib/site-packages/statsmodels/sandbox/multilinear.py"
+ },
+ {
+  "sha": "5b67935e45608c07bc4f3843b9cc22e0d785fd64",
+  "repo": "kevinsean-10/data-analytics",
+  "path": "VENV/Lib/site-packages/statsmodels/sandbox/multilinear.py",
+  "html_url": "https://github.com/kevinsean-10/data-analytics/blob/9a34dbc1760a0431e778ff2ec9ad9f58e0e21cb4/VENV/Lib/site-packages/statsmodels/sandbox/multilinear.py"
+ },
+ {
+  "sha": "b905654a99a08b2a856923279aa3a112363cb6cf",
+  "repo": "hackbuddy1/portfolio-optimizer-api",
+  "path": "venv/Lib/site-packages/scipy/stats/_hypotests.py",
+  "html_url": "https://github.com/hackbuddy1/portfolio-optimizer-api/blob/565b6e1697d8671f44bbef62fba4351d62b71855/venv/Lib/site-packages/scipy/stats/_hypotests.py"
+ },
+ {
+  "sha": "c22d5ae7e556dcca03d4ac1a6ecfaeeb0f44ca37",
+  "repo": "Evans-colon/Time_Series_Analysis_Forcasting_Stock_Price",
+  "path": "time_series/Lib/site-packages/scipy/stats/_morestats.py",
+  "html_url": "https://github.com/Evans-colon/Time_Series_Analysis_Forcasting_Stock_Price/blob/cf7229d8558013ffcff0780b5ba7a2e2b95d7253/time_series/Lib/site-packages/scipy/stats/_morestats.py"
+ },
+ {
+  "sha": "bfe83094f13154c16de5589e9da41d672bb4b8e7",
+  "repo": "16201535wangshenyu/Code_Pass",
+  "path": "back_end/venv/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/16201535wangshenyu/Code_Pass/blob/d8d476d1257e22089000133dfbbab4fcf76762fd/back_end/venv/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "3ead2e29323cd51229e4e5bb018d8bf52bd87fb6",
+  "repo": "ujjwalnayansingh/JobShield-AI",
+  "path": "jobshield/Lib/site-packages/scipy/stats/_morestats.py",
+  "html_url": "https://github.com/ujjwalnayansingh/JobShield-AI/blob/8ae381b3ef83c66b760139dfbe860110303dda74/jobshield/Lib/site-packages/scipy/stats/_morestats.py"
+ },
+ {
+  "sha": "180f50a1756f71b579f083a726bfc81195c4da43",
+  "repo": "Mao07077/cbrcs-final",
+  "path": "src/backend/.venv/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/Mao07077/cbrcs-final/blob/6ec4fbdcb3399f22fbef950d5557b840bd65edd2/src/backend/.venv/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "f416e1a4f1b64c39beb022ccb2e0c8653c1f1166",
+  "repo": "sos-sejong-opensource-software/SeggleClone",
+  "path": "\ucd5c\uc1a1\ubbfc/2\uc8fc\ucc28/env/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/sos-sejong-opensource-software/SeggleClone/blob/000a4c945c6d2e7642bef8a74f25799445735ba8/\ucd5c\uc1a1\ubbfc/2\uc8fc\ucc28/env/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "5e94e23e52b150ad6f172804bf116607897ede03",
+  "repo": "Yashmaini30/Histology-Candida-Analysis",
+  "path": "src/visualization/statistical_analysis.py",
+  "html_url": "https://github.com/Yashmaini30/Histology-Candida-Analysis/blob/152876cace87cea3d2ef525402544576f8c20fc2/src/visualization/statistical_analysis.py"
+ },
+ {
+  "sha": "8db9ebb1721f2168c9ea5b79d8f74fe9f1a17d75",
+  "repo": "JakeLehle/Network-Architecture-of-APOBEC3-Driven-Mutagenesis-in-HPV-Head-and-Neck-Cancers",
+  "path": "scripts/NEOANTIGEN/TROUBLE_SHOOTING/BACKUP/diagnostic_section7_numbers.py",
+  "html_url": "https://github.com/JakeLehle/Network-Architecture-of-APOBEC3-Driven-Mutagenesis-in-HPV-Head-and-Neck-Cancers/blob/28d35ef047d02d195707eb04d487ef2ac5cd8fe5/scripts/NEOANTIGEN/TROUBLE_SHOOTING/BACKUP/diagnostic_section7_numbers.py"
+ },
+ {
+  "sha": "fb331bd6bf8d5ef41fedfdebbf9c88931c2a380a",
+  "repo": "OlegBezr/WebApp",
+  "path": "my_venv/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/OlegBezr/WebApp/blob/df82ca47cd2995e134f6d44e4fc3a0c0fecd2f3f/my_venv/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "52898fe24af398ced1a33056af4983ef78689b96",
+  "repo": "mayurpatil10001/Digital-Balance",
+  "path": "digital-balance/.venv/Lib/site-packages/scipy/stats/_hypotests.py",
+  "html_url": "https://github.com/mayurpatil10001/Digital-Balance/blob/04785c0eed716809e4705ba75e5550d8dfd4d10c/digital-balance/.venv/Lib/site-packages/scipy/stats/_hypotests.py"
+ },
+ {
+  "sha": "5f160e37340098f50bf8b7285e426c2c00672077",
+  "repo": "Krushna2142/HireX",
+  "path": "python-ai-service/.venv/Lib/site-packages/scipy/stats/contingency.py",
+  "html_url": "https://github.com/Krushna2142/HireX/blob/5108eddbad3c335eaba0fc23c58dbb1aaafa24b5/python-ai-service/.venv/Lib/site-packages/scipy/stats/contingency.py"
+ },
+ {
+  "sha": "c45112f3f1d7ae346681732d75943c75e6ef3fad",
+  "repo": "VEDHANNTH29/Disaster-relief-and-resource-allocation-system",
+  "path": "backend/ai_service/venv/Lib/site-packages/scipy/stats/contingency.py",
+  "html_url": "https://github.com/VEDHANNTH29/Disaster-relief-and-resource-allocation-system/blob/36e0e769df07a5abca6d83ad2c363483a19b33b2/backend/ai_service/venv/Lib/site-packages/scipy/stats/contingency.py"
+ },
+ {
+  "sha": "ce3a287e10d647c1dbd5ee80efbb1ed1771d950b",
+  "repo": "anjaria-rishabh/language-guided-robotic-grasping",
+  "path": "tops_deliverable-Kabir/ROS/src/tops_experiments/tops_experiments/statistics_backend.py",
+  "html_url": "https://github.com/anjaria-rishabh/language-guided-robotic-grasping/blob/6dfeb68cd56a6ce07ab77c6c8d552b309675b49c/tops_deliverable-Kabir/ROS/src/tops_experiments/tops_experiments/statistics_backend.py"
+ },
+ {
+  "sha": "10b5bafb6e6a2a91f9ad079cd3b1261be0206271",
+  "repo": "Chandures-Priyavindya/ECMS",
+  "path": "ECMS/Frontend/clustering -api/venv/Lib/site-packages/scipy/stats/_hypotests.py",
+  "html_url": "https://github.com/Chandures-Priyavindya/ECMS/blob/0ecb99f4429ade409c2a40081c9794defe7ab83c/ECMS/Frontend/clustering -api/venv/Lib/site-packages/scipy/stats/_hypotests.py"
+ },
+ {
+  "sha": "3dd588c4972b39e720a4359099ff8157460f5497",
+  "repo": "izaslavsky/suave-url-viewer",
+  "path": "streamlit051825/Lib/site-packages/scipy/stats/_odds_ratio.py",
+  "html_url": "https://github.com/izaslavsky/suave-url-viewer/blob/5b71786badce3f026791fe89810882d6aae79a6a/streamlit051825/Lib/site-packages/scipy/stats/_odds_ratio.py"
+ },
+ {
+  "sha": "9b239847cee7615d65fbdaa12cdd572a316c22c0",
+  "repo": "benjamindowns1/MLOps_new",
+  "path": "Customer_satisfaction/Lib/site-packages/scipy/stats/_hypotests.py",
+  "html_url": "https://github.com/benjamindowns1/MLOps_new/blob/1c606cb938b8ef9a2a59525461f04775b37b279f/Customer_satisfaction/Lib/site-packages/scipy/stats/_hypotests.py"
+ },
+ {
+  "sha": "c9b63562509176868606cf7855ec192f8b10dcc8",
+  "repo": "mortazavilab/lapa",
+  "path": "tests/test_result.py",
+  "html_url": "https://github.com/mortazavilab/lapa/blob/eb16fee51637b9c4af1cfc2a1ed5a349b7ba858b/tests/test_result.py"
+ },
+ {
+  "sha": "b594a473c095b94a7c3271b57633007ca8296c7e",
+  "repo": "gabonavarroo/faultmap",
+  "path": "tests/test_slicing/test_statistics.py",
+  "html_url": "https://github.com/gabonavarroo/faultmap/blob/d4f98148d66e10e60934f2d470c3b776c8084a80/tests/test_slicing/test_statistics.py"
+ },
+ {
+  "sha": "498c46f025aa98da8be262ac02441bdab6d6947e",
+  "repo": "Bbabbangiiieee/ITD105_modelling",
+  "path": "test/Lib/site-packages/scipy/stats/tests/test_stats.py",
+  "html_url": "https://github.com/Bbabbangiiieee/ITD105_modelling/blob/e4824619d5a6bcdb86be59b75fa427c9b7f5c029/test/Lib/site-packages/scipy/stats/tests/test_stats.py"
+ },
+ {
+  "sha": "50834c8cac03999d0bf768aacd079468aee9409c",
+  "repo": "yopa-ktc/TP_AWS_SYLOU",
+  "path": "aws/Lib/site-packages/scipy/stats/tests/test_hypotests.py",
+  "html_url": "https://github.com/yopa-ktc/TP_AWS_SYLOU/blob/42be5a5b891c6675784b6fe994d225c2f9bc6097/aws/Lib/site-packages/scipy/stats/tests/test_hypotests.py"
+ },
+ {
+  "sha": "0b1fbb65f6ef6b61951909bea238db7c4cf64a6f",
+  "repo": "9ariz1/Final_Year_Project",
+  "path": "SAS/venv/Lib/site-packages/scipy/stats/tests/test_hypotests.py",
+  "html_url": "https://github.com/9ariz1/Final_Year_Project/blob/2cbf7aea555023cfb2a2e20dab2bde4adfc95c3e/SAS/venv/Lib/site-packages/scipy/stats/tests/test_hypotests.py"
+ },
+ {
+  "sha": "797857ff69009b530f6b460c5af1132b14798172",
+  "repo": "allanbz/Projeto_RedesOpticas_GNPY_PMM",
+  "path": "AmbienteVirtual/Lib/site-packages/scipy/stats/tests/test_stats.py",
+  "html_url": "https://github.com/allanbz/Projeto_RedesOpticas_GNPY_PMM/blob/7392447639d3c8c0ec0241b0a1521410e50b7fe9/AmbienteVirtual/Lib/site-packages/scipy/stats/tests/test_stats.py"
+ },
+ {
+  "sha": "ecd49fbd61beb5098d84d3d3ffc53966e9fbaaab",
+  "repo": "rgbussell/correction-loop-demo",
+  "path": "src/clloop/gates.py",
+  "html_url": "https://github.com/rgbussell/correction-loop-demo/blob/be812252c232190924c027af923f94a11b95c070/src/clloop/gates.py"
+ },
+ {
+  "sha": "9a7ef4128bfe3ad58d8b9943f415ec606280fd95",
+  "repo": "sunsz2005/K-MDLRDP",
+  "path": "python/analyze_ppi_essential_proteins.py",
+  "html_url": "https://github.com/sunsz2005/K-MDLRDP/blob/288027281228fb72df2e5940aed4c819168607b5/python/analyze_ppi_essential_proteins.py"
+ },
+ {
+  "sha": "f2f7dbbe92d19610f149cd228f0be9f51eff2131",
+  "repo": "kmattioli/2019__lncRNA_CRISPRi",
+  "path": "analysis/02__screen/04__results/04__results.py",
+  "html_url": "https://github.com/kmattioli/2019__lncRNA_CRISPRi/blob/ffb65329cff605a147aaa30ec1720c6dabbc9ee4/analysis/02__screen/04__results/04__results.py"
+ },
+ {
+  "sha": "6a35770af080ffadaa3726b7142bb4de5881f20e",
+  "repo": "RayLights/pertOV",
+  "path": "On-vehicle/rq4/RQ4_finetuning_2_generate_table.py",
+  "html_url": "https://github.com/RayLights/pertOV/blob/4f94a6faf2ec84966d51504206d8dfb8972ec9ba/On-vehicle/rq4/RQ4_finetuning_2_generate_table.py"
+ },
+ {
+  "sha": "6879c9c07cb0708b645731c6a397c244c79dfecd",
+  "repo": "akashkotha/final-hack-o-week",
+  "path": "New Project 2/New Project 2/backend/.venv/Lib/site-packages/scipy/stats/stats.py",
+  "html_url": "https://github.com/akashkotha/final-hack-o-week/blob/9a490f62d61359f74fea0709facde5ba273dbfab/New Project 2/New Project 2/backend/.venv/Lib/site-packages/scipy/stats/stats.py"
+ },
+ {
+  "sha": "d82998676b356df82e89ef38c449484f1a1e64b8",
+  "repo": "raktim-mondol/cc-mod-academic-harness",
+  "path": "core/skills/clinical-decision-support/scripts/create_cohort_tables.py",
+  "html_url": "https://github.com/raktim-mondol/cc-mod-academic-harness/blob/b6e477d5f42cabf4154c88c9484a061dbf5462a2/core/skills/clinical-decision-support/scripts/create_cohort_tables.py"
+ },
+ {
+  "sha": "e996f9567248383d96beba09243ad1a1fd977652",
+  "repo": "AndreSC1425/Investment-Risk-Modeler",
+  "path": "python/venv/Lib/site-packages/scipy/stats/tests/test_hypotests.py",
+  "html_url": "https://github.com/AndreSC1425/Investment-Risk-Modeler/blob/80edc73b742f807162a4484d54e1cb09e8153a0c/python/venv/Lib/site-packages/scipy/stats/tests/test_hypotests.py"
+ },
+ {
+  "sha": "33412cf1852168ef61c9da34cc2e95061381dbc6",
+  "repo": "dhananjaynerkar/Admission_LR",
+  "path": "Admission/Lib/site-packages/scipy/stats/tests/test_resampling.py",
+  "html_url": "https://github.com/dhananjaynerkar/Admission_LR/blob/c2777cd3a9729770afc95df0ee49dc185f5db59a/Admission/Lib/site-packages/scipy/stats/tests/test_resampling.py"
+ },
+ {
+  "sha": "85c0424b83e98dc3ad9d82cddb0670c967e0c314",
+  "repo": "kishore4362/DMET_SQD_active_space_builder",
+  "path": "tangelo-env/lib64/python3.12/site-packages/scipy/stats/tests/test_hypotests.py",
+  "html_url": "https://github.com/kishore4362/DMET_SQD_active_space_builder/blob/e8ae3b1d9bc216c22f64143bf175b69ead175697/tangelo-env/lib64/python3.12/site-packages/scipy/stats/tests/test_hypotests.py"
+ },
+ {
+  "sha": "aa83e05d7da6b3d21d5515a332344c2347f0d7eb",
+  "repo": "SamD444/MineGuard",
+  "path": "mineguard_backend/venv/Lib/site-packages/scipy/stats/tests/test_contingency.py",
+  "html_url": "https://github.com/SamD444/MineGuard/blob/56892ad58b47109cd9ea1fb1cc38cca3f279b99b/mineguard_backend/venv/Lib/site-packages/scipy/stats/tests/test_contingency.py"
+ },
+ {
+  "sha": "50f3849f904111f4a1bc275027379a3747df68d1",
+  "repo": "whoisjose569/CursoDjango",
+  "path": "ProjetoFusion/venv/Lib/site-packages/scipy/stats/tests/test_stats.py",
+  "html_url": "https://github.com/whoisjose569/CursoDjango/blob/a60e0732a04d0fb1e87d8f015933c52bcde29b08/ProjetoFusion/venv/Lib/site-packages/scipy/stats/tests/test_stats.py"
+ },
+ {
+  "sha": "d203292ce3a946b3117776391332b6ce7569bccc",
+  "repo": "HalcyonVector/Triageguard",
+  "path": "triageguard/redteam.py",
+  "html_url": "https://github.com/HalcyonVector/Triageguard/blob/3db28ed3a18062b5ccc00e37e64eb174d4116532/triageguard/redteam.py"
+ },
+ {
+  "sha": "f6ad11a98f9b3b9d73743e473c02ca728fd7d0d6",
+  "repo": "Illumina/Cyrius",
+  "path": "caller/call_variants.py",
+  "html_url": "https://github.com/Illumina/Cyrius/blob/a2ee08a9d4e7712e76646b4a19357e11d4f6463a/caller/call_variants.py"
+ },
+ {
+  "sha": "20de4a733c6bce23dde1a13cbb20d369eed72016",
+  "repo": "MuhammadRizkiEkaPratama/research-method-lab5-llm4apr",
+  "path": "stats_check.py",
+  "html_url": "https://github.com/MuhammadRizkiEkaPratama/research-method-lab5-llm4apr/blob/696ad6a03a3781337d43d37ac137f9f59b69ae2f/stats_check.py"
+ },
+ {
+  "sha": "57b3b6c79ded6f07a2b56f39406743cef2f53caa",
+  "repo": "UF-HOBI-Yin-Lab/AD_sex_subtype",
+  "path": "src/analysis/step3_2_cluster_pvalue_bonferroni.py",
+  "html_url": "https://github.com/UF-HOBI-Yin-Lab/AD_sex_subtype/blob/83251ece216db3f35b6599224aa98d32d7d06a58/src/analysis/step3_2_cluster_pvalue_bonferroni.py"
+ },
+ {
+  "sha": "84dc01545a72486122a1117fe87cd168ecd0e0a8",
+  "repo": "cheng-luc/NLP_approch_to_language_typology",
+  "path": "statistical_approach/question_distributions.py",
+  "html_url": "https://github.com/cheng-luc/NLP_approch_to_language_typology/blob/941fbe5c3ee42ca9e124ac1909ff5366bb66908e/statistical_approach/question_distributions.py"
+ },
+ {
+  "sha": "142686e08ab56e8cd2a734ef3e327b0f50a10f54",
+  "repo": "kranthii-k/resume-screening",
+  "path": "resume/Lib/site-packages/scipy/stats/stats.py",
+  "html_url": "https://github.com/kranthii-k/resume-screening/blob/40e5fff47fab5dfe03aa0d05a141616a63bb35c7/resume/Lib/site-packages/scipy/stats/stats.py"
+ },
+ {
+  "sha": "37c67c0166b9a5a50d7783ea1288ae1a6a251ece",
+  "repo": "evalvitals/evalrx",
+  "path": "evalrx/agent_assets/skills/outcome-driver-analysis/scripts/univariate_eda.py",
+  "html_url": "https://github.com/evalvitals/evalrx/blob/6bec6eca31fe74bdfda46e2d89ec217903db47b1/evalrx/agent_assets/skills/outcome-driver-analysis/scripts/univariate_eda.py"
+ },
+ {
+  "sha": "cdbad33b3c6ad8b80f87d2258efb82c2fd3a6424",
+  "repo": "HistoAtlas/HistoAtlas",
+  "path": "scripts/analyses/compute_molecular_correlations.py",
+  "html_url": "https://github.com/HistoAtlas/HistoAtlas/blob/d46dd119359f0b39ab29f85337b0be61dd3bc2c8/scripts/analyses/compute_molecular_correlations.py"
+ },
+ {
+  "sha": "ac32e9e230f89fa31983f1ebde37fc9b343129bf",
+  "repo": "yanmingyu92/py4csr",
+  "path": "py4csr/clinical/statistical_engine.py",
+  "html_url": "https://github.com/yanmingyu92/py4csr/blob/d944e4f04a10ec9e5c30b3afd2b0544b9cb625db/py4csr/clinical/statistical_engine.py"
+ },
+ {
+  "sha": "8acf22702f4e34848d0f159eeedf59fd26d784ed",
+  "repo": "mohbenaicha/TPS-MCI-Location-Prediction",
+  "path": "mci_api/app/monitoring/metrics_utils.py",
+  "html_url": "https://github.com/mohbenaicha/TPS-MCI-Location-Prediction/blob/71ba06df5259939d89341bbb53b0f322c31d0bcd/mci_api/app/monitoring/metrics_utils.py"
+ },
+ {
+  "sha": "5d9df253d5bca096be83cc9db45f691de569f2c9",
+  "repo": "PrathamGarg1/surkashanet",
+  "path": "hinglish_context/scripts/audit_cmi_and_mcnemar.py",
+  "html_url": "https://github.com/PrathamGarg1/surkashanet/blob/7f962917dede7d0df9fef82f946223806112b840/hinglish_context/scripts/audit_cmi_and_mcnemar.py"
+ },
+ {
+  "sha": "6ded08963481eb0c63b80b9bead1fb602df4289a",
+  "repo": "czwiessler/sq-llm-docstring-gen-kt",
+  "path": "downloaded_files/JasonKessler/TermDocMatrix.py",
+  "html_url": "https://github.com/czwiessler/sq-llm-docstring-gen-kt/blob/139b0ef71bb1fde01075a45f4d5c8f7a026f205f/downloaded_files/JasonKessler/TermDocMatrix.py"
+ },
+ {
+  "sha": "1a9513788d8e08e04321699f056cd6524b557b29",
+  "repo": "prathitkurup/Influence-Networks-Among-Corporations",
+  "path": "src/analysis/07_strategic_complementarity_HC3.py",
+  "html_url": "https://github.com/prathitkurup/Influence-Networks-Among-Corporations/blob/d416c4ce13779acdc6bf4e16b495193a7ac46d1a/src/analysis/07_strategic_complementarity_HC3.py"
+ },
+ {
+  "sha": "70a527849a9edb1d6bb9dbc9d4b2f53f52ad3384",
+  "repo": "StacyWK/Stock-price-prediction",
+  "path": "projv/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/StacyWK/Stock-price-prediction/blob/1eb7de4e751fbe6adeb2bbba050da0150ed988a2/projv/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "52f5a661a2492c044845c41c17f0d1c3d2e5d347",
+  "repo": "sanger-pathogens/multimapper",
+  "path": "py3_scripts/summarise_snps_py3.py",
+  "html_url": "https://github.com/sanger-pathogens/multimapper/blob/045975b568e5cd235e951295dc3ba2bcb56e3e10/py3_scripts/summarise_snps_py3.py"
+ },
+ {
+  "sha": "e0346fb94aab279a9873a623c25fdd6a1c53a414",
+  "repo": "DanisYuma/GB_Theory-of-Probability-and-Mathematical-Statistics",
+  "path": "py_lib/Lib/site-packages/scipy/stats/contingency.py",
+  "html_url": "https://github.com/DanisYuma/GB_Theory-of-Probability-and-Mathematical-Statistics/blob/8acb5b004e08fa9d00ab86e3cac3b9d421d0e51a/py_lib/Lib/site-packages/scipy/stats/contingency.py"
+ },
+ {
+  "sha": "919e6c479511aba1e0563b7a02fd4071c6d5c115",
+  "repo": "yutao-arch/2020-HIT-machine-learning-lab",
+  "path": "\u5b9e\u9a8c/\u5b9e\u9a8c\u4e8c/1180300829-\u4f59\u6d9b-2/venv/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/yutao-arch/2020-HIT-machine-learning-lab/blob/aeec7549027ae324b01f39c0f04affc01e579ec0/\u5b9e\u9a8c/\u5b9e\u9a8c\u4e8c/1180300829-\u4f59\u6d9b-2/venv/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "baf2e70c9f0fb7d31eebe9b081a22f8446e49780",
+  "repo": "Nagasuruthi-R/Microsoft_cybersecurity_incidents",
+  "path": "microsoft_venv/Lib/site-packages/scipy/stats/_odds_ratio.py",
+  "html_url": "https://github.com/Nagasuruthi-R/Microsoft_cybersecurity_incidents/blob/6b0f30a9f3f278109a40d0d51cf4494915c46e01/microsoft_venv/Lib/site-packages/scipy/stats/_odds_ratio.py"
+ },
+ {
+  "sha": "b8baf14d3c75102d9ab8cf121d23ab5067d7596f",
+  "repo": "abhranshu/Bharat-Builds-2",
+  "path": "backend/.venv-graph/Lib/site-packages/scipy/stats/_odds_ratio.py",
+  "html_url": "https://github.com/abhranshu/Bharat-Builds-2/blob/948691deebce2a33af7d50bc9ea11d4dc6629b2e/backend/.venv-graph/Lib/site-packages/scipy/stats/_odds_ratio.py"
+ },
+ {
+  "sha": "48ae3c0cd59b91648634202c3bd592ae8882c1ca",
+  "repo": "ding-lab/PanCanAtlasGermline",
+  "path": "analysis/association_test/single_var_association_ethni.py",
+  "html_url": "https://github.com/ding-lab/PanCanAtlasGermline/blob/e57bfec6660bccf359154ae551ebffb06c42470b/analysis/association_test/single_var_association_ethni.py"
+ },
+ {
+  "sha": "8b3b1dc905d05cd6816693724d2a93283459c10f",
+  "repo": "jackiectl/research-agent-pitfalls",
+  "path": "evals/test_grade.py",
+  "html_url": "https://github.com/jackiectl/research-agent-pitfalls/blob/6e4c5c0a6938bc5fa97437fcc6d909343641c9cc/evals/test_grade.py"
+ },
+ {
+  "sha": "e2393f594df62e07e7fa3fdbe0b975283235490e",
+  "repo": "abestshef/binderapps",
+  "path": "venv_name/Lib/site-packages/scipy/stats/tests/test_stats.py",
+  "html_url": "https://github.com/abestshef/binderapps/blob/d07aec340012d3bf0bff0e3f5061146543e2f898/venv_name/Lib/site-packages/scipy/stats/tests/test_stats.py"
+ },
+ {
+  "sha": "ffb38a05c8df2e0bd4d7336ef344aa2f73bd0d6c",
+  "repo": "Nurkhadis/analys",
+  "path": "newvenv/.venv/Lib/site-packages/scipy/stats/tests/test_odds_ratio.py",
+  "html_url": "https://github.com/Nurkhadis/analys/blob/760e94844983878e49b08a70e6a5bb149cffd08d/newvenv/.venv/Lib/site-packages/scipy/stats/tests/test_odds_ratio.py"
+ },
+ {
+  "sha": "ad37543714c4b54971e1fb7b8852615f95f15a77",
+  "repo": "RTDeveloperman/Python_Learning",
+  "path": "Divar_finalproject_/venv/Lib/site-packages/scipy/stats/tests/test_stats.py",
+  "html_url": "https://github.com/RTDeveloperman/Python_Learning/blob/a1bf18a46590943d625f03ceffc78edcb725d159/Divar_finalproject_/venv/Lib/site-packages/scipy/stats/tests/test_stats.py"
+ },
+ {
+  "sha": "dd65158fa75b81073b8f45b4a63e60d27c0f32b4",
+  "repo": "Ankith-Harsha-Akhil/GitInsight",
+  "path": "dev/backend/venv/Lib/site-packages/nltk/metrics/association.py",
+  "html_url": "https://github.com/Ankith-Harsha-Akhil/GitInsight/blob/ede87ee9b7b950d2fc9ca3b9f8de563e7348bb2a/dev/backend/venv/Lib/site-packages/nltk/metrics/association.py"
+ },
+ {
+  "sha": "9861d08c314c791db4cda5d6c3e31c3025304fdb",
+  "repo": "chaimaa-El/Website-Chatbot-Enhancing-User-Engagement-with-Automated-Communication",
+  "path": "face_scrapper/venv/Lib/site-packages/nltk/metrics/association.py",
+  "html_url": "https://github.com/chaimaa-El/Website-Chatbot-Enhancing-User-Engagement-with-Automated-Communication/blob/ffb2512c032ec047caad4632ca938a779fd61461/face_scrapper/venv/Lib/site-packages/nltk/metrics/association.py"
+ },
+ {
+  "sha": "511cb67b288eb142f1443e4cc3311be9318ddb85",
+  "repo": "goldslime123/csc2008Flask",
+  "path": "flaskUI/env/Lib/site-packages/scipy/stats/_stats_py.py",
+  "html_url": "https://github.com/goldslime123/csc2008Flask/blob/24b8a8e045bd4d16382d085ac6b16ebb1a22b835/flaskUI/env/Lib/site-packages/scipy/stats/_stats_py.py"
+ },
+ {
+  "sha": "628d0ae27333a43b42a7d1cf2b566570db9058f7",
+  "repo": "nf-core/viralrecon",
+  "path": "bin/ivar_variants_to_vcf.py",
+  "html_url": "https://github.com/nf-core/viralrecon/blob/12f1d48ae3478a8c06eaf68d04ea6f7502717667/bin/ivar_variants_to_vcf.py"
+ },
+ {
+  "sha": "4e35c0f43be0ca0f0f2b1c1f8162f67de467cdf5",
+  "repo": "moritztng/tt-bio",
+  "path": "perf/rfd4/quality.py",
+  "html_url": "https://github.com/moritztng/tt-bio/blob/579fd27cd07f3b74e30e254a16d5eb861e998629/perf/rfd4/quality.py"
+ },
+ {
+  "sha": "2acb768dd525789bc9cd9a1030462fd9e4044fb4",
+  "repo": "fberti/learning-synopsis",
+  "path": "_parts/calc/qms72_text.py",
+  "html_url": "https://github.com/fberti/learning-synopsis/blob/cd06792e4700e37f344f866f850a8c7b744ba3b1/_parts/calc/qms72_text.py"
+ },
+ {
+  "sha": "f622fde80827fe884913d8ca73986cdc6d45866b",
+  "repo": "eado/starlink-posture-analysis",
+  "path": "scripts/fig6_cdf_protocol.py",
+  "html_url": "https://github.com/eado/starlink-posture-analysis/blob/abc03220ae6b273d26e93a453ddd78afa05ff5be/scripts/fig6_cdf_protocol.py"
+ },
+ {
+  "sha": "cf0004dce3275a61cfaf8106587def92125f4c8e",
+  "repo": "Vela-Research/graph-founder",
+  "path": "graphfounder/stats.py",
+  "html_url": "https://github.com/Vela-Research/graph-founder/blob/135ef7bca0c35d821009f4fd3a6c1e37f3dbdaa3/graphfounder/stats.py"
+ },
+ {
+  "sha": "1f3eb66c5a47c45e285b08c0cb812178a5f1667e",
+  "repo": "LiuQiongwen/owg-mujoco-soarm",
+  "path": "scripts/analyze_diffusion_vs_cfm.py",
+  "html_url": "https://github.com/LiuQiongwen/owg-mujoco-soarm/blob/05a40ba43191cefcb00f20d7820dbe004e57023d/scripts/analyze_diffusion_vs_cfm.py"
+ },
+ {
+  "sha": "0b3cfd8e738c186a875eaf777e488394ff5b36a5",
+  "repo": "LucasCYT/MLEAT",
+  "path": "04_benchmarking_and_figures/S08_ml_vs_gwas_topN_stats.py",
+  "html_url": "https://github.com/LucasCYT/MLEAT/blob/edd8b5876188963b63121b151f25e7bd861304d6/04_benchmarking_and_figures/S08_ml_vs_gwas_topN_stats.py"
+ },
+ {
+  "sha": "8b67715b9733c610b5404238532c65142e077a2c",
+  "repo": "NTWKKM/shinystat-skills",
+  "path": "src/medstat/stats/bivariate.py",
+  "html_url": "https://github.com/NTWKKM/shinystat-skills/blob/0ac0bdcbd7c4ac6cbd223bffbca07e54623a7f3d/src/medstat/stats/bivariate.py"
+ },
+ {
+  "sha": "16449a61eced61ec9e583e62ba2c4889aca1da9c",
+  "repo": "taillades/highthroughputcellularbiology",
+  "path": "src/plots.py",
+  "html_url": "https://github.com/taillades/highthroughputcellularbiology/blob/187170cdd65033928fd298c397567e8b97ea972f/src/plots.py"
+ },
+ {
+  "sha": "02e41ea8782ac6882ad7873333be601aeb9c6153",
+  "repo": "Shaadalam9/display-properties",
+  "path": "avprops/analysis.py",
+  "html_url": "https://github.com/Shaadalam9/display-properties/blob/81899f9e97fdcd3eafa83bb5a2ffd0d6ae67fddd/avprops/analysis.py"
+ },
+ {
+  "sha": "abc0198597dcec5d8fb1399fa33af4dc1671bee9",
+  "repo": "Medical-Informatics-Platform/mip-jupyter",
+  "path": "python-client/mip/results.py",
+  "html_url": "https://github.com/Medical-Informatics-Platform/mip-jupyter/blob/a788bd9ffc65fce90238ecb4c4652ec819740217/python-client/mip/results.py"
+ },
+ {
+  "sha": "38da67b9ed0a3d2342a499b59235854b466f5991",
+  "repo": "NereaHdez/Her2_analysis_release",
+  "path": "tcga_pipeline/step15_summary.py",
+  "html_url": "https://github.com/NereaHdez/Her2_analysis_release/blob/4690182af65a02092e5c4ed2fe5209848971e6e2/tcga_pipeline/step15_summary.py"
+ },
+ {
+  "sha": "077cd7b77baf90dbffb131d278685b1fc6e53cd0",
+  "repo": "danylaksono/mbg-investigate",
+  "path": "analysis/nlp_explore.py",
+  "html_url": "https://github.com/danylaksono/mbg-investigate/blob/e2f0d6b9ac754a308673b88e59cce7d1c2493ccd/analysis/nlp_explore.py"
+ },
+ {
+  "sha": "7e419989dc87150408b5578bf7c0d4f0aa08a89b",
+  "repo": "xandime/EEG_cluster_detection",
+  "path": "metrics/external_metrics.py",
+  "html_url": "https://github.com/xandime/EEG_cluster_detection/blob/75e348ec31120fbca456a2142e96241cb63f737f/metrics/external_metrics.py"
+ },
+ {
+  "sha": "5ea94bc03334364cc3fcd6b9c253dd851d9a5f20",
+  "repo": "davidliu-lab/deconv",
+  "path": "helpers/evaluating_pseudobulks/deg_analysis.py",
+  "html_url": "https://github.com/davidliu-lab/deconv/blob/7ceba73ee4d81a4c971349d1f8a7541b8e33bea1/helpers/evaluating_pseudobulks/deg_analysis.py"
+ },
+ {
+  "sha": "c072fea3825b39c0f701d9766b70219b4471b1b6",
+  "repo": "girirajanlab/16p12.1-Deletion-WGS",
+  "path": "4_Analysis/DD cohort/Figure S4/2_brainspan_enrichment.py",
+  "html_url": "https://github.com/girirajanlab/16p12.1-Deletion-WGS/blob/9cbc88ff56d9755c464781499fdcecebf669c33d/4_Analysis/DD cohort/Figure S4/2_brainspan_enrichment.py"
+ },
+ {
+  "sha": "f734dcc5f6c6d289f97507eb472ebf7c7eaada4c",
+  "repo": "flalix/perturb_agent",
+  "path": "src/libs/backup02/enricher_lib.py",
+  "html_url": "https://github.com/flalix/perturb_agent/blob/f973971babf0a8906980e3f81a066532236d3dd2/src/libs/backup02/enricher_lib.py"
+ },
+ {
+  "sha": "21a3616767d28d8ca9eb0fd957e51841475d3d3f",
+  "repo": "fe-bit/math-infer-finetune",
+  "path": "results_do_not_remove/react/GSM8K/statistical_significance.py",
+  "html_url": "https://github.com/fe-bit/math-infer-finetune/blob/29d64f40592a9418ac9a97f491da9c5c348a7a84/results_do_not_remove/react/GSM8K/statistical_significance.py"
+ },
+ {
+  "sha": "f5c5041b1a080aeecc9b1e509c008ca76a7b6753",
+  "repo": "aefree2/Vibe_Coding_Personal_Projects",
+  "path": "non_functional/mixed_effects_fn.py",
+  "html_url": "https://github.com/aefree2/Vibe_Coding_Personal_Projects/blob/9940809166e2d8a9943470f5bac13320c9df3077/non_functional/mixed_effects_fn.py"
+ },
+ {
+  "sha": "8a8bdcd73a2fd80b87d9c570b40bddbe318a8d60",
+  "repo": "KamleshPatel-20/end-to-end-machine-learning",
+  "path": "myproj/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/KamleshPatel-20/end-to-end-machine-learning/blob/b04915dc79e01f803e2e30fa23844606062592a6/myproj/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "fff7f5bc8be797dc564a5c617d366f5bd359a14b",
+  "repo": "airdac/ML-palmerpenguins",
+  "path": "venv_windows/Lib/site-packages/scipy/stats/_hypotests.py",
+  "html_url": "https://github.com/airdac/ML-palmerpenguins/blob/77ac0710e9faeae30099bc9a7c970d00f8bc9121/venv_windows/Lib/site-packages/scipy/stats/_hypotests.py"
+ },
+ {
+  "sha": "97aead23de6181bdd341a818cc361e1f65d05582",
+  "repo": "sangamo-therapeutics/mint-sgmo-scripts",
+  "path": "bacterial-selection-specificity/hairpin_pattern_finder.py",
+  "html_url": "https://github.com/sangamo-therapeutics/mint-sgmo-scripts/blob/056e37b03182ecc731578de4fb641f5b138897f0/bacterial-selection-specificity/hairpin_pattern_finder.py"
+ },
+ {
+  "sha": "19f24929bb477a3174afd51c2c71075b86e3684d",
+  "repo": "rcyajour03/XAI",
+  "path": "XAI_Assistant_ML/Lib/site-packages/scipy/stats/_morestats.py",
+  "html_url": "https://github.com/rcyajour03/XAI/blob/8d1329769ac18bc2928800969dff664fafc66e51/XAI_Assistant_ML/Lib/site-packages/scipy/stats/_morestats.py"
+ },
+ {
+  "sha": "f425972cbcb3e7357c74ef7cf2a9956e58415427",
+  "repo": "XUWEI1999-2090/rl-llm-agent",
+  "path": "bixbench-rl-agent/src/verifiers/step_verifiers.py",
+  "html_url": "https://github.com/XUWEI1999-2090/rl-llm-agent/blob/164517d77aacf4e150e749cdab89ec5c27ef099c/bixbench-rl-agent/src/verifiers/step_verifiers.py"
+ },
+ {
+  "sha": "028f0101ffe68cf20e795b92ff25098f93d19be7",
+  "repo": "Marazzano/morphseq",
+  "path": "results/mcolon/20260104_tmem67_cluster_projection_to_cep290/projection_utils.py",
+  "html_url": "https://github.com/Marazzano/morphseq/blob/2b012fa242e432552d06489c43a15e1df77e2c0f/results/mcolon/20260104_tmem67_cluster_projection_to_cep290/projection_utils.py"
+ },
+ {
+  "sha": "7a461f79e33590d16adff0abe7eeefddc7a049fb",
+  "repo": "Ajit-Swami/Sprint1",
+  "path": "disease-prediction chatbot/venv/Lib/site-packages/scipy/stats/_hypotests.py",
+  "html_url": "https://github.com/Ajit-Swami/Sprint1/blob/a9933807098522050b332f42030366c1cc35efd7/disease-prediction chatbot/venv/Lib/site-packages/scipy/stats/_hypotests.py"
+ },
+ {
+  "sha": "868d0ce4ed5c86b5509496f72bbc43c8a785f437",
+  "repo": "NezzyGremory/Data-Overview-Research-Assistant",
+  "path": "tests/test_inferential_statistics.py",
+  "html_url": "https://github.com/NezzyGremory/Data-Overview-Research-Assistant/blob/a9532513960717e88eeb7d3259d6d3479235e498/tests/test_inferential_statistics.py"
+ },
+ {
+  "sha": "4e8d0e9a4783668badf0e9b89568b9aa0d9a899b",
+  "repo": "docxology/MetaInformAnt",
+  "path": "archive/scripts_reorganize/apply_test_rewrites.py",
+  "html_url": "https://github.com/docxology/MetaInformAnt/blob/df871e488b4325aa05962aeba34e7dbe45bdb2c5/archive/scripts_reorganize/apply_test_rewrites.py"
+ },
+ {
+  "sha": "5bd7adc5f91e3da308b45bbe524dc97632ff21fd",
+  "repo": "NTWKKM/stat-shiny",
+  "path": "tests/unit/test_statistics.py",
+  "html_url": "https://github.com/NTWKKM/stat-shiny/blob/481f6ffc232bef9b120950953203704ab47495ca/tests/unit/test_statistics.py"
+ },
+ {
+  "sha": "a5762185f7b8b4363e469c3974b20106fad7cb0b",
+  "repo": "sreehariramakrishnan/MPLADS-SENTINEL",
+  "path": "ml_service/.venv/Lib/site-packages/scipy/stats/tests/test_hypotests.py",
+  "html_url": "https://github.com/sreehariramakrishnan/MPLADS-SENTINEL/blob/f3f31f441e416f849a3f42b1bf803e26ec7c1423/ml_service/.venv/Lib/site-packages/scipy/stats/tests/test_hypotests.py"
+ },
+ {
+  "sha": "f19ca4059ffc6a7df5a70b386b8460500406a79b",
+  "repo": "shahadcho/Advanced-Keylogger-using-nuitka-pyinstaller",
+  "path": "forpyinstaller/env/Lib/site-packages/scipy/stats/tests/test_hypotests.py",
+  "html_url": "https://github.com/shahadcho/Advanced-Keylogger-using-nuitka-pyinstaller/blob/7c7d0d7a5ecf27587db936e61df2e01617693cef/forpyinstaller/env/Lib/site-packages/scipy/stats/tests/test_hypotests.py"
+ },
+ {
+  "sha": "89921c58a661e4e5cc8e89e174b8c39ef0ee89db",
+  "repo": "aleximmer/Laplace",
+  "path": "laplace/curvature/asdfghjkl.py",
+  "html_url": "https://github.com/aleximmer/Laplace/blob/8d0ec063c1d2dc992886bce4efb87bee3a229cf2/laplace/curvature/asdfghjkl.py"
+ },
+ {
+  "sha": "43e0f37da95434dfac4768fc25eb2c200c590439",
+  "repo": "Ar-Kaine/NeptunesModeller",
+  "path": "statshack.py",
+  "html_url": "https://github.com/Ar-Kaine/NeptunesModeller/blob/a4af8631b3a9a2e503d4cf39f0dc8d2e09861143/statshack.py"
+ },
+ {
+  "sha": "f8a0a325450fc0908db35d4c95bccba9e7f00398",
+  "repo": "akv2011/agent-instruction-conflict",
+  "path": "injection/analyze.py",
+  "html_url": "https://github.com/akv2011/agent-instruction-conflict/blob/ca72a938fb907c84d14bc8ff0fae236df0d5e64a/injection/analyze.py"
+ },
+ {
+  "sha": "9ae6e864f517f7bd7599883d84016769b2a065e3",
+  "repo": "zhangwenda0518/my_script_for_record",
+  "path": "GFAP-linux2.py",
+  "html_url": "https://github.com/zhangwenda0518/my_script_for_record/blob/edfe3264d7d0e9347b9ea05858d476dd781905a9/GFAP-linux2.py"
+ },
+ {
+  "sha": "207a192642a249d025112bb1e7640a4fcc2c3cb6",
+  "repo": "Altio-AI/open-altio",
+  "path": "src/open_altio/stats/chance.py",
+  "html_url": "https://github.com/Altio-AI/open-altio/blob/c9cb9a737c72154b874eb095a30f6a176b879774/src/open_altio/stats/chance.py"
+ },
+ {
+  "sha": "b9597b6c0b6ebe870bb61bd4aee8f3b178bbd09f",
+  "repo": "davejjwilliams/pr-acceptability",
+  "path": "utils.py",
+  "html_url": "https://github.com/davejjwilliams/pr-acceptability/blob/7292d32428a8e8eff292b890492870fe4f7d91fc/utils.py"
+ },
+ {
+  "sha": "9ea9811cd0338a16d7884281dd83a6b751d7cce5",
+  "repo": "bartongroup/PT_interogate_m6anet_results",
+  "path": "scripts/identify_m6a_in_introns.py",
+  "html_url": "https://github.com/bartongroup/PT_interogate_m6anet_results/blob/388f1116067f27f35998c832d27ff3b2d14f159f/scripts/identify_m6a_in_introns.py"
+ },
+ {
+  "sha": "a07dc86a216664f65f68ee5c5dcac3e8cdb75857",
+  "repo": "SarAlbN1/AD-LAB03",
+  "path": "src/rules.py",
+  "html_url": "https://github.com/SarAlbN1/AD-LAB03/blob/4f8778993fc82ee3ff6d6746b3acd9cfe419428a/src/rules.py"
+ },
+ {
+  "sha": "333e648bcc0d4559bc01edbba1b46c3c4d631efb",
+  "repo": "Navid-089/krispmer-experimentations",
+  "path": "scripts/fresh_n22/T1_enrichment_human.py",
+  "html_url": "https://github.com/Navid-089/krispmer-experimentations/blob/76605b235bb9ccf09cef27b07ddcd85ff9fce557/scripts/fresh_n22/T1_enrichment_human.py"
+ },
+ {
+  "sha": "66ecd6f1265b48d522491899efdd02f585705799",
+  "repo": "anitasyang/lags",
+  "path": "asdl/asdfghjkl/fr.py",
+  "html_url": "https://github.com/anitasyang/lags/blob/ab398c058583f5aed7084f77cf8dde76163f5e91/asdl/asdfghjkl/fr.py"
+ },
+ {
+  "sha": "4bdf62d025b6c25e798acf2ec62cce83612aade5",
+  "repo": "YuHsin-Chen1221/ConformAMP",
+  "path": "scripts/gsea_helper.py",
+  "html_url": "https://github.com/YuHsin-Chen1221/ConformAMP/blob/e40a11a42371d3d3894fb54e16ee2cf0d1ebff5f/scripts/gsea_helper.py"
+ },
+ {
+  "sha": "a19d0a3c210863ba7c51ea02676da87c18fc170d",
+  "repo": "Manga033/hidden-talents",
+  "path": "engine-python/step6_export.py",
+  "html_url": "https://github.com/Manga033/hidden-talents/blob/21def034f5b3b6a8b375122f232cb328bbc88b38/engine-python/step6_export.py"
+ },
+ {
+  "sha": "1dd18ab82bb0468d7316a4b1c3de4e688ceba75e",
+  "repo": "danashulman/Sex_specific_declines_2023",
+  "path": "Statistical Analysis.py",
+  "html_url": "https://github.com/danashulman/Sex_specific_declines_2023/blob/2cffec24a20f6604df5230ac23d7bbdccd8b8fad/Statistical Analysis.py"
+ },
+ {
+  "sha": "e5e7e8b72a6f062befdb3a5d7da4de47ffc71439",
+  "repo": "bilkent-sna/crowd",
+  "path": "crowdenv/Lib/site-packages/scipy-1.12.0-py3.9-win-amd64.egg/scipy/stats/__init__.py",
+  "html_url": "https://github.com/bilkent-sna/crowd/blob/6536588ccb056897f3b88b28dba82dcde6752e2b/crowdenv/Lib/site-packages/scipy-1.12.0-py3.9-win-amd64.egg/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "4964ef201c6dc5da9f881a133e3eb4130bdedb25",
+  "repo": "buttonsolutions/public-studies",
+  "path": "ip-quality-reproduction-oct-14-2026/reproduce_geo.py",
+  "html_url": "https://github.com/buttonsolutions/public-studies/blob/4a0de797ea2417c6651738b0a6f8f481d122ffa6/ip-quality-reproduction-oct-14-2026/reproduce_geo.py"
+ },
+ {
+  "sha": "0c66f665cb5abe0c69e05834160d135baa1a50c9",
+  "repo": "JigJi/my-first-blog",
+  "path": "ENV/Lib/site-packages/scipy/stats/contingency.py",
+  "html_url": "https://github.com/JigJi/my-first-blog/blob/f97ae2aea02d3f5f02df1296388d1fa7c9a0d786/ENV/Lib/site-packages/scipy/stats/contingency.py"
+ },
+ {
+  "sha": "332115fdc6f8e649796f92c21d481114bf5839f7",
+  "repo": "BruthYU/BEAM_ToolOcean",
+  "path": "ToolUniverse/plugin/skills/tooluniverse-statistical-modeling/scripts/stat_tests.py",
+  "html_url": "https://github.com/BruthYU/BEAM_ToolOcean/blob/bf20982fce2cdff8c8f094921b3c18f211e024f0/ToolUniverse/plugin/skills/tooluniverse-statistical-modeling/scripts/stat_tests.py"
+ },
+ {
+  "sha": "4266d7fa1c83c85a218eb68d1b227a0cdbddbc69",
+  "repo": "kartheek2003/ecommerce",
+  "path": "env310/Lib/site-packages/scipy/stats/tests/data/fisher_exact_results_from_r.py",
+  "html_url": "https://github.com/kartheek2003/ecommerce/blob/bc5d6c4ee514e80e8c78d0f87e9e873916d1af10/env310/Lib/site-packages/scipy/stats/tests/data/fisher_exact_results_from_r.py"
+ },
+ {
+  "sha": "52b316e07c1b5bc6e7ef05f43864b4bbc1d7ce7d",
+  "repo": "jorge-holguin/Roulette_ML",
+  "path": "Lib/site-packages/scipy/stats/tests/test_hypotests.py",
+  "html_url": "https://github.com/jorge-holguin/Roulette_ML/blob/7abf1177f7b4479373f25d50e3b60067b071b123/Lib/site-packages/scipy/stats/tests/test_hypotests.py"
+ },
+ {
+  "sha": "bf4cd7ae28e137adfa58f592576b4348f805829b",
+  "repo": "Blackstarf/MemeCharm",
+  "path": "MemeCharm/Resource/Lib/scipy/stats/tests/test_stats.py",
+  "html_url": "https://github.com/Blackstarf/MemeCharm/blob/16fe2455f1a61807dd12115d89841faf3b458b89/MemeCharm/Resource/Lib/scipy/stats/tests/test_stats.py"
+ },
+ {
+  "sha": "f38339533d830840cd8320d2f6c61434881b18b0",
+  "repo": "secureailabs/Boneyard",
+  "path": "genetank_blockchain/SHAP/sharing/sgx/gt_enclave/pyvm/Modules/scipy/stats/tests/test_stats.py",
+  "html_url": "https://github.com/secureailabs/Boneyard/blob/53cad1138872ced0c5b989e0dc0f9cb5cb1f06b8/genetank_blockchain/SHAP/sharing/sgx/gt_enclave/pyvm/Modules/scipy/stats/tests/test_stats.py"
+ },
+ {
+  "sha": "1b6af837bfef9d7d5cc0e55d99a2a232939725ec",
+  "repo": "manuelcorpas/26-SKILL-PORTABILITY",
+  "path": "08-SECOND-ECOSYSTEM/TOOLUNIVERSE/SKILLS/tooluniverse-statistical-modeling/test_skill.py",
+  "html_url": "https://github.com/manuelcorpas/26-SKILL-PORTABILITY/blob/3a8447fd0c3cec120c60fe3eb7ffbc3d67568371/08-SECOND-ECOSYSTEM/TOOLUNIVERSE/SKILLS/tooluniverse-statistical-modeling/test_skill.py"
+ },
+ {
+  "sha": "be4b0e1b73207229880ccc2c01348c84510af518",
+  "repo": "anudeepreddy77/Medical-Insurance",
+  "path": "Medical/Lib/site-packages/scipy/stats/_stats_py.py",
+  "html_url": "https://github.com/anudeepreddy77/Medical-Insurance/blob/b0b71a0248eb188f057d43941426de3b6fa922b7/Medical/Lib/site-packages/scipy/stats/_stats_py.py"
+ },
+ {
+  "sha": "73545dd3124a8955a0a25487f96c9e8d5d55503d",
+  "repo": "glygen-glycan-data/PyGly",
+  "path": "smw/gptwiki/scripts/transitionspecificitydiajson.py",
+  "html_url": "https://github.com/glygen-glycan-data/PyGly/blob/5ed24306387b8fb27bc533fdb418d02b31d63b08/smw/gptwiki/scripts/transitionspecificitydiajson.py"
+ },
+ {
+  "sha": "7a744f76c127fe815d6eee61dfae45fd7d7df8bf",
+  "repo": "anticipate218/math-modeling-skill",
+  "path": "examples/algorithms/statistics.py",
+  "html_url": "https://github.com/anticipate218/math-modeling-skill/blob/e70b85b8a41aeb748789f66860c6bd4d123871cd/examples/algorithms/statistics.py"
+ },
+ {
+  "sha": "c8e6220d63a8862b81ceca78847bd920f9634538",
+  "repo": "ArianKHeirgadam/imaprobitch",
+  "path": "wgr_cdp/research/multires_scanner.py",
+  "html_url": "https://github.com/ArianKHeirgadam/imaprobitch/blob/f89234790b34831168a35919140afdd0cb538653/wgr_cdp/research/multires_scanner.py"
+ },
+ {
+  "sha": "064b31cdb416942d20287d94e3adf48b6c245c44",
+  "repo": "virtual-labs-archive/image-processing-iiith-js",
+  "path": "src/lab/diff/SRIP/venv_windows/Lib/site-packages/scipy/stats/morestats.py",
+  "html_url": "https://github.com/virtual-labs-archive/image-processing-iiith-js/blob/bb1913cd046e5e219d21e5f3fce9f3151dbee581/src/lab/diff/SRIP/venv_windows/Lib/site-packages/scipy/stats/morestats.py"
+ },
+ {
+  "sha": "e67ecbe12091add03d50815fe8307e746af3b85b",
+  "repo": "aegion-dynamic/Battery-Digital-Twins",
+  "path": "venv/lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/aegion-dynamic/Battery-Digital-Twins/blob/ec8b684478bab0a7313d3e401d7b1106de821b00/venv/lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "7470a83ec67847c69f141b09d7056e8c5a27f44b",
+  "repo": "sharmi-jes/Medical-Insurance-Cost-Prediction-Project",
+  "path": "venv/Lib/site-packages/scipy/stats/__init__.py",
+  "html_url": "https://github.com/sharmi-jes/Medical-Insurance-Cost-Prediction-Project/blob/60abc0f598130acb423c37eb05e1961844292cea/venv/Lib/site-packages/scipy/stats/__init__.py"
+ },
+ {
+  "sha": "cd75c415e09849a4fed0d6af7f46b3ab4d56364f",
+  "repo": "chrilef/BactEpiGenPro",
+  "path": "SeqWord MotifMapper 3.2.6 [16.03.2025]-20250317T093543Z-001/SeqWord MotifMapper 3.2.6 [16.03.2025]/lib/tools.py",
+  "html_url": "https://github.com/chrilef/BactEpiGenPro/blob/3c0761cca69a8b27bfe72ab0a4c81eaccf0dcf96/SeqWord MotifMapper 3.2.6 [16.03.2025]-20250317T093543Z-001/SeqWord MotifMapper 3.2.6 [16.03.2025]/lib/tools.py"
+ },
+ {
+  "sha": "97b01e3c932d30482807940d2063d62e08836131",
+  "repo": "Sir-Teo/explainer-videos",
+  "path": "tests/test_stats_kit_glm.py",
+  "html_url": "https://github.com/Sir-Teo/explainer-videos/blob/e99fd23637c7f277f7e47a49ca943aa837f11302/tests/test_stats_kit_glm.py"
+ },
+ {
+  "sha": "c228dfe8201ad2c54a31ec7b1d4fee807faa4bec",
+  "repo": "jdnmcortega-boop/orbital-debris-collision-system",
+  "path": "statistical_tests.py",
+  "html_url": "https://github.com/jdnmcortega-boop/orbital-debris-collision-system/blob/afc6ed714735e0dde838fd08ade9f5afb5f5619b/statistical_tests.py"
+ },
+ {
+  "sha": "f4f3403d66110904f4c271b9309d9186b985fdb1",
+  "repo": "222xiao/deepseek-v3-computer-education-benchmark",
+  "path": "src/deepseek_v3_benchmark/analysis/contingency_tests.py",
+  "html_url": "https://github.com/222xiao/deepseek-v3-computer-education-benchmark/blob/a85c32339275d5fc2754a65a732feed391633c40/src/deepseek_v3_benchmark/analysis/contingency_tests.py"
+ },
+ {
+  "sha": "c247c4674ebcfdb739e408700a5dea1348e0c273",
+  "repo": "Furox-Art/scientific-reasoning-auditor",
+  "path": "tests/test_unified_review.py",
+  "html_url": "https://github.com/Furox-Art/scientific-reasoning-auditor/blob/dee3d83a9a01c80d5b215965164d0745185d13f9/tests/test_unified_review.py"
+ },
+ {
+  "sha": "46e4bab751fe9528da681dc281121659188d8dbe",
+  "repo": "BaselAM/Cousins-Car-Parts-Manager-Project",
+  "path": "venv_38/Lib/site-packages/scipy/stats/tests/test_resampling.py",
+  "html_url": "https://github.com/BaselAM/Cousins-Car-Parts-Manager-Project/blob/4751c6bb85f6d74970dd2af4b9757ac7884e2078/venv_38/Lib/site-packages/scipy/stats/tests/test_resampling.py"
+ },
+ {
+  "sha": "6b0ef5ec41592525d2cdb3722925c8ff1efe62b8",
+  "repo": "Harshi3107/AegisAI",
+  "path": "ml-backend/venv/Lib/site-packages/scipy/stats/tests/test_hypotests.py",
+  "html_url": "https://github.com/Harshi3107/AegisAI/blob/6f85807c6a0fad74ffd99f93226953e9109afeb5/ml-backend/venv/Lib/site-packages/scipy/stats/tests/test_hypotests.py"
+ },
+ {
+  "sha": "091bd6e785225773e71a01fa1eff86ddcf8bf92b",
+  "repo": "hzy102332/pythonfiles",
+  "path": "python_colorization/venv/Lib/site-packages/scipy/stats/tests/test_stats.py",
+  "html_url": "https://github.com/hzy102332/pythonfiles/blob/b5a9f349c7fea0d706255f6e261ccf5e0a869b54/python_colorization/venv/Lib/site-packages/scipy/stats/tests/test_stats.py"
+ },
+ {
+  "sha": "7b9c6705b6de6a152a7f3bad1ac813cd3c5fb45c",
+  "repo": "princeparajuli/Rankine-Radar",
+  "path": "retaining-wall-monitor/venv/Lib/site-packages/scipy/stats/tests/test_resampling.py",
+  "html_url": "https://github.com/princeparajuli/Rankine-Radar/blob/c22e9f7361dc1621e217ecef792d768ed41a1bbd/retaining-wall-monitor/venv/Lib/site-packages/scipy/stats/tests/test_resampling.py"
+ },
+ {
+  "sha": "25d9a1232b45be6aa73599ab08e32987e9682b8b",
+  "repo": "nayeem92/Player-finder-flask",
+  "path": "env/Lib/site-packages/scipy/stats/_morestats.py",
+  "html_url": "https://github.com/nayeem92/Player-finder-flask/blob/75dd7aecb472c2e0ae5d0c5a420692584905e766/env/Lib/site-packages/scipy/stats/_morestats.py"
+ },
+ {
+  "sha": "dcce32da52e9164017f4b1c73c7c4282dbbc28f2",
+  "repo": "mdsunivie/deeperwin",
+  "path": "custom_kfac_jax/kfac_jax/_src/curvature_estimator.py",
+  "html_url": "https://github.com/mdsunivie/deeperwin/blob/68fd1c581d1ecbda77e386c6629c9d584036766f/custom_kfac_jax/kfac_jax/_src/curvature_estimator.py"
+ },
+ {
+  "sha": "e49c66ff2db9381d2c892ae966bf477c076e868d",
+  "repo": "floregol/Alforhuman",
+  "path": "eval_results.py",
+  "html_url": "https://github.com/floregol/Alforhuman/blob/691f18027c08745c18c1cd130b6bf8c264e0a737/eval_results.py"
+ },
+ {
+  "sha": "591ea690409fd1468ff6f379cadc51498236e078",
+  "repo": "ailafirst/codingforme",
+  "path": "scripts/compare_eval_ab.py",
+  "html_url": "https://github.com/ailafirst/codingforme/blob/d32335dbfddaff6f7d27005313e33d74f152a5b7/scripts/compare_eval_ab.py"
+ },
+ {
+  "sha": "a527a549e7033fbd98cfd6433409a55f1b1ade28",
+  "repo": "hivdb/hiv-variation",
+  "path": "scripts/extend_drm_features.py",
+  "html_url": "https://github.com/hivdb/hiv-variation/blob/405b1bb50118a408e88b953fb3502611200168e0/scripts/extend_drm_features.py"
+ },
+ {
+  "sha": "bb9e37a3f203bcdb685bdbdc16acbca8de34ef24",
+  "repo": "widdendream/secdrift_revised",
+  "path": "analysis/aggregation_sensitivity.py",
+  "html_url": "https://github.com/widdendream/secdrift_revised/blob/9b6fe7062d95859daff7f794045cbeced17b89cd/analysis/aggregation_sensitivity.py"
+ },
+ {
+  "sha": "81b4be406f19a3afbb18046bb7fa960589eab971",
+  "repo": "cloudronin/physmap",
+  "path": "tools/talk_package.py",
+  "html_url": "https://github.com/cloudronin/physmap/blob/5bc75470266a7ef1a9a0873b4bc9bdbe7afb238b/tools/talk_package.py"
+ },
+ {
+  "sha": "87281e1fc326008a477ade05470077b3de6db918",
+  "repo": "alzoqm/GA_tree",
+  "path": "selection/boolean_stats.py",
+  "html_url": "https://github.com/alzoqm/GA_tree/blob/03322ca101440979ab5302b0419a19c48bd35a60/selection/boolean_stats.py"
+ },
+ {
+  "sha": "789a6d11f0f33a28aa1b4d6f246dc0f737190120",
+  "repo": "1111110101b/Interactive-Physics",
+  "path": "2304_\uae40\uc131\uc724.py",
+  "html_url": "https://github.com/1111110101b/Interactive-Physics/blob/2baa60a7a433d279350ce7ecc3ac9546868c26cb/2304_\uae40\uc131\uc724.py"
+ },
+ {
+  "sha": "981a34ce231c7c09168a7911aa19d167fb4652bc",
+  "repo": "GiorgioRicciardiello/UkbbRbdSleepPD-public",
+  "path": "library/table_one.py",
+  "html_url": "https://github.com/GiorgioRicciardiello/UkbbRbdSleepPD-public/blob/9fe65df35e537865b2c65d9a94a00db5c653a401/library/table_one.py"
+ },
+ {
+  "sha": "ed5629c0be82016e0df4696f6961a7877c40f7d3",
+  "repo": "flo2-connector/flo2-calc",
+  "path": "src/flo2_calc/server.py",
+  "html_url": "https://github.com/flo2-connector/flo2-calc/blob/7938748b8a9de6c6861ed4dfb86f497a8b571485/src/flo2_calc/server.py"
+ },
+ {
+  "sha": "34cff641b67da1a092c02222fa3ab3568a4076a8",
+  "repo": "JongYun-Kim/neighbor_selection_rl_flocking",
+  "path": "studies/acs-c2-train/src/compare_frontier.py",
+  "html_url": "https://github.com/JongYun-Kim/neighbor_selection_rl_flocking/blob/154755343d34c9a348c3aa7efc0a78dfb6eb438e/studies/acs-c2-train/src/compare_frontier.py"
+ },
+ {
+  "sha": "58948e542753887b1f1b34df2e7b1a01381cd632",
+  "repo": "jbezney61/PHAROS",
+  "path": "src/pharos_cell/reports/sample_drug.py",
+  "html_url": "https://github.com/jbezney61/PHAROS/blob/7435bbe2a34cdec628111f13d0a40f0bf886bb91/src/pharos_cell/reports/sample_drug.py"
+ },
+ {
+  "sha": "8d5ad433c331868f39875695477291d2a0aff463",
+  "repo": "JamesDameris/SMP",
+  "path": "SMP/venv/Lib/site-packages/scipy/stats/contingency.py",
+  "html_url": "https://github.com/JamesDameris/SMP/blob/4c10b4961f03a9b7e16f4a20d4df475cdd93de95/SMP/venv/Lib/site-packages/scipy/stats/contingency.py"
+ },
+ {
+  "sha": "07dc196bb6084a6caf28dbb25de8b0cb8ec56c40",
+  "repo": "nickjhathaway/plasgenomicsutils",
+  "path": "src/plasgenomicsutils/lib/strandbias.py",
+  "html_url": "https://github.com/nickjhathaway/plasgenomicsutils/blob/c4e043c3254d123d50d3a9c8ff67f68f9f9ea072/src/plasgenomicsutils/lib/strandbias.py"
+ },
+ {
+  "sha": "dd6d6adf1a5cb7d2d69bfe4ffd488181014df99c",
+  "repo": "umutkeskin1001-cell/plasmid-priority",
+  "path": "src/plasmid_priority/reporting/enrichment.py",
+  "html_url": "https://github.com/umutkeskin1001-cell/plasmid-priority/blob/0a8b38c0e115d8f2ad18d3d55cac38f97f44f754/src/plasmid_priority/reporting/enrichment.py"
+ },
+ {
+  "sha": "7d114179eef250bf37a79d4f528e192e751a6d01",
+  "repo": "AurindumBanerjee/GPUSwarm",
+  "path": "runs/gpu_round2/run_v2_more_pdns_full1/code/r2_common.py",
+  "html_url": "https://github.com/AurindumBanerjee/GPUSwarm/blob/15d0aef768bd6bbd7bf0d3c80a22f813865604d0/runs/gpu_round2/run_v2_more_pdns_full1/code/r2_common.py"
+ },
+ {
+  "sha": "d1a8e79d3f511e04d9e1871efc5687c7e6ab24d8",
+  "repo": "gilk717/lecellmodel_paper",
+  "path": "scripts/bivariate_morans.py",
+  "html_url": "https://github.com/gilk717/lecellmodel_paper/blob/9cb2f7c26d4b46028c21fbae58676fbe9429ef31/scripts/bivariate_morans.py"
+ },
+ {
+  "sha": "a0cf27c68e31cafa44f9f072b88f05d795f1667e",
+  "repo": "lvladova/hybrid-ids-artefact",
+  "path": "analysis/analyze_decisions.py",
+  "html_url": "https://github.com/lvladova/hybrid-ids-artefact/blob/e67c570ace88c77748c99ac42bc87824c0754280/analysis/analyze_decisions.py"
+ },
+ {
+  "sha": "4ec1e48d262887eb83c052326a1b3fac1a52595d",
+  "repo": "ahmetofficial/Genetic-DYT-Pallidal-Neural-Pattern-Analysis",
+  "path": ".ipynb_checkpoints/utils_statistics-checkpoint.py",
+  "html_url": "https://github.com/ahmetofficial/Genetic-DYT-Pallidal-Neural-Pattern-Analysis/blob/1610ec3a8d54a9697b03bca65d78d84b2b7259d4/.ipynb_checkpoints/utils_statistics-checkpoint.py"
+ },
+ {
+  "sha": "0198e0883891fc4327b975faa63a1c5260812ef5",
+  "repo": "adityakumar0009/Resume_Categorization",
+  "path": "myenv/Lib/site-packages/scipy/stats/_morestats.py",
+  "html_url": "https://github.com/adityakumar0009/Resume_Categorization/blob/39334287a8a2767c68823cbaf14c8a480b926dad/myenv/Lib/site-packages/scipy/stats/_morestats.py"
+ },
+ {
+  "sha": "7d8cc61d32ed1b035e40f8f1a9e55b9ec03bd5d1",
+  "repo": "JohnYeu/pathway_prediction_3",
+  "path": "code/new_dataset_benchmark/scripts/run_new_dataset_13_models_ath_goslim.py",
+  "html_url": "https://github.com/JohnYeu/pathway_prediction_3/blob/164ee8d663b35a468a29e5507e787221990417b1/code/new_dataset_benchmark/scripts/run_new_dataset_13_models_ath_goslim.py"
+ },
+ {
+  "sha": "8da9345041842106da5f05164155f65c3142e9b9",
+  "repo": "lukesimurina/Smart-Contract-Auditing-Pipeline",
+  "path": "envs/.venv-mythril/lib64/python3.9/site-packages/scipy/stats/_morestats.py",
+  "html_url": "https://github.com/lukesimurina/Smart-Contract-Auditing-Pipeline/blob/d6722d5a4f235c33f03c208944511c5b520c2ab8/envs/.venv-mythril/lib64/python3.9/site-packages/scipy/stats/_morestats.py"
+ },
+ {
+  "sha": "bb66397ad5c3063cd45b3025cbbe04dc3531a677",
+  "repo": "RSCJacksonLab/composition-of-constraints",
+  "path": "experiments/figure-6_kras-ddpca-boundary-enrichment/source/figure_notebooks_rev/structural_limiter_boundary_experiments.py",
+  "html_url": "https://github.com/RSCJacksonLab/composition-of-constraints/blob/5f5d7848a066120bbbdc7eb577b7d852231c6fd1/experiments/figure-6_kras-ddpca-boundary-enrichment/source/figure_notebooks_rev/structural_limiter_boundary_experiments.py"
+ },
+ {
+  "sha": "06ae0477de0e1ecd953adca00724241f9ee7f93d",
+  "repo": "caohaotiantian/agent-scaling-benchmark",
+  "path": "tests/test_discrimination_diagnostic.py",
+  "html_url": "https://github.com/caohaotiantian/agent-scaling-benchmark/blob/a5bf72acd4ebb2896d19c246c42255184969471f/tests/test_discrimination_diagnostic.py"
+ },
+ {
+  "sha": "35343c8d874c66d3055e99105df551f813a866a8",
+  "repo": "anomalia0287-ai/modori",
+  "path": "tests/test_frequency_crosstab_reporting.py",
+  "html_url": "https://github.com/anomalia0287-ai/modori/blob/c23164c2cf42857c24776c83ee3cfbd017e74b9e/tests/test_frequency_crosstab_reporting.py"
+ },
+ {
+  "sha": "cd32e5629ff8a8a2dc6482c188c3ddf5e3982e85",
+  "repo": "ContextLab/llmXive",
+  "path": "projects/PROJ-492-evaluating-the-statistical-validity-of-p/code/tests/unit/test_stat_verification.py",
+  "html_url": "https://github.com/ContextLab/llmXive/blob/3e96cc17383f2f175b23e2db190c1e81198a40b5/projects/PROJ-492-evaluating-the-statistical-validity-of-p/code/tests/unit/test_stat_verification.py"
+ },
+ {
+  "sha": "e6b4e9ae5fa647f4e94697969d13810de4c3bab2",
+  "repo": "kalkairis/PhageIPSeq_CFS",
+  "path": "PhageIPSeq_CFS/ComparePopulations/additional_statistical_tests_between_groups.py",
+  "html_url": "https://github.com/kalkairis/PhageIPSeq_CFS/blob/30cea092a10bd782136fbeb817f260d3877ce773/PhageIPSeq_CFS/ComparePopulations/additional_statistical_tests_between_groups.py"
+ },
+ {
+  "sha": "d9204f0a360d24dc8d4dc776f1ea11ab12788e1d",
+  "repo": "nagornuuu/MIW",
+  "path": "miw03/Lib/site-packages/scipy/stats/tests/test_hypotests.py",
+  "html_url": "https://github.com/nagornuuu/MIW/blob/461640b334e1e6742b7f7457e36dfa9e6ea15b65/miw03/Lib/site-packages/scipy/stats/tests/test_hypotests.py"
+ },
+ {
+  "sha": "c62b921461ff1af074c1ace9013664d1d620e8d5",
+  "repo": "MarianaGb12/Lab1-experimentos-con-problemas-de-optimizaci-n",
+  "path": "VenvProject/Lib/site-packages/scipy/stats/tests/test_resampling.py",
+  "html_url": "https://github.com/MarianaGb12/Lab1-experimentos-con-problemas-de-optimizaci-n/blob/6fcc220cd2cfa0e81dd9eb6330de093ff37647af/VenvProject/Lib/site-packages/scipy/stats/tests/test_resampling.py"
+ },
+ {
+  "sha": "ec900da2d5a05570054596286f82c67f96fbdc0d",
+  "repo": "mgp214UAL/multimediaGTA2_1",
+  "path": "entornonuevo/Lib/site-packages/scipy/stats/tests/test_resampling.py",
+  "html_url": "https://github.com/mgp214UAL/multimediaGTA2_1/blob/b9b6552b86ad5d922b39b1b80854265337fee857/entornonuevo/Lib/site-packages/scipy/stats/tests/test_resampling.py"
+ },
+ {
+  "sha": "7557217f79aba87047456a9be10960454dc91835",
+  "repo": "RicardoDiazDev/ChatBot",
+  "path": "venvPruebas/Lib/site-packages/scipy/stats/tests/test_odds_ratio.py",
+  "html_url": "https://github.com/RicardoDiazDev/ChatBot/blob/872fd6865e61f31090a66bdb4c3a5c34bdd24469/venvPruebas/Lib/site-packages/scipy/stats/tests/test_odds_ratio.py"
+ },
+ {
+  "sha": "8d5df6976d083ced870a738e3886c17b72dbddf6",
+  "repo": "Laasya5/SciComicc",
+  "path": "Downloads/science-kids-simplifier/env/Lib/site-packages/scipy/stats/tests/test_contingency.py",
+  "html_url": "https://github.com/Laasya5/SciComicc/blob/8445639c27f41f1caae85444a8efd1b503daa89f/Downloads/science-kids-simplifier/env/Lib/site-packages/scipy/stats/tests/test_contingency.py"
+ },
+ {
+  "sha": "76f0f898101981c1ec1ecc983eee583486260cca",
+  "repo": "dingding819-kind/NLP",
+  "path": ".venv313/Lib/site-packages/nltk/metrics/association.py",
+  "html_url": "https://github.com/dingding819-kind/NLP/blob/2ece46b63aea68d850961d36879f8ad08ceedaa4/.venv313/Lib/site-packages/nltk/metrics/association.py"
+ },
+ {
+  "sha": "0ee2da96d88fc0d94288671f648223c3db9ae95c",
+  "repo": "jimvla/django-app",
+  "path": "venv/Lib/site-packages/scipy/stats/_stats_py.py",
+  "html_url": "https://github.com/jimvla/django-app/blob/afdd1ac26705074af306af0182794b2e44455ed0/venv/Lib/site-packages/scipy/stats/_stats_py.py"
+ },
+ {
+  "sha": "e4e14c0eeedd99526e651563bccc65533ce0e95a",
+  "repo": "skelviper/HiRES",
+  "path": "analysis_and_plot_notebooks/CHARMtools_snapshot/d3D.py",
+  "html_url": "https://github.com/skelviper/HiRES/blob/498941193bdb879c68ebb5d11f1157270ffcaf66/analysis_and_plot_notebooks/CHARMtools_snapshot/d3D.py"
+ },
+ {
+  "sha": "95fbfcde8aaf9c775293f45ada8d2f6e6a81a4ed",
+  "repo": "egkristi/ToponymiaEuropaea",
+  "path": "src/toponymia/perspectives/economic.py",
+  "html_url": "https://github.com/egkristi/ToponymiaEuropaea/blob/a1502de4b600354511bc44e209fa3a9705949489/src/toponymia/perspectives/economic.py"
+ },
+ {
+  "sha": "33350e7470e42da7e447b21fc5edab21bfeb5832",
+  "repo": "Paarthexe/pico",
+  "path": "src/pico/analysis.py",
+  "html_url": "https://github.com/Paarthexe/pico/blob/f2adb8f45ae7959585fd4a7f3a5d499625e95631/src/pico/analysis.py"
+ },
+ {
+  "sha": "15025fa9af318338d22713deb4ec59b97719d13c",
+  "repo": "MoonDavid/interactome",
+  "path": "clustering_explorer.py",
+  "html_url": "https://github.com/MoonDavid/interactome/blob/8c1f1f5d49e1ac28fe16dba7a73ddbde0bdc57c2/clustering_explorer.py"
+ },
+ {
+  "sha": "522b1ced1777860ad3d07bb29d78a9aa35f1a27b",
+  "repo": "RicWainwright1/Sports_Tracker_Chatbot_POC",
+  "path": "gen_ssig_insights.py",
+  "html_url": "https://github.com/RicWainwright1/Sports_Tracker_Chatbot_POC/blob/66ace03cdafdf54f9f03aeebbbac93cf10adeb58/gen_ssig_insights.py"
+ },
+ {
+  "sha": "5379c0a01ed6f99a0616ced23ee34d2e64f52007",
+  "repo": "FL-Bin/sportsci-workflow",
+  "path": "skills/sportsci-figures/sportsci_figures/results/analysis.py",
+  "html_url": "https://github.com/FL-Bin/sportsci-workflow/blob/a66789b720e99373ed3f1ae53b87153ef93a514f/skills/sportsci-figures/sportsci_figures/results/analysis.py"
+ },
+ {
+  "sha": "90801d90693c834a7a7d4f9bb49bf77a6b6b2c51",
+  "repo": "JakeLehle/Network-Architecture-of-APOBEC3-Driven-Mutagenesis-in-HPV-Head-and-Neck-Cancers",
+  "path": "scripts/NEOANTIGEN/TROUBLE_SHOOTING/Diagnostic_FullSpectrum_TCW_Enrichment.py",
+  "html_url": "https://github.com/JakeLehle/Network-Architecture-of-APOBEC3-Driven-Mutagenesis-in-HPV-Head-and-Neck-Cancers/blob/28d35ef047d02d195707eb04d487ef2ac5cd8fe5/scripts/NEOANTIGEN/TROUBLE_SHOOTING/Diagnostic_FullSpectrum_TCW_Enrichment.py"
+ },
+ {
+  "sha": "7feeecb65af665b2e001765bf1f8afa097f94724",
+  "repo": "zapabob/professional-statistics-suite",
+  "path": "production_backups/deploy_1753402676/src/statistics/statistical_method_advisor.py",
+  "html_url": "https://github.com/zapabob/professional-statistics-suite/blob/259f55ff4a2203d089c413188e99bdc1c7283eb3/production_backups/deploy_1753402676/src/statistics/statistical_method_advisor.py"
+ },
+ {
+  "sha": "38b2ccafe3756ec7285b9df0c9cdd65bc97c1818",
+  "repo": "asfiya-tehmeen/funnel-detective",
+  "path": "backend/tests/test_stats.py",
+  "html_url": "https://github.com/asfiya-tehmeen/funnel-detective/blob/6be588a912f7fe26d53bee25d69d1b1189eeeabb/backend/tests/test_stats.py"
+ },
+ {
+  "sha": "ead7707e84314dc374f054cade1d4a4db4bd96ee",
+  "repo": "highven123/bioviz-local",
+  "path": "python/enrichment/tests/test_enrichment.py",
+  "html_url": "https://github.com/highven123/bioviz-local/blob/22f922b82015386ec6e1ccfe6394348c38f138b4/python/enrichment/tests/test_enrichment.py"
+ }
+]

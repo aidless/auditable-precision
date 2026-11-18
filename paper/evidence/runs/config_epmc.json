@@ -1,0 +1,26 @@
+{
+ "script": "scanner/scan_parallel.py + scanner/analyze_epmc.py",
+ "args": [
+  "--n",
+  "2000",
+  "--threads",
+  "8"
+ ],
+ "query": "McNemar AND OPEN_ACCESS:y AND HAS_FT:y",
+ "universe": 21365,
+ "papers_scanned": 2000,
+ "network_errors": 55,
+ "threads": 8,
+ "alpha": 0.05,
+ "exact_paths_named": [
+  "mc nemar",
+  "exact mcnemar"
+ ],
+ "chi2_sentences": 43,
+ "chi2_papers": 16,
+ "chi2_within_0.005": 35,
+ "chi2_flip": 1,
+ "p_only_sentences": 417,
+ "p_only_papers": 209,
+ "p_only_significant": 167
+}

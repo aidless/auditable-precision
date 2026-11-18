@@ -1,0 +1,27 @@
+wilcoxon signed-rank, n<= 30, nominal alpha=0.05
+  pooled realised: exact 0.0245  normal 0.0490  normal+cc 0.0474
+
+  per n (exact / normal / normal+cc):
+    n= 4  0.000  0.000  0.000
+    n= 5  0.000  0.062  0.000
+    n= 6  0.016  0.062  0.031
+    n= 7  0.023  0.047  0.031
+    n= 8  0.020  0.055  0.039
+    n= 9  0.020  0.039  0.039
+    n=10  0.024  0.049  0.037
+    n=11  0.021  0.042  0.042
+    n=12  0.021  0.052  0.042
+    n=13  0.024  0.048  0.040
+    n=14  0.025  0.049  0.042
+    n=15  0.024  0.048  0.041
+    n=16  0.022  0.051  0.044
+    n=17  0.022  0.051  0.045
+    n=18  0.024  0.048  0.043
+    n=19  0.025  0.049  0.045
+    n=20  0.024  0.048  0.048
+
+  outcomes where the decision flips: 1296 (toward reject 1296, away 0)
+  mass of flipped outcomes at the worst n: 0.0625 (n=5); per n: 4:0.00 5:0.06 6:0.05 7:0.02 8:0.04 9:0.02 10:0.02 11:0.02
+  heaviest flipped outcome: n=5 w=0 p_exact=0.0625 p_approx=0.0431 mass=3.125e-02
+
+wrote paper/evidence/runs/wilcoxon_run3.json

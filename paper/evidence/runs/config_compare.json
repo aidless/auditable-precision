@@ -1,0 +1,18 @@
+{
+ "script": "scanner/compare.py",
+ "args": [
+  "--maxn",
+  "80"
+ ],
+ "b_c_range": [
+  0,
+  80
+ ],
+ "n_tables": 3320,
+ "alpha": 0.05,
+ "paths": [
+  "exact binomial",
+  "chi2 with Yates",
+  "chi2 uncorrected"
+ ]
+}

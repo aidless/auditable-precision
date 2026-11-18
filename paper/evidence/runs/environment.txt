@@ -1,0 +1,8 @@
+python: 3.12.3
+platform: Linux-7.0.0-43-generic-x86_64-with-glibc2.39
+machine: x86_64
+scipy: 1.18.1
+statsmodels: 0.15.0
+numpy: 2.5.2
+gpu: none (CPU only; all scans are pure integer/float arithmetic)
+run_date: 2026-11-17

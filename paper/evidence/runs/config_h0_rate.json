@@ -1,0 +1,16 @@
+{
+ "script": "scanner/h0_rate.py",
+ "args": [
+  "--maxn",
+  "40"
+ ],
+ "alpha": 0.05,
+ "design_space": "all (n, r1, c1) with n<=40",
+ "n_designs": 20540,
+ "paths": [
+  "exact",
+  "yates",
+  "raw"
+ ],
+ "null": "hypergeometric with fixed margins"
+}

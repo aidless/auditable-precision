@@ -1,0 +1,67 @@
+{
+ "schema": "figure-trace-manifest/1",
+ "paper": "exactness-audit/paper/main.tex",
+ "artifacts": [
+  {
+   "artifact_id": "tab:h0"
+  },
+  {
+   "artifact_id": "tab:wilcoxon"
+  },
+  {
+   "artifact_id": "tab:attrib"
+  }
+ ],
+ "figure_table_trace": [
+  {
+   "artifact_id": "tab:h0",
+   "source_data": "exactness-audit/data/h0_rate_40.json",
+   "transformation": {
+    "script": "exactness-audit/scanner/h0_rate.py",
+    "hash": "cccb87c9e59e20d6"
+   },
+   "caption_claim": "Realised type-I error over all $2\\times2$ designs with $n\\le 40$\n(20{,}540 designs, nominal $\\alpha=0.05$). The exact path stays within nominal,\nwhich is a theorem and therefore also a check on the weights; the uncorrected\npath exceeds it on 42.3\\% of designs while its pooled rate stays below nominal.",
+   "supported_manuscript_claims": [
+    "the uncorrected $\\chi^2$ exceeds the nominal level in 42.3\\% of",
+    "up to 6.7 times nominal at $n=4$"
+   ],
+   "limitations": [
+    "For a $2\\times2$ table with fixed margins, the count in the upper-left cell is",
+    "We enumerate all $(n, r_1, c_1)$ with $n \\le 40$, giving 20{,}540 designs, and"
+   ]
+  },
+  {
+   "artifact_id": "tab:wilcoxon",
+   "source_data": "exactness-audit/data/wilcoxon_h0_30.json",
+   "transformation": {
+    "script": "exactness-audit/scanner/wilcoxon_h0.py",
+    "hash": "07c0e6109cd913c9"
+   },
+   "caption_claim": "Realised type-I error of the Wilcoxon signed-rank test, nominal\n$\\alpha=0.05$. At $n=5$ the exact test has no rejection region at this level because its\nsmallest attainable $p$ is 0.0625, while the normal approximation rejects on\n6.25\\% of null outcomes. Across all $n$ the approximation's worst case is\n1.25 times nominal, one order of magnitude below the $2\\times2$ case.",
+   "supported_manuscript_claims": [
+    "its smallest attainable $p$ is 0.0625",
+    "Across all $n$ the two paths disagree on 1{,}296 outcomes, all toward rejection"
+   ],
+   "limitations": [
+    "The signed-rank null is close to continuous by"
+   ]
+  },
+  {
+   "artifact_id": "tab:attrib",
+   "source_data": "exactness-audit/data/callsites/attribution.json",
+   "transformation": {
+    "script": "exactness-audit/scanner/attribution.py",
+    "hash": "d99160cfc5a2d849"
+   },
+   "caption_claim": "Attribution of calls that pass no precision argument. The McNemar\nheadline collapses: 316 of 407 are authors' own implementations and only 2 reach\nthe library whose default is the uncorrected $\\chi^2$. The Wilcoxon default is\nabsorbed by 402 calls that resolve to a library, which is the population actually\nexposed to invisible approximation.",
+   "supported_manuscript_claims": [
+    "316 of 407 are authors' own implementations",
+    "402 of 884 calls (45.5\\%)"
+   ],
+   "limitations": [
+    "Argument parsing is syntactic: a call whose path is decided by a",
+    "Attribution is file-level, so a"
+   ]
+  }
+ ]
+}

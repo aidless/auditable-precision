@@ -1,0 +1,17 @@
+mcnemar grid: entries in [0,80], total<=80, alpha=0.05
+  tables compared: 3320
+
+  exact vs chi2+continuity (mlxtend DEFAULT)
+    decision flips: 6 / 3320 (0.18%)
+      toward reject: 0   away from reject: 6
+    |delta p|: mean 0.0023  max 0.5205
+
+  exact vs chi2 uncorrected
+    decision flips: 74 / 3320 (2.23%)
+      toward reject: 74   away from reject: 0
+    |delta p|: mean 0.0239  max 0.6827
+
+  disagreement concentrates at n=17 (2 of 18 tables)
+  per-n flip counts (n<=25): 17:2
+
+wrote paper/evidence/runs/mcnemar_grid_run1.csv (3320 rows)

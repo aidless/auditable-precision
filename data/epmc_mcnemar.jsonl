@@ -1,0 +1,2000 @@
+{"id": "PMC13571980", "n_hits": 10, "hits": [{"form": "chi2", "chi2": 8.1, "p_reported": 0.002, "p_asymptotic": 0.004426525857919827, "text": "McNemar \u03c7^2=8.10, p=0.002"}, {"form": "chi2", "chi2": 6.13, "p_reported": 0.008, "p_asymptotic": 0.013290687113648279, "text": "McNemar \u03c7^2=6.13, p=0.008"}, {"form": "chi2", "chi2": 0.0, "p_reported": 1.0, "p_asymptotic": 1.0, "text": "McNemar \u03c7^2=0.0, p=1.0"}, {"form": "chi2", "chi2": 1.33, "p_reported": 0.25, "p_asymptotic": 0.24880521778400466, "text": "McNemar \u03c7^2=1.33, p=0.250"}, {"form": "chi2", "chi2": 7.11, "p_reported": 0.004, "p_asymptotic": 0.007665510967478278, "text": "McNemar \u03c7^2=7.11, p=0.004"}, {"form": "chi2", "chi2": 3.2, "p_reported": 0.063, "p_asymptotic": 0.07363827012030244, "text": "McNemar \u03c7^2=3.20, p=0.063"}, {"form": "chi2", "chi2": 8.1, "p_reported": 0.002, "p_asymptotic": 0.004426525857919827, "text": "McNemar \u03c7^2=8.10, p=0.002"}, {"form": "chi2", "chi2": 3.2, "p_reported": 0.063, "p_asymptotic": 0.07363827012030244, "text": "McNemar \u03c7^2=3.20, p=0.063"}, {"form": "chi2", "chi2": 2.25, "p_reported": 0.125, "p_asymptotic": 0.1336144025377165, "text": "McNemar \u03c7^2=2.25, p=0.125"}, {"form": "chi2", "chi2": 4.17, "p_reported": 0.031, "p_asymptotic": 0.04114579965180377, "text": "McNemar \u03c7^2=4.17, p=0.031"}]}
+{"id": "PMC13738237", "n_hits": 4, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.21, "text": "exact McNemar P = 0.210"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.052, "text": "exact McNemar P = 0.052"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.21, "text": "exact McNemar P = 0.210"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.052, "text": "exact McNemar P = 0.052"}]}
+{"id": "PMC13638384", "n_hits": 0, "hits": []}
+{"id": "PMC13623200", "n_hits": 0, "hits": []}
+{"id": "PMC13726028", "n_hits": 0, "hits": []}
+{"id": "PMC13711651", "n_hits": 0, "hits": []}
+{"id": "PMC13709869", "n_hits": 0, "hits": []}
+{"id": "PMC13443931", "n_hits": 0, "hits": []}
+{"id": "PMC13751379", "n_hits": 0, "hits": []}
+{"id": "PMC13734965", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.625, "text": "exact McNemar p = 0.625"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.063, "text": "exact McNemar p = 0.063"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.031, "text": "exact McNemar p = 0.031"}]}
+{"id": "PMC13678120", "n_hits": 0, "hits": []}
+{"id": "PMC13587833", "n_hits": 0, "hits": []}
+{"id": "PMC13718824", "n_hits": 0, "hits": []}
+{"id": "PMC13656794", "n_hits": 0, "hits": []}
+{"id": "PMC13559147", "n_hits": 0, "hits": []}
+{"id": "PMC13619396", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.58, "text": "McNemar P = 0.58"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.58, "text": "McNemar P = 0.58"}]}
+{"id": "PMC13511226", "n_hits": 4, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "Exact McNemar p = 1.0"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.07, "text": "exact McNemar p = 0.07"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.039, "text": "exact McNemar p = 0.039"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.07, "text": "exact McNemar p = 0.07"}]}
+{"id": "PMC13714487", "n_hits": 0, "hits": []}
+{"id": "PMC13738161", "n_hits": 0, "hits": []}
+{"id": "PMC13727216", "n_hits": 0, "hits": []}
+{"id": "PMC13467569", "n_hits": 10, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.025, "text": "McNemar p = 0.025"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.023, "text": "McNemar p = 0.023"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.023, "text": "McNemar p = 0.023"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.68, "text": "McNemar p = 0.68"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.001, "text": "McNemar p = 0.001"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.14, "text": "McNemar p = 0.14"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.043, "text": "McNemar p = 0.043"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.39, "text": "McNemar p = 0.39"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.42, "text": "McNemar p = 0.42"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.015, "text": "McNemar p = 0.015"}]}
+{"id": "PMC13447469", "n_hits": 0, "hits": []}
+{"id": "PMC13590741", "n_hits": 5, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.125, "text": "exact McNemar p = 0.125"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.125, "text": "McNemar p = 0.125"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.125, "text": "exact McNemar p = 0.125"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.125, "text": "exact McNemar p = 0.125"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.125, "text": "exact McNemar p = 0.125"}]}
+{"id": "PMC13493284", "n_hits": 0, "hits": []}
+{"id": "PMC13727418", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.0007, "text": "exact McNemar P = 0.0007"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.0007, "text": "exact McNemar P = 0.0007"}, {"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "exact McNemar P = 1.000"}]}
+{"id": "PMC13422792", "n_hits": 2, "hits": [{"form": "chi2", "chi2": 4.0, "p_reported": 0.046, "p_asymptotic": 0.04550026389635828, "text": "McNemar \u03c7\u00b2 = 4.00, p = 0.046"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.046, "text": "McNemar p = 0.046"}]}
+{"id": "PMC13620432", "n_hits": 0, "hits": []}
+{"id": "PMC13544699", "n_hits": 0, "hits": []}
+{"id": "PMC13441418", "error": "TimeoutError: The read operation timed out"}
+{"id": "PMC13687818", "n_hits": 0, "hits": []}
+{"id": "PMC13477735", "n_hits": 0, "hits": []}
+{"id": "PMC13736076", "n_hits": 0, "hits": []}
+{"id": "PMC13461091", "n_hits": 0, "hits": []}
+{"id": "PMC13639328", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.063, "text": "exact McNemar p=0.063"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.5, "text": "exact McNemar p=0.50"}]}
+{"id": "PMC13553896", "n_hits": 0, "hits": []}
+{"id": "PMC13732278", "n_hits": 0, "hits": []}
+{"id": "PMC13708313", "n_hits": 0, "hits": []}
+{"id": "PMC13729636", "n_hits": 6, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.125, "text": "exact McNemar P = 0.125"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.727, "text": "Exact McNemar P = 0.727"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.125, "text": "Exact McNemar P = 0.125"}, {"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "Exact McNemar P = 1.000"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.125, "text": "exact McNemar P = 0.125"}, {"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "exact McNemar P = 1.000"}]}
+{"id": "PMC13492632", "n_hits": 0, "hits": []}
+{"id": "PMC13693569", "n_hits": 3, "hits": [{"form": "chi2", "chi2": 8.31, "p_reported": 0.004, "p_asymptotic": 0.003942739123329522, "text": "McNemar \u03c7\u00b2 = 8.31, p = 0.004"}, {"form": "chi2", "chi2": 6.13, "p_reported": 0.013, "p_asymptotic": 0.013290687113648279, "text": "McNemar \u03c7\u00b2 = 6.13, p = 0.013"}, {"form": "chi2", "chi2": 5.82, "p_reported": 0.016, "p_asymptotic": 0.015844944953512977, "text": "McNemar \u03c7\u00b2 = 5.82, p = 0.016"}]}
+{"id": "PMC13453291", "n_hits": 0, "hits": []}
+{"id": "PMC13615698", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.206, "text": "exact McNemar P = 0.206"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.899, "text": "exact McNemar P = 0.899"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.899, "text": "exact McNemar P = 0.899"}]}
+{"id": "PMC13596762", "n_hits": 0, "hits": []}
+{"id": "PMC13714194", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.021, "text": "McNemar P = 0.021"}]}
+{"id": "PMC13711966", "n_hits": 0, "hits": []}
+{"id": "PMC13698555", "n_hits": 0, "hits": []}
+{"id": "PMC13698382", "n_hits": 0, "hits": []}
+{"id": "PMC13619673", "n_hits": 0, "hits": []}
+{"id": "PMC13593409", "n_hits": 0, "hits": []}
+{"id": "PMC13716763", "n_hits": 0, "hits": []}
+{"id": "PMC13711188", "n_hits": 0, "hits": []}
+{"id": "PMC13545760", "n_hits": 0, "hits": []}
+{"id": "PMC13611253", "n_hits": 0, "hits": []}
+{"id": "PMC13668367", "n_hits": 0, "hits": []}
+{"id": "PMC13719903", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.003, "text": "exact McNemar p = 0.003"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.003, "text": "exact McNemar p = 0.003"}]}
+{"id": "PMC13333088", "n_hits": 0, "hits": []}
+{"id": "PMC13701737", "n_hits": 0, "hits": []}
+{"id": "PMC13725065", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar P = 1.00"}]}
+{"id": "PMC13741651", "n_hits": 0, "hits": []}
+{"id": "PMC13718469", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.25, "text": "exact McNemar P = 0.250"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.0039, "text": "exact McNemar P = 0.0039"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.0039, "text": "exact McNemar P = 0.0039"}]}
+{"id": "PMC13705957", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.0117, "text": "exact McNemar p = 0.0117"}]}
+{"id": "PMC13594034", "n_hits": 0, "hits": []}
+{"id": "PMC13727739", "n_hits": 4, "hits": [{"form": "chi2", "chi2": 1.695, "p_reported": 0.193, "p_asymptotic": 0.19294316838026127, "text": "McNemar chi-square=1.695, P = 0.193"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.193, "text": "McNemar P = 0.193"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.48, "text": "McNemar P = 0.480"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.424, "text": "McNemar P = 0.424"}]}
+{"id": "PMC13750811", "n_hits": 0, "hits": []}
+{"id": "PMC13547000", "n_hits": 10, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.0078, "text": "exact McNemar p = 0.0078"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.008, "text": "exact McNemar p = 0.008"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.022, "text": "exact McNemar p = 0.022"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.0215, "text": "McNemar p = 0.0215"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.0078, "text": "McNemar p = 0.0078"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.031, "text": "exact McNemar p = 0.031"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.012, "text": "exact McNemar p = 0.012"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.0156, "text": "exact McNemar p = 0.0156"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.0078, "text": "exact McNemar p = 0.0078"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.031, "text": "exact McNemar p = 0.031"}]}
+{"id": "PMC13164718", "n_hits": 0, "hits": []}
+{"id": "PMC13522249", "n_hits": 0, "hits": []}
+{"id": "PMC13321950", "n_hits": 0, "hits": []}
+{"id": "PMC13600888", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.0044, "text": "exact McNemar P = 0.0044"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.1185, "text": "exact McNemar P = 0.1185"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.2891, "text": "exact McNemar P = 0.2891"}]}
+{"id": "PMC13631045", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.227, "text": "McNemar p = 0.227"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.227, "text": "exact McNemar p = 0.227"}]}
+{"id": "PMC13345501", "n_hits": 0, "hits": []}
+{"id": "PMC13395520", "n_hits": 0, "hits": []}
+{"id": "PMC13639421", "n_hits": 0, "hits": []}
+{"id": "PMC13565640", "n_hits": 4, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.006, "text": "exact McNemar p = 0.006"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.625, "text": "exact McNemar p = 0.625"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.004, "text": "exact McNemar p = 0.004"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.063, "text": "exact McNemar p = 0.063"}]}
+{"id": "PMC13200218", "n_hits": 0, "hits": []}
+{"id": "PMC13412167", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "exact McNemar p = 1.000"}, {"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "exact McNemar p = 1.000"}]}
+{"id": "PMC13471369", "n_hits": 0, "hits": []}
+{"id": "PMC13441713", "n_hits": 0, "hits": []}
+{"id": "PMC13298547", "n_hits": 0, "hits": []}
+{"id": "PMC13702882", "n_hits": 0, "hits": []}
+{"id": "PMC13573525", "n_hits": 0, "hits": []}
+{"id": "PMC13292304", "n_hits": 0, "hits": []}
+{"id": "PMC13256454", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}]}
+{"id": "PMC13752157", "n_hits": 0, "hits": []}
+{"id": "PMC13632313", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.125, "text": "exact McNemar P = 0.125"}]}
+{"id": "PMC13621189", "n_hits": 0, "hits": []}
+{"id": "PMC13565148", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.024, "text": "exact McNemar p = 0.024"}]}
+{"id": "PMC13427795", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.823, "text": "McNemar p = 0.823"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.823, "text": "McNemar p = 0.823"}]}
+{"id": "PMC13448162", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.004, "text": "McNemar p = 0.004"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.004, "text": "McNemar p = 0.004"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.004, "text": "McNemar p = 0.004"}]}
+{"id": "PMC13710266", "n_hits": 7, "hits": [{"form": "chi2", "chi2": 1.786, "p_reported": 0.1814, "p_asymptotic": 0.181414283662382, "text": "McNemar \u03c7^2 = 1.786, p = 0.1814"}, {"form": "chi2", "chi2": 4.267, "p_reported": 0.0389, "p_asymptotic": 0.03885947942622136, "text": "McNemar \u03c7^2 = 4.267, p = 0.0389"}, {"form": "chi2", "chi2": 13.921, "p_reported": 0.0002, "p_asymptotic": 0.0001906563985259618, "text": "McNemar \u03c7^2 = 13.921, p = 0.0002"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.52, "text": "McNemar p = 0.52"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.5224, "text": "McNemar p = 0.5224"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.52, "text": "McNemar p = 0.52"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.0002, "text": "McNemar p = 0.0002"}]}
+{"id": "PMC13678285", "n_hits": 0, "hits": []}
+{"id": "PMC13707154", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.031, "text": "exact McNemar p = 0.031"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.031, "text": "exact McNemar p = 0.031"}]}
+{"id": "PMC13593026", "n_hits": 0, "hits": []}
+{"id": "PMC13557613", "n_hits": 0, "hits": []}
+{"id": "PMC13701638", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.672, "text": "McNemar p = 0.672"}]}
+{"id": "PMC13429546", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.25, "text": "exact McNemar p = 0.25"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.0039, "text": "exact McNemar p = 0.0039"}]}
+{"id": "PMC13520632", "n_hits": 0, "hits": []}
+{"id": "PMC13624290", "n_hits": 0, "hits": []}
+{"id": "PMC13744430", "n_hits": 0, "hits": []}
+{"id": "PMC13662112", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.169, "text": "McNemar P = 0.169"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.549, "text": "McNemar P = 0.549"}]}
+{"id": "PMC13482554", "n_hits": 0, "hits": []}
+{"id": "PMC13749691", "n_hits": 0, "hits": []}
+{"id": "PMC13600851", "error": "URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:2417)>"}
+{"id": "PMC13600813", "error": "URLError: <urlopen error [Errno -2] Name or service not known>"}
+{"id": "PMC13663194", "error": "URLError: <urlopen error [Errno -2] Name or service not known>"}
+{"id": "PMC13565340", "n_hits": 0, "hits": []}
+{"id": "PMC13652912", "n_hits": 0, "hits": []}
+{"id": "PMC13607360", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.375, "text": "McNemar p = 0.3750"}]}
+{"id": "PMC13586900", "error": "RemoteDisconnected: Remote end closed connection without response"}
+{"id": "PMC13200278", "n_hits": 0, "hits": []}
+{"id": "PMC13521091", "n_hits": 0, "hits": []}
+{"id": "PMC13376795", "n_hits": 0, "hits": []}
+{"id": "PMC13705303", "n_hits": 0, "hits": []}
+{"id": "PMC13635129", "n_hits": 0, "hits": []}
+{"id": "PMC13626068", "n_hits": 0, "hits": []}
+{"id": "PMC13683129", "n_hits": 0, "hits": []}
+{"id": "PMC13665916", "n_hits": 0, "hits": []}
+{"id": "PMC13665237", "n_hits": 0, "hits": []}
+{"id": "PMC13536569", "n_hits": 1, "hits": [{"form": "chi2", "chi2": 69.05, "p_reported": 0.004, "p_asymptotic": 9.599853523166434e-17, "text": "McNemar \u03c7\u00b2 = 69.050, P = 0.004"}]}
+{"id": "PMC13565677", "n_hits": 0, "hits": []}
+{"id": "PMC13665364", "error": "URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:2417)>"}
+{"id": "PMC13585415", "error": "URLError: <urlopen error [Errno -2] Name or service not known>"}
+{"id": "PMC13672556", "n_hits": 0, "hits": []}
+{"id": "PMC13513927", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.302, "text": "exact McNemar p = 0.302"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.065, "text": "exact McNemar p = 0.065"}]}
+{"id": "PMC13609237", "n_hits": 0, "hits": []}
+{"id": "PMC13670710", "n_hits": 0, "hits": []}
+{"id": "PMC13607058", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.125, "text": "McNemar p = 0.125"}]}
+{"id": "PMC13671278", "n_hits": 0, "hits": []}
+{"id": "PMC13632068", "error": "URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:2417)>"}
+{"id": "PMC13724556", "error": "URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:2417)>"}
+{"id": "PMC13398118", "n_hits": 4, "hits": [{"form": "chi2", "chi2": 9.76, "p_reported": 0.002, "p_asymptotic": 0.001783499105013698, "text": "McNemar \u03c7^2=9.76; P=0.002"}, {"form": "chi2", "chi2": 9.97, "p_reported": 0.002, "p_asymptotic": 0.0015911149231780202, "text": "McNemar \u03c7^2=9.97; P=0.002"}, {"form": "chi2", "chi2": 0.5, "p_reported": 0.48, "p_asymptotic": 0.4795001221869536, "text": "McNemar \u03c7^2=0.50; P=0.48"}, {"form": "chi2", "chi2": 9.76, "p_reported": 0.002, "p_asymptotic": 0.001783499105013698, "text": "McNemar \u03c7^2=9.76; P=0.002"}]}
+{"id": "PMC13564610", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "exact McNemar p = 1.0"}]}
+{"id": "PMC13659458", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.377, "text": "exact McNemar p = 0.377"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.377, "text": "exact McNemar p = 0.377"}]}
+{"id": "PMC13604005", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.58, "text": "exact McNemar P = 0.58"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.0004, "text": "exact McNemar P = 0.00040"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.0004, "text": "exact McNemar P = 0.00040"}]}
+{"id": "PMC13558320", "n_hits": 0, "hits": []}
+{"id": "PMC13495146", "n_hits": 0, "hits": []}
+{"id": "PMC13595033", "n_hits": 0, "hits": []}
+{"id": "PMC13653161", "n_hits": 0, "hits": []}
+{"id": "PMC13611501", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.2005, "text": "McNemar p = 0.2005"}]}
+{"id": "PMC13702638", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.0005, "text": "McNemar p = 0.0005"}]}
+{"id": "PMC13484601", "n_hits": 0, "hits": []}
+{"id": "PMC13700765", "n_hits": 0, "hits": []}
+{"id": "PMC13693330", "n_hits": 0, "hits": []}
+{"id": "PMC13504064", "n_hits": 0, "hits": []}
+{"id": "PMC13351885", "n_hits": 0, "hits": []}
+{"id": "PMC13640348", "n_hits": 0, "hits": []}
+{"id": "PMC13383097", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.001, "text": "McNemar test P = 0.001"}]}
+{"id": "PMC13721938", "n_hits": 0, "hits": []}
+{"id": "PMC13312045", "n_hits": 0, "hits": []}
+{"id": "PMC13526965", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.453, "text": "McNemar p = 0.453"}]}
+{"id": "PMC13261914", "n_hits": 0, "hits": []}
+{"id": "PMC13539695", "n_hits": 0, "hits": []}
+{"id": "PMC13307872", "n_hits": 0, "hits": []}
+{"id": "PMC13699023", "n_hits": 0, "hits": []}
+{"id": "PMC13753174", "n_hits": 0, "hits": []}
+{"id": "PMC13638271", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.031, "text": "exact McNemar p=0.031"}]}
+{"id": "PMC13646832", "n_hits": 0, "hits": []}
+{"id": "PMC13582248", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.0117, "text": "McNemar p = 0.0117"}]}
+{"id": "PMC13702869", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.727, "text": "exact McNemar p = 0.727"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.0117, "text": "exact McNemar p = 0.0117"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.001, "text": "exact McNemar p = 0.001"}]}
+{"id": "PMC13031430", "n_hits": 0, "hits": []}
+{"id": "PMC13696401", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.012, "text": "McNemar p = 0.012"}]}
+{"id": "PMC13690018", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.0005, "text": "exact McNemar p=0.0005"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.003, "text": "exact McNemar p=0.003"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.383, "text": "exact McNemar p=0.383"}]}
+{"id": "PMC13621695", "n_hits": 0, "hits": []}
+{"id": "PMC13607227", "n_hits": 0, "hits": []}
+{"id": "PMC13617025", "n_hits": 0, "hits": []}
+{"id": "PMC13691464", "n_hits": 0, "hits": []}
+{"id": "PMC13485138", "n_hits": 0, "hits": []}
+{"id": "PMC13603350", "n_hits": 0, "hits": []}
+{"id": "PMC13702277", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.0225, "text": "exact McNemar p = 0.0225"}]}
+{"id": "PMC13664238", "n_hits": 0, "hits": []}
+{"id": "PMC13463977", "n_hits": 0, "hits": []}
+{"id": "PMC13619696", "n_hits": 0, "hits": []}
+{"id": "PMC13051997", "n_hits": 0, "hits": []}
+{"id": "PMC13635208", "n_hits": 0, "hits": []}
+{"id": "PMC13237291", "n_hits": 0, "hits": []}
+{"id": "PMC13452803", "n_hits": 0, "hits": []}
+{"id": "PMC13249726", "n_hits": 0, "hits": []}
+{"id": "PMC13313681", "n_hits": 0, "hits": []}
+{"id": "PMC13460678", "n_hits": 0, "hits": []}
+{"id": "PMC13530345", "n_hits": 0, "hits": []}
+{"id": "PMC13472811", "n_hits": 0, "hits": []}
+{"id": "PMC13518590", "n_hits": 0, "hits": []}
+{"id": "PMC13701952", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.062, "text": "exact McNemar p = 0.062"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.062, "text": "exact McNemar p = 0.062"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.062, "text": "exact McNemar p = 0.062"}]}
+{"id": "PMC13586527", "n_hits": 0, "hits": []}
+{"id": "PMC13716552", "n_hits": 0, "hits": []}
+{"id": "PMC13354945", "n_hits": 0, "hits": []}
+{"id": "PMC13681380", "n_hits": 0, "hits": []}
+{"id": "PMC13632924", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.7963, "text": "McNemar p = 0.7963"}]}
+{"id": "PMC13540682", "n_hits": 0, "hits": []}
+{"id": "PMC13725900", "n_hits": 0, "hits": []}
+{"id": "PMC13366888", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 5.41, "text": "McNemar p = 5.41"}]}
+{"id": "PMC13436748", "n_hits": 0, "hits": []}
+{"id": "PMC13701490", "n_hits": 0, "hits": []}
+{"id": "PMC13507718", "n_hits": 0, "hits": []}
+{"id": "PMC13721895", "n_hits": 0, "hits": []}
+{"id": "PMC13693624", "n_hits": 0, "hits": []}
+{"id": "PMC13286217", "n_hits": 0, "hits": []}
+{"id": "PMC13519069", "n_hits": 0, "hits": []}
+{"id": "PMC13705879", "n_hits": 0, "hits": []}
+{"id": "PMC13323109", "n_hits": 0, "hits": []}
+{"id": "PMC13722820", "n_hits": 0, "hits": []}
+{"id": "PMC12912501", "n_hits": 0, "hits": []}
+{"id": "PMC13393506", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.092, "text": "McNemar p = 0.092"}]}
+{"id": "PMC13611025", "n_hits": 0, "hits": []}
+{"id": "PMC13686211", "n_hits": 0, "hits": []}
+{"id": "PMC13647632", "n_hits": 0, "hits": []}
+{"id": "PMC13618082", "n_hits": 0, "hits": []}
+{"id": "PMC13043823", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.453, "text": "McNemar p = 0.453"}]}
+{"id": "PMC13106084", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.0016, "text": "McNemar p = 0.0016"}]}
+{"id": "PMC13742940", "n_hits": 0, "hits": []}
+{"id": "PMC13600198", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.031, "text": "exact McNemar p = 0.031"}]}
+{"id": "PMC13271822", "n_hits": 0, "hits": []}
+{"id": "PMC13702965", "n_hits": 0, "hits": []}
+{"id": "PMC13715224", "n_hits": 0, "hits": []}
+{"id": "PMC13271823", "n_hits": 0, "hits": []}
+{"id": "PMC13604085", "n_hits": 5, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.006, "text": "McNemar p = 0.006"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.006, "text": "McNemar p = 0.006"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.006, "text": "McNemar p = 0.006"}]}
+{"id": "PMC13670056", "n_hits": 0, "hits": []}
+{"id": "PMC13599280", "n_hits": 0, "hits": []}
+{"id": "PMC13706119", "n_hits": 0, "hits": []}
+{"id": "PMC13753388", "n_hits": 0, "hits": []}
+{"id": "PMC13252696", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.093, "text": "exact McNemar P = 0.093"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.093, "text": "exact McNemar P = 0.093"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.815, "text": "exact McNemar P = 0.815"}]}
+{"id": "PMC13571291", "n_hits": 0, "hits": []}
+{"id": "PMC13585679", "n_hits": 0, "hits": []}
+{"id": "PMC13618363", "n_hits": 0, "hits": []}
+{"id": "PMC13506939", "n_hits": 4, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.038, "text": "McNemar P = 0.038"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.038, "text": "McNemar P = 0.038"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.29, "text": "McNemar P = 0.29"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.038, "text": "McNemar P = 0.038"}]}
+{"id": "PMC13524217", "n_hits": 0, "hits": []}
+{"id": "PMC13033102", "n_hits": 2, "hits": [{"form": "chi2", "chi2": 4.0, "p_reported": 0.0455, "p_asymptotic": 0.04550026389635828, "text": "McNemar \u03c7\u00b2 = 4.0, p = 0.0455"}, {"form": "chi2", "chi2": 8.0, "p_reported": 0.0046, "p_asymptotic": 0.00467773498104726, "text": "McNemar \u03c7\u00b2 = 8.0, p = 0.0046"}]}
+{"id": "PMC13408986", "n_hits": 0, "hits": []}
+{"id": "PMC13701392", "n_hits": 0, "hits": []}
+{"id": "PMC13558223", "n_hits": 0, "hits": []}
+{"id": "PMC13611203", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.021, "text": "exact McNemar p = 0.021"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.021, "text": "exact McNemar p = 0.021"}]}
+{"id": "PMC13693516", "n_hits": 0, "hits": []}
+{"id": "PMC13285894", "n_hits": 0, "hits": []}
+{"id": "PMC13446792", "n_hits": 0, "hits": []}
+{"id": "PMC13664951", "n_hits": 9, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.039, "text": "McNemar p = 0.039"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.039, "text": "McNemar p = 0.039"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.016, "text": "McNemar p = 0.016"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.031, "text": "McNemar p = 0.031"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.5, "text": "McNemar p = 0.500"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.002, "text": "McNemar p = 0.002"}]}
+{"id": "PMC13610317", "n_hits": 0, "hits": []}
+{"id": "PMC13204021", "n_hits": 0, "hits": []}
+{"id": "PMC13152735", "n_hits": 0, "hits": []}
+{"id": "PMC13301858", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.014, "text": "McNemar p=0.014"}]}
+{"id": "PMC13696720", "n_hits": 0, "hits": []}
+{"id": "PMC13560224", "n_hits": 0, "hits": []}
+{"id": "PMC13600694", "n_hits": 0, "hits": []}
+{"id": "PMC13300174", "n_hits": 0, "hits": []}
+{"id": "PMC13702955", "n_hits": 0, "hits": []}
+{"id": "PMC13705554", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}]}
+{"id": "PMC13248336", "n_hits": 2, "hits": [{"form": "chi2", "chi2": 8.97, "p_reported": 0.003, "p_asymptotic": 0.0027444859700614006, "text": "McNemar \u03c7\u00b2 = 8.97, p = 0.003"}, {"form": "chi2", "chi2": 8.97, "p_reported": 0.003, "p_asymptotic": 0.0027444859700614006, "text": "McNemar \u03c7\u00b2 = 8.97, p = 0.003"}]}
+{"id": "PMC13666127", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.022, "text": "exact McNemar p = 0.022"}]}
+{"id": "PMC13692759", "n_hits": 0, "hits": []}
+{"id": "PMC13714974", "n_hits": 0, "hits": []}
+{"id": "PMC13516303", "n_hits": 0, "hits": []}
+{"id": "PMC13564754", "n_hits": 4, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.012, "text": "McNemar p = 0.012"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.012, "text": "McNemar p = 0.012"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.012, "text": "McNemar p = 0.012"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.125, "text": "McNemar p = 0.125"}]}
+{"id": "PMC12994542", "n_hits": 0, "hits": []}
+{"id": "PMC13748415", "n_hits": 0, "hits": []}
+{"id": "PMC13238176", "n_hits": 0, "hits": []}
+{"id": "PMC13600843", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.295, "text": "McNemar p = 0.295"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.295, "text": "McNemar p = 0.295"}]}
+{"id": "PMC13466697", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.006, "text": "McNemar p = 0.006"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.144, "text": "McNemar p = 0.144"}]}
+{"id": "PMC13603288", "n_hits": 0, "hits": []}
+{"id": "PMC13665992", "n_hits": 0, "hits": []}
+{"id": "PMC13588451", "n_hits": 0, "hits": []}
+{"id": "PMC13565671", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.0"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.25, "text": "McNemar p = 0.25"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.0"}]}
+{"id": "PMC13600734", "error": "TimeoutError: The read operation timed out"}
+{"id": "PMC13513149", "n_hits": 0, "hits": []}
+{"id": "PMC13517658", "n_hits": 0, "hits": []}
+{"id": "PMC13661857", "n_hits": 0, "hits": []}
+{"id": "PMC12817414", "n_hits": 0, "hits": []}
+{"id": "PMC13663931", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.022, "text": "McNemar p = 0.022"}]}
+{"id": "PMC13633848", "n_hits": 0, "hits": []}
+{"id": "PMC13504088", "n_hits": 0, "hits": []}
+{"id": "PMC13742879", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.96, "text": "McNemar p = 0.96"}]}
+{"id": "PMC13169950", "n_hits": 0, "hits": []}
+{"id": "PMC13753796", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.353, "text": "exact McNemar P = 0.353"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.092, "text": "exact McNemar P = 0.092"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.049, "text": "exact McNemar P = 0.049"}]}
+{"id": "PMC13464415", "n_hits": 0, "hits": []}
+{"id": "PMC13091660", "n_hits": 0, "hits": []}
+{"id": "PMC13708589", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.47, "text": "McNemar p = 0.47"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.5, "text": "McNemar p = 0.50"}]}
+{"id": "PMC13705662", "n_hits": 0, "hits": []}
+{"id": "PMC13646055", "n_hits": 0, "hits": []}
+{"id": "PMC13552178", "n_hits": 0, "hits": []}
+{"id": "PMC13499293", "n_hits": 0, "hits": []}
+{"id": "PMC13301247", "n_hits": 0, "hits": []}
+{"id": "PMC13283947", "n_hits": 0, "hits": []}
+{"id": "PMC13533988", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.912, "text": "McNemar p = 0.912"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.012, "text": "McNemar p = 0.012"}]}
+{"id": "PMC13481664", "n_hits": 0, "hits": []}
+{"id": "PMC13604502", "n_hits": 0, "hits": []}
+{"id": "PMC13379580", "n_hits": 0, "hits": []}
+{"id": "PMC13563875", "n_hits": 0, "hits": []}
+{"id": "PMC12854161", "n_hits": 0, "hits": []}
+{"id": "PMC13329958", "n_hits": 0, "hits": []}
+{"id": "PMC13177839", "n_hits": 0, "hits": []}
+{"id": "PMC13614886", "n_hits": 0, "hits": []}
+{"id": "PMC13672226", "n_hits": 0, "hits": []}
+{"id": "PMC13611314", "n_hits": 0, "hits": []}
+{"id": "PMC13492482", "n_hits": 0, "hits": []}
+{"id": "PMC13485113", "n_hits": 0, "hits": []}
+{"id": "PMC13444127", "n_hits": 0, "hits": []}
+{"id": "PMC13707275", "n_hits": 0, "hits": []}
+{"id": "PMC13751038", "n_hits": 0, "hits": []}
+{"id": "PMC13457893", "n_hits": 0, "hits": []}
+{"id": "PMC13456822", "n_hits": 0, "hits": []}
+{"id": "PMC13389069", "n_hits": 0, "hits": []}
+{"id": "PMC13262374", "n_hits": 0, "hits": []}
+{"id": "PMC13375000", "n_hits": 0, "hits": []}
+{"id": "PMC13709434", "n_hits": 0, "hits": []}
+{"id": "PMC13700697", "n_hits": 0, "hits": []}
+{"id": "PMC13296503", "n_hits": 0, "hits": []}
+{"id": "PMC13738076", "n_hits": 0, "hits": []}
+{"id": "PMC13394084", "n_hits": 0, "hits": []}
+{"id": "PMC13623145", "n_hits": 0, "hits": []}
+{"id": "PMC13512893", "n_hits": 0, "hits": []}
+{"id": "PMC13498352", "n_hits": 0, "hits": []}
+{"id": "PMC13627495", "n_hits": 0, "hits": []}
+{"id": "PMC13741491", "n_hits": 0, "hits": []}
+{"id": "PMC13145910", "n_hits": 0, "hits": []}
+{"id": "PMC13643961", "n_hits": 0, "hits": []}
+{"id": "PMC13661555", "n_hits": 0, "hits": []}
+{"id": "PMC13605023", "n_hits": 0, "hits": []}
+{"id": "PMC13146571", "n_hits": 0, "hits": []}
+{"id": "PMC13593353", "n_hits": 0, "hits": []}
+{"id": "PMC12987676", "n_hits": 0, "hits": []}
+{"id": "PMC13611206", "n_hits": 0, "hits": []}
+{"id": "PMC13312111", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.024, "text": "McNemar p = 0.024"}]}
+{"id": "PMC13096768", "n_hits": 0, "hits": []}
+{"id": "PMC13682111", "n_hits": 0, "hits": []}
+{"id": "PMC13330439", "n_hits": 0, "hits": []}
+{"id": "PMC13685388", "n_hits": 0, "hits": []}
+{"id": "PMC13159575", "n_hits": 0, "hits": []}
+{"id": "PMC13185418", "n_hits": 0, "hits": []}
+{"id": "PMC13673752", "n_hits": 0, "hits": []}
+{"id": "PMC13246314", "n_hits": 0, "hits": []}
+{"id": "PMC13460776", "n_hits": 0, "hits": []}
+{"id": "PMC13701327", "n_hits": 0, "hits": []}
+{"id": "PMC13124809", "n_hits": 0, "hits": []}
+{"id": "PMC13386658", "n_hits": 0, "hits": []}
+{"id": "PMC13381809", "n_hits": 0, "hits": []}
+{"id": "PMC13745372", "n_hits": 0, "hits": []}
+{"id": "PMC13108466", "n_hits": 0, "hits": []}
+{"id": "PMC13261319", "n_hits": 0, "hits": []}
+{"id": "PMC13532260", "n_hits": 0, "hits": []}
+{"id": "PMC13290828", "n_hits": 0, "hits": []}
+{"id": "PMC13070714", "n_hits": 0, "hits": []}
+{"id": "PMC13656548", "n_hits": 0, "hits": []}
+{"id": "PMC13349948", "n_hits": 0, "hits": []}
+{"id": "PMC13543940", "n_hits": 0, "hits": []}
+{"id": "PMC13690781", "n_hits": 0, "hits": []}
+{"id": "PMC13529103", "n_hits": 0, "hits": []}
+{"id": "PMC13557353", "n_hits": 0, "hits": []}
+{"id": "PMC13744373", "n_hits": 0, "hits": []}
+{"id": "PMC13614157", "n_hits": 0, "hits": []}
+{"id": "PMC13371656", "n_hits": 0, "hits": []}
+{"id": "PMC13722969", "n_hits": 0, "hits": []}
+{"id": "PMC13687899", "n_hits": 0, "hits": []}
+{"id": "PMC12807904", "n_hits": 9, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.238, "text": "McNemar test p = 0.238"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.052, "text": "McNemar test p = 0.052"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.143, "text": "McNemar test p = 0.143"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.064, "text": "McNemar test p = 0.064"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.115, "text": "McNemar test p = 0.115"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.678, "text": "McNemar test p = 0.678"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.832, "text": "McNemar test p = 0.832"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.064, "text": "McNemar test p = 0.064"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.052, "text": "McNemar test p = 0.052"}]}
+{"id": "PMC13586573", "n_hits": 0, "hits": []}
+{"id": "PMC12722155", "n_hits": 0, "hits": []}
+{"id": "PMC13411565", "n_hits": 0, "hits": []}
+{"id": "PMC13536399", "n_hits": 0, "hits": []}
+{"id": "PMC13313224", "n_hits": 0, "hits": []}
+{"id": "PMC13443503", "n_hits": 0, "hits": []}
+{"id": "PMC13580003", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.063, "text": "exact McNemar p = 0.063"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.063, "text": "exact McNemar p = 0.063"}]}
+{"id": "PMC13238100", "n_hits": 0, "hits": []}
+{"id": "PMC13730970", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.008, "text": "McNemar P = 0.008"}]}
+{"id": "PMC13443092", "n_hits": 0, "hits": []}
+{"id": "PMC13681058", "n_hits": 0, "hits": []}
+{"id": "PMC13288814", "n_hits": 0, "hits": []}
+{"id": "PMC13586706", "n_hits": 0, "hits": []}
+{"id": "PMC13731626", "n_hits": 0, "hits": []}
+{"id": "PMC13502659", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.736, "text": "McNemar p = 0.736"}]}
+{"id": "PMC13667332", "n_hits": 0, "hits": []}
+{"id": "PMC13719535", "n_hits": 0, "hits": []}
+{"id": "PMC13465265", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}]}
+{"id": "PMC13654790", "n_hits": 0, "hits": []}
+{"id": "PMC13577534", "n_hits": 0, "hits": []}
+{"id": "PMC13607835", "n_hits": 0, "hits": []}
+{"id": "PMC13034808", "n_hits": 0, "hits": []}
+{"id": "PMC13744864", "n_hits": 0, "hits": []}
+{"id": "PMC13558759", "n_hits": 0, "hits": []}
+{"id": "PMC12974616", "n_hits": 0, "hits": []}
+{"id": "PMC13740025", "n_hits": 0, "hits": []}
+{"id": "PMC13478159", "n_hits": 6, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.019, "text": "McNemar p = 0.019"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.678, "text": "McNemar p = 0.678"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.541, "text": "McNemar p = 0.541"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.454, "text": "McNemar p = 0.454"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.077, "text": "McNemar p = 0.077"}]}
+{"id": "PMC13708661", "n_hits": 0, "hits": []}
+{"id": "PMC13380650", "n_hits": 0, "hits": []}
+{"id": "PMC13706103", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.017, "text": "McNemar p = 0.017"}]}
+{"id": "PMC13386661", "error": "TimeoutError: The read operation timed out"}
+{"id": "PMC13713255", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.18, "text": "McNemar p = 0.180"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.383, "text": "McNemar p = 0.383"}]}
+{"id": "PMC13460064", "n_hits": 0, "hits": []}
+{"id": "PMC13747047", "n_hits": 0, "hits": []}
+{"id": "PMC13409865", "n_hits": 0, "hits": []}
+{"id": "PMC13599224", "n_hits": 0, "hits": []}
+{"id": "PMC13705723", "n_hits": 0, "hits": []}
+{"id": "PMC13565037", "n_hits": 0, "hits": []}
+{"id": "PMC13564477", "n_hits": 0, "hits": []}
+{"id": "PMC13322692", "n_hits": 0, "hits": []}
+{"id": "PMC13355278", "n_hits": 0, "hits": []}
+{"id": "PMC13232852", "n_hits": 0, "hits": []}
+{"id": "PMC13336648", "n_hits": 0, "hits": []}
+{"id": "PMC13651450", "n_hits": 0, "hits": []}
+{"id": "PMC13072644", "n_hits": 0, "hits": []}
+{"id": "PMC13749575", "n_hits": 0, "hits": []}
+{"id": "PMC13319149", "n_hits": 0, "hits": []}
+{"id": "PMC13317991", "n_hits": 0, "hits": []}
+{"id": "PMC13413435", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.002, "text": "exact McNemar p = 0.002"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.774, "text": "exact McNemar p = 0.774"}]}
+{"id": "PMC13706078", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.021, "text": "McNemar p = 0.021"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.021, "text": "exact McNemar p = 0.021"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.003, "text": "exact McNemar p = 0.003"}]}
+{"id": "PMC13361628", "n_hits": 0, "hits": []}
+{"id": "PMC13726345", "n_hits": 0, "hits": []}
+{"id": "PMC13515003", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.065, "text": "McNemar p = 0.065"}]}
+{"id": "PMC13409551", "n_hits": 0, "hits": []}
+{"id": "PMC13642123", "n_hits": 0, "hits": []}
+{"id": "PMC13257059", "n_hits": 0, "hits": []}
+{"id": "PMC13393406", "n_hits": 0, "hits": []}
+{"id": "PMC13113701", "n_hits": 7, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 1.6, "text": "exact McNemar p = 1.60"}, {"form": "exact_p_only", "exact": true, "p_reported": 2.83, "text": "exact McNemar p = 2.83"}, {"form": "exact_p_only", "exact": true, "p_reported": 2.98, "text": "exact McNemar p = 2.98"}, {"form": "exact_p_only", "exact": true, "p_reported": 6.61, "text": "exact McNemar p = 6.61"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.0351, "text": "exact McNemar p = 0.0351"}, {"form": "exact_p_only", "exact": true, "p_reported": 1.6, "text": "exact McNemar p = 1.60"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.0351, "text": "exact McNemar p = 0.0351"}]}
+{"id": "PMC13346061", "n_hits": 0, "hits": []}
+{"id": "PMC13493749", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.5, "text": "exact McNemar p = 0.500"}]}
+{"id": "PMC13067111", "n_hits": 0, "hits": []}
+{"id": "PMC13619367", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.19, "text": "McNemar p = 0.19"}]}
+{"id": "PMC13256865", "n_hits": 0, "hits": []}
+{"id": "PMC13310533", "n_hits": 0, "hits": []}
+{"id": "PMC13240632", "n_hits": 0, "hits": []}
+{"id": "PMC13102666", "n_hits": 0, "hits": []}
+{"id": "PMC13690529", "n_hits": 0, "hits": []}
+{"id": "PMC13327803", "n_hits": 0, "hits": []}
+{"id": "PMC13729479", "n_hits": 0, "hits": []}
+{"id": "PMC13731815", "n_hits": 0, "hits": []}
+{"id": "PMC13693905", "n_hits": 0, "hits": []}
+{"id": "PMC13485945", "n_hits": 0, "hits": []}
+{"id": "PMC13402586", "n_hits": 0, "hits": []}
+{"id": "PMC13237953", "n_hits": 0, "hits": []}
+{"id": "PMC13114539", "n_hits": 0, "hits": []}
+{"id": "PMC13583496", "n_hits": 0, "hits": []}
+{"id": "PMC13143661", "n_hits": 0, "hits": []}
+{"id": "PMC13701314", "n_hits": 0, "hits": []}
+{"id": "PMC13610070", "n_hits": 0, "hits": []}
+{"id": "PMC13298059", "n_hits": 0, "hits": []}
+{"id": "PMC13529110", "n_hits": 0, "hits": []}
+{"id": "PMC13507529", "n_hits": 0, "hits": []}
+{"id": "PMC13474009", "n_hits": 0, "hits": []}
+{"id": "PMC13515992", "n_hits": 0, "hits": []}
+{"id": "PMC12805022", "n_hits": 0, "hits": []}
+{"id": "PMC13572125", "n_hits": 0, "hits": []}
+{"id": "PMC13434837", "n_hits": 0, "hits": []}
+{"id": "PMC13576202", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.221, "text": "McNemar p = 0.221"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.221, "text": "McNemar p = 0.221"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.221, "text": "McNemar p = 0.221"}]}
+{"id": "PMC13485479", "n_hits": 0, "hits": []}
+{"id": "PMC13661488", "n_hits": 0, "hits": []}
+{"id": "PMC13668829", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.012, "text": "McNemar p = 0.012"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.012, "text": "McNemar p = 0.012"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.21, "text": "McNemar p = 0.210"}]}
+{"id": "PMC13711901", "n_hits": 0, "hits": []}
+{"id": "PMC13605540", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}]}
+{"id": "PMC13352061", "n_hits": 0, "hits": []}
+{"id": "PMC13289218", "n_hits": 0, "hits": []}
+{"id": "PMC13409498", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.21, "text": "McNemar p = 0.21"}]}
+{"id": "PMC13469530", "n_hits": 0, "hits": []}
+{"id": "PMC13727195", "n_hits": 0, "hits": []}
+{"id": "PMC13383368", "n_hits": 0, "hits": []}
+{"id": "PMC12859897", "n_hits": 0, "hits": []}
+{"id": "PMC13206736", "n_hits": 0, "hits": []}
+{"id": "PMC13703562", "n_hits": 0, "hits": []}
+{"id": "PMC13601188", "n_hits": 0, "hits": []}
+{"id": "PMC13183060", "n_hits": 0, "hits": []}
+{"id": "PMC13409524", "n_hits": 0, "hits": []}
+{"id": "PMC12991388", "n_hits": 0, "hits": []}
+{"id": "PMC13688558", "n_hits": 0, "hits": []}
+{"id": "PMC13409363", "n_hits": 0, "hits": []}
+{"id": "PMC13732570", "n_hits": 0, "hits": []}
+{"id": "PMC13748480", "n_hits": 0, "hits": []}
+{"id": "PMC13182663", "n_hits": 0, "hits": []}
+{"id": "PMC13719464", "n_hits": 0, "hits": []}
+{"id": "PMC13539165", "n_hits": 0, "hits": []}
+{"id": "PMC13548519", "n_hits": 0, "hits": []}
+{"id": "PMC13605478", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.38, "text": "McNemar p = 0.38"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.38, "text": "McNemar p = 0.38"}]}
+{"id": "PMC13431013", "n_hits": 0, "hits": []}
+{"id": "PMC13605070", "n_hits": 0, "hits": []}
+{"id": "PMC13519584", "n_hits": 0, "hits": []}
+{"id": "PMC13424206", "n_hits": 0, "hits": []}
+{"id": "PMC13434848", "n_hits": 0, "hits": []}
+{"id": "PMC13078012", "n_hits": 0, "hits": []}
+{"id": "PMC13385011", "n_hits": 0, "hits": []}
+{"id": "PMC13426273", "n_hits": 0, "hits": []}
+{"id": "PMC13067965", "n_hits": 0, "hits": []}
+{"id": "PMC13422293", "n_hits": 0, "hits": []}
+{"id": "PMC12811971", "n_hits": 0, "hits": []}
+{"id": "PMC13216076", "n_hits": 0, "hits": []}
+{"id": "PMC13619498", "n_hits": 0, "hits": []}
+{"id": "PMC13713808", "n_hits": 0, "hits": []}
+{"id": "PMC12570405", "n_hits": 0, "hits": []}
+{"id": "PMC13452778", "n_hits": 0, "hits": []}
+{"id": "PMC13704858", "n_hits": 0, "hits": []}
+{"id": "PMC13407683", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.933, "text": "McNemar p = 0.933"}]}
+{"id": "PMC13606428", "n_hits": 0, "hits": []}
+{"id": "PMC13516788", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.016, "text": "McNemar p = 0.016"}]}
+{"id": "PMC12832719", "n_hits": 0, "hits": []}
+{"id": "PMC12854568", "n_hits": 0, "hits": []}
+{"id": "PMC13397939", "n_hits": 0, "hits": []}
+{"id": "PMC13673891", "n_hits": 0, "hits": []}
+{"id": "PMC13638547", "n_hits": 0, "hits": []}
+{"id": "PMC13575415", "n_hits": 0, "hits": []}
+{"id": "PMC13744376", "n_hits": 0, "hits": []}
+{"id": "PMC13707127", "n_hits": 0, "hits": []}
+{"id": "PMC13645294", "n_hits": 0, "hits": []}
+{"id": "PMC13716745", "n_hits": 0, "hits": []}
+{"id": "PMC13261164", "n_hits": 0, "hits": []}
+{"id": "PMC13671649", "n_hits": 0, "hits": []}
+{"id": "PMC13000075", "n_hits": 0, "hits": []}
+{"id": "PMC13714527", "n_hits": 0, "hits": []}
+{"id": "PMC13451270", "n_hits": 0, "hits": []}
+{"id": "PMC13716261", "n_hits": 0, "hits": []}
+{"id": "PMC12991015", "n_hits": 0, "hits": []}
+{"id": "PMC12949601", "n_hits": 0, "hits": []}
+{"id": "PMC13664383", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.8, "text": "McNemar p = 0.80"}]}
+{"id": "PMC13706035", "n_hits": 0, "hits": []}
+{"id": "PMC13560955", "n_hits": 0, "hits": []}
+{"id": "PMC13120499", "n_hits": 0, "hits": []}
+{"id": "PMC12669008", "n_hits": 0, "hits": []}
+{"id": "PMC13412117", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.007, "text": "McNemar p = 0.007"}]}
+{"id": "PMC13663291", "n_hits": 0, "hits": []}
+{"id": "PMC13089737", "n_hits": 0, "hits": []}
+{"id": "PMC13477545", "n_hits": 0, "hits": []}
+{"id": "PMC13362388", "n_hits": 0, "hits": []}
+{"id": "PMC12799077", "n_hits": 0, "hits": []}
+{"id": "PMC13512370", "n_hits": 0, "hits": []}
+{"id": "PMC13477410", "n_hits": 0, "hits": []}
+{"id": "PMC13545167", "n_hits": 0, "hits": []}
+{"id": "PMC12597973", "n_hits": 0, "hits": []}
+{"id": "PMC13322864", "n_hits": 0, "hits": []}
+{"id": "PMC13709547", "n_hits": 0, "hits": []}
+{"id": "PMC12729448", "n_hits": 0, "hits": []}
+{"id": "PMC13727837", "n_hits": 0, "hits": []}
+{"id": "PMC13282546", "n_hits": 0, "hits": []}
+{"id": "PMC13615068", "n_hits": 0, "hits": []}
+{"id": "PMC13725815", "n_hits": 0, "hits": []}
+{"id": "PMC13349866", "n_hits": 0, "hits": []}
+{"id": "PMC12622840", "n_hits": 0, "hits": []}
+{"id": "PMC13605764", "n_hits": 0, "hits": []}
+{"id": "PMC13334200", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 9.5, "text": "McNemar p = 9.5"}, {"form": "exact_p_only", "exact": false, "p_reported": 9.5, "text": "McNemar p = 9.5"}, {"form": "exact_p_only", "exact": false, "p_reported": 9.5, "text": "McNemar p = 9.5"}]}
+{"id": "PMC13661494", "n_hits": 0, "hits": []}
+{"id": "PMC13033679", "n_hits": 0, "hits": []}
+{"id": "PMC12575769", "n_hits": 0, "hits": []}
+{"id": "PMC13658483", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.012, "text": "McNemar p = 0.012"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.012, "text": "McNemar p = 0.012"}]}
+{"id": "PMC13256354", "n_hits": 0, "hits": []}
+{"id": "PMC13413014", "n_hits": 0, "hits": []}
+{"id": "PMC13607433", "n_hits": 0, "hits": []}
+{"id": "PMC13341993", "n_hits": 0, "hits": []}
+{"id": "PMC13553531", "n_hits": 0, "hits": []}
+{"id": "PMC13419060", "n_hits": 0, "hits": []}
+{"id": "PMC12988693", "n_hits": 0, "hits": []}
+{"id": "PMC13395732", "n_hits": 0, "hits": []}
+{"id": "PMC13625273", "n_hits": 0, "hits": []}
+{"id": "PMC12929753", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.64, "text": "McNemar p = 0.64"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}]}
+{"id": "PMC13350063", "n_hits": 0, "hits": []}
+{"id": "PMC13441916", "n_hits": 0, "hits": []}
+{"id": "PMC12865349", "n_hits": 0, "hits": []}
+{"id": "PMC13337338", "n_hits": 0, "hits": []}
+{"id": "PMC13298317", "n_hits": 0, "hits": []}
+{"id": "PMC13225384", "n_hits": 0, "hits": []}
+{"id": "PMC13587252", "n_hits": 0, "hits": []}
+{"id": "PMC13102599", "n_hits": 0, "hits": []}
+{"id": "PMC13412813", "n_hits": 0, "hits": []}
+{"id": "PMC13643263", "n_hits": 0, "hits": []}
+{"id": "PMC13726267", "n_hits": 0, "hits": []}
+{"id": "PMC13386886", "n_hits": 0, "hits": []}
+{"id": "PMC13731284", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "exact McNemar p = 1.000"}]}
+{"id": "PMC13061954", "n_hits": 0, "hits": []}
+{"id": "PMC13458744", "n_hits": 0, "hits": []}
+{"id": "PMC13338741", "n_hits": 0, "hits": []}
+{"id": "PMC13280985", "n_hits": 0, "hits": []}
+{"id": "PMC13603094", "n_hits": 2, "hits": [{"form": "chi2", "chi2": 6.618, "p_reported": 0.01, "p_asymptotic": 0.010095313806019196, "text": "McNemar \u03c7 2 = 6.618 , p = 0.010"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.01, "text": "McNemar p = 0.010"}]}
+{"id": "PMC13168025", "n_hits": 0, "hits": []}
+{"id": "PMC13526582", "n_hits": 0, "hits": []}
+{"id": "PMC12981508", "n_hits": 0, "hits": []}
+{"id": "PMC13566375", "n_hits": 0, "hits": []}
+{"id": "PMC13512535", "n_hits": 0, "hits": []}
+{"id": "PMC13354662", "n_hits": 0, "hits": []}
+{"id": "PMC12718054", "n_hits": 0, "hits": []}
+{"id": "PMC13565778", "n_hits": 0, "hits": []}
+{"id": "PMC13691473", "n_hits": 0, "hits": []}
+{"id": "PMC13616181", "n_hits": 0, "hits": []}
+{"id": "PMC12968331", "n_hits": 0, "hits": []}
+{"id": "PMC13487346", "n_hits": 0, "hits": []}
+{"id": "PMC13537593", "n_hits": 0, "hits": []}
+{"id": "PMC13071865", "n_hits": 0, "hits": []}
+{"id": "PMC13503584", "n_hits": 0, "hits": []}
+{"id": "PMC13227843", "n_hits": 0, "hits": []}
+{"id": "PMC13208909", "n_hits": 0, "hits": []}
+{"id": "PMC13152161", "n_hits": 0, "hits": []}
+{"id": "PMC7619188", "n_hits": 0, "hits": []}
+{"id": "PMC13162478", "n_hits": 0, "hits": []}
+{"id": "PMC12777232", "n_hits": 0, "hits": []}
+{"id": "PMC13497370", "n_hits": 0, "hits": []}
+{"id": "PMC12864294", "n_hits": 0, "hits": []}
+{"id": "PMC13711216", "n_hits": 0, "hits": []}
+{"id": "PMC13475643", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.021, "text": "McNemar p = 0.021"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.012, "text": "McNemar p = 0.012"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.375, "text": "McNemar p = 0.375"}]}
+{"id": "PMC13350363", "n_hits": 0, "hits": []}
+{"id": "PMC13433641", "n_hits": 0, "hits": []}
+{"id": "PMC13390171", "n_hits": 0, "hits": []}
+{"id": "PMC13490564", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.0"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.0"}]}
+{"id": "PMC12918177", "n_hits": 0, "hits": []}
+{"id": "PMC13597773", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.125, "text": "McNemar p = 0.125"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.125, "text": "McNemar p = 0.125"}]}
+{"id": "PMC13281044", "n_hits": 0, "hits": []}
+{"id": "PMC12755920", "n_hits": 0, "hits": []}
+{"id": "PMC13374201", "n_hits": 0, "hits": []}
+{"id": "PMC13175233", "n_hits": 0, "hits": []}
+{"id": "PMC13606792", "n_hits": 0, "hits": []}
+{"id": "PMC12576975", "n_hits": 0, "hits": []}
+{"id": "PMC13731059", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.008, "text": "exact McNemar p = 0.008"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.008, "text": "exact McNemar p = 0.008"}]}
+{"id": "PMC13464097", "n_hits": 0, "hits": []}
+{"id": "PMC12577160", "n_hits": 0, "hits": []}
+{"id": "PMC13536379", "n_hits": 0, "hits": []}
+{"id": "PMC13582065", "n_hits": 0, "hits": []}
+{"id": "PMC13701398", "n_hits": 0, "hits": []}
+{"id": "PMC12699969", "n_hits": 0, "hits": []}
+{"id": "PMC12937961", "n_hits": 0, "hits": []}
+{"id": "PMC13743887", "n_hits": 0, "hits": []}
+{"id": "PMC13564521", "n_hits": 0, "hits": []}
+{"id": "PMC13375138", "n_hits": 0, "hits": []}
+{"id": "PMC12799647", "n_hits": 0, "hits": []}
+{"id": "PMC13609532", "n_hits": 0, "hits": []}
+{"id": "PMC12636915", "n_hits": 0, "hits": []}
+{"id": "PMC13709469", "n_hits": 0, "hits": []}
+{"id": "PMC13475866", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.002, "text": "McNemar p = 0.002"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.002, "text": "McNemar p = 0.002"}]}
+{"id": "PMC13313357", "n_hits": 0, "hits": []}
+{"id": "PMC13525467", "n_hits": 0, "hits": []}
+{"id": "PMC13642838", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.028, "text": "McNemar p = 0.028"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.019, "text": "McNemar p = 0.019"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.157, "text": "McNemar p = 0.157"}]}
+{"id": "PMC13476859", "n_hits": 0, "hits": []}
+{"id": "PMC13156224", "n_hits": 0, "hits": []}
+{"id": "PMC13275986", "n_hits": 0, "hits": []}
+{"id": "PMC13227021", "n_hits": 0, "hits": []}
+{"id": "PMC13473603", "n_hits": 0, "hits": []}
+{"id": "PMC12792577", "n_hits": 0, "hits": []}
+{"id": "PMC12973823", "n_hits": 0, "hits": []}
+{"id": "PMC13525028", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "exact McNemar p = 1.000"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.774, "text": "exact McNemar p = 0.774"}]}
+{"id": "PMC13233563", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.002, "text": "exact McNemar p = 0.002"}]}
+{"id": "PMC13317376", "n_hits": 0, "hits": []}
+{"id": "PMC13421332", "n_hits": 0, "hits": []}
+{"id": "PMC13633534", "n_hits": 0, "hits": []}
+{"id": "PMC13369304", "n_hits": 0, "hits": []}
+{"id": "PMC13333713", "n_hits": 0, "hits": []}
+{"id": "PMC13685780", "n_hits": 0, "hits": []}
+{"id": "PMC13654077", "n_hits": 0, "hits": []}
+{"id": "PMC13165032", "n_hits": 0, "hits": []}
+{"id": "PMC13585932", "n_hits": 0, "hits": []}
+{"id": "PMC13429018", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.001, "text": "McNemar p = 0.001"}]}
+{"id": "PMC13605683", "n_hits": 0, "hits": []}
+{"id": "PMC12833440", "n_hits": 0, "hits": []}
+{"id": "PMC13689191", "n_hits": 0, "hits": []}
+{"id": "PMC13401931", "n_hits": 0, "hits": []}
+{"id": "PMC13670580", "n_hits": 0, "hits": []}
+{"id": "PMC13154497", "n_hits": 0, "hits": []}
+{"id": "PMC13451871", "n_hits": 0, "hits": []}
+{"id": "PMC12703329", "n_hits": 0, "hits": []}
+{"id": "PMC12853483", "n_hits": 0, "hits": []}
+{"id": "PMC13429432", "n_hits": 0, "hits": []}
+{"id": "PMC13453956", "n_hits": 0, "hits": []}
+{"id": "PMC12777233", "n_hits": 0, "hits": []}
+{"id": "PMC13670817", "n_hits": 0, "hits": []}
+{"id": "PMC12961328", "n_hits": 0, "hits": []}
+{"id": "PMC13607817", "n_hits": 0, "hits": []}
+{"id": "PMC13544052", "n_hits": 0, "hits": []}
+{"id": "PMC12973326", "n_hits": 0, "hits": []}
+{"id": "PMC12883348", "n_hits": 0, "hits": []}
+{"id": "PMC13664475", "n_hits": 0, "hits": []}
+{"id": "PMC13703141", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.125, "text": "exact McNemar p = 0.125"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.008, "text": "McNemar p = 0.008"}]}
+{"id": "PMC13252704", "n_hits": 0, "hits": []}
+{"id": "PMC13421268", "n_hits": 0, "hits": []}
+{"id": "PMC13572613", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.688, "text": "McNemar p = 0.688"}]}
+{"id": "PMC13601009", "n_hits": 0, "hits": []}
+{"id": "PMC13706610", "n_hits": 0, "hits": []}
+{"id": "PMC13414273", "n_hits": 0, "hits": []}
+{"id": "PMC13729087", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.39, "text": "exact McNemar p = 0.39"}]}
+{"id": "PMC13461137", "n_hits": 0, "hits": []}
+{"id": "PMC12652332", "n_hits": 6, "hits": [{"form": "chi2", "chi2": 2.44, "p_reported": 0.118, "p_asymptotic": 0.1182762256893185, "text": "McNemar \u03c7^2 = 2.44, p = 0.118"}, {"form": "chi2", "chi2": 10.3, "p_reported": 0.001, "p_asymptotic": 0.0013303020906468201, "text": "McNemar \u03c7^2 = 10.30, p = 0.001"}, {"form": "chi2", "chi2": 2.44, "p_reported": 0.118, "p_asymptotic": 0.1182762256893185, "text": "McNemar \u03c7^2 = 2.44, p = 0.118"}, {"form": "chi2", "chi2": 10.3, "p_reported": 0.001, "p_asymptotic": 0.0013303020906468201, "text": "McNemar \u03c7^2 = 10.30, p = 0.001"}, {"form": "chi2", "chi2": 2.44, "p_reported": 0.118, "p_asymptotic": 0.1182762256893185, "text": "McNemar \u03c7^2 = 2.44, p = 0.118"}, {"form": "chi2", "chi2": 10.3, "p_reported": 0.001, "p_asymptotic": 0.0013303020906468201, "text": "McNemar \u03c7^2 = 10.30, p = 0.001"}]}
+{"id": "PMC13587443", "n_hits": 0, "hits": []}
+{"id": "PMC13494134", "n_hits": 1, "hits": [{"form": "chi2", "chi2": 8.1, "p_reported": 0.004, "p_asymptotic": 0.004426525857919827, "text": "McNemar \u03c7\u00b2 = 8.10; p = 0.004"}]}
+{"id": "PMC13650008", "n_hits": 0, "hits": []}
+{"id": "PMC13605508", "n_hits": 0, "hits": []}
+{"id": "PMC13635665", "n_hits": 0, "hits": []}
+{"id": "PMC13327934", "n_hits": 0, "hits": []}
+{"id": "PMC13493514", "n_hits": 0, "hits": []}
+{"id": "PMC13257777", "n_hits": 0, "hits": []}
+{"id": "PMC12711237", "n_hits": 0, "hits": []}
+{"id": "PMC13684072", "n_hits": 0, "hits": []}
+{"id": "PMC13612481", "n_hits": 0, "hits": []}
+{"id": "PMC13408829", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.0625, "text": "exact McNemar p = 0.0625"}]}
+{"id": "PMC13711283", "n_hits": 0, "hits": []}
+{"id": "PMC13752454", "n_hits": 0, "hits": []}
+{"id": "PMC13362508", "n_hits": 0, "hits": []}
+{"id": "PMC13709548", "n_hits": 0, "hits": []}
+{"id": "PMC13294324", "n_hits": 0, "hits": []}
+{"id": "PMC13420187", "n_hits": 0, "hits": []}
+{"id": "PMC13577527", "n_hits": 0, "hits": []}
+{"id": "PMC13166859", "n_hits": 0, "hits": []}
+{"id": "PMC12680451", "n_hits": 0, "hits": []}
+{"id": "PMC13358360", "n_hits": 0, "hits": []}
+{"id": "PMC13367623", "n_hits": 0, "hits": []}
+{"id": "PMC12847076", "n_hits": 0, "hits": []}
+{"id": "PMC13649204", "n_hits": 0, "hits": []}
+{"id": "PMC13203780", "n_hits": 0, "hits": []}
+{"id": "PMC13702894", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.0117, "text": "exact McNemar p = 0.0117"}]}
+{"id": "PMC13675764", "n_hits": 0, "hits": []}
+{"id": "PMC13193848", "n_hits": 0, "hits": []}
+{"id": "PMC13609008", "n_hits": 0, "hits": []}
+{"id": "PMC12654512", "n_hits": 5, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.25, "text": "McNemar p = 0.250"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.5, "text": "McNemar p = 0.500"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.5, "text": "McNemar p = 0.500"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.5, "text": "McNemar p = 0.500"}]}
+{"id": "PMC12550242", "n_hits": 0, "hits": []}
+{"id": "PMC11982764", "n_hits": 0, "hits": []}
+{"id": "PMC13513577", "n_hits": 0, "hits": []}
+{"id": "PMC13688964", "n_hits": 0, "hits": []}
+{"id": "PMC13751278", "n_hits": 0, "hits": []}
+{"id": "PMC13654622", "n_hits": 0, "hits": []}
+{"id": "PMC13428839", "n_hits": 0, "hits": []}
+{"id": "PMC13333931", "n_hits": 0, "hits": []}
+{"id": "PMC13467536", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.0078, "text": "exact McNemar p = 0.0078"}]}
+{"id": "PMC13631770", "n_hits": 0, "hits": []}
+{"id": "PMC13558571", "n_hits": 0, "hits": []}
+{"id": "PMC13754064", "n_hits": 0, "hits": []}
+{"id": "PMC13511809", "n_hits": 0, "hits": []}
+{"id": "PMC13620272", "n_hits": 0, "hits": []}
+{"id": "PMC13436925", "n_hits": 0, "hits": []}
+{"id": "PMC13703677", "n_hits": 0, "hits": []}
+{"id": "PMC13611170", "n_hits": 0, "hits": []}
+{"id": "PMC13649262", "n_hits": 3, "hits": [{"form": "chi2", "chi2": 5.142, "p_reported": 0.023, "p_asymptotic": 0.023353728977800515, "text": "McNemar \u03c7^2 = 5.142; P = 0.023"}, {"form": "chi2", "chi2": 5.142, "p_reported": 0.023, "p_asymptotic": 0.023353728977800515, "text": "McNemar \u03c7^2 = 5.142; P = 0.023"}, {"form": "chi2", "chi2": 5.142, "p_reported": 0.023, "p_asymptotic": 0.023353728977800515, "text": "McNemar \u03c7^2 = 5.142; P = 0.023"}]}
+{"id": "PMC13751412", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.008, "text": "exact McNemar P = 0.008"}]}
+{"id": "PMC13331097", "n_hits": 0, "hits": []}
+{"id": "PMC13686707", "n_hits": 0, "hits": []}
+{"id": "PMC13731261", "n_hits": 0, "hits": []}
+{"id": "PMC13456812", "n_hits": 0, "hits": []}
+{"id": "PMC13750551", "n_hits": 0, "hits": []}
+{"id": "PMC13057997", "n_hits": 0, "hits": []}
+{"id": "PMC12790495", "n_hits": 0, "hits": []}
+{"id": "PMC13223153", "n_hits": 0, "hits": []}
+{"id": "PMC13404567", "n_hits": 0, "hits": []}
+{"id": "PMC12915933", "n_hits": 0, "hits": []}
+{"id": "PMC13529902", "n_hits": 0, "hits": []}
+{"id": "PMC13696204", "n_hits": 0, "hits": []}
+{"id": "PMC13613273", "n_hits": 0, "hits": []}
+{"id": "PMC12455685", "n_hits": 0, "hits": []}
+{"id": "PMC13691262", "n_hits": 0, "hits": []}
+{"id": "PMC13263669", "n_hits": 0, "hits": []}
+{"id": "PMC13546008", "n_hits": 0, "hits": []}
+{"id": "PMC12972633", "n_hits": 4, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.5, "text": "McNemar p = 0.500"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.029, "text": "McNemar p = 0.029"}]}
+{"id": "PMC13164662", "n_hits": 0, "hits": []}
+{"id": "PMC12627693", "n_hits": 0, "hits": []}
+{"id": "PMC13581799", "n_hits": 0, "hits": []}
+{"id": "PMC13377808", "n_hits": 0, "hits": []}
+{"id": "PMC12651339", "n_hits": 0, "hits": []}
+{"id": "PMC12960270", "n_hits": 0, "hits": []}
+{"id": "PMC13469835", "n_hits": 0, "hits": []}
+{"id": "PMC12678332", "n_hits": 0, "hits": []}
+{"id": "PMC13509826", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}]}
+{"id": "PMC13549428", "n_hits": 0, "hits": []}
+{"id": "PMC12975195", "n_hits": 0, "hits": []}
+{"id": "PMC12613546", "n_hits": 0, "hits": []}
+{"id": "PMC12679097", "n_hits": 0, "hits": []}
+{"id": "PMC13459447", "n_hits": 0, "hits": []}
+{"id": "PMC13255948", "n_hits": 0, "hits": []}
+{"id": "PMC12977635", "n_hits": 0, "hits": []}
+{"id": "PMC12838374", "n_hits": 6, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.5, "text": "McNemar p = 0.500"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.0005, "text": "McNemar p = 0.0005"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.625, "text": "McNemar p = 0.625"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.25, "text": "McNemar p = 0.250"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.375, "text": "McNemar p = 0.375"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.5, "text": "McNemar p = 0.500"}]}
+{"id": "PMC12933255", "n_hits": 0, "hits": []}
+{"id": "PMC13318627", "n_hits": 0, "hits": []}
+{"id": "PMC13270741", "n_hits": 0, "hits": []}
+{"id": "PMC13739205", "n_hits": 0, "hits": []}
+{"id": "PMC13443639", "n_hits": 0, "hits": []}
+{"id": "PMC13646065", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.042, "text": "McNemar p = 0.042"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.042, "text": "McNemar p = 0.042"}]}
+{"id": "PMC12610820", "n_hits": 0, "hits": []}
+{"id": "PMC13705699", "n_hits": 0, "hits": []}
+{"id": "PMC13628991", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.5, "text": "exact McNemar P = 0.500"}]}
+{"id": "PMC13732275", "n_hits": 0, "hits": []}
+{"id": "PMC11936305", "n_hits": 0, "hits": []}
+{"id": "PMC12675796", "n_hits": 0, "hits": []}
+{"id": "PMC13526389", "n_hits": 0, "hits": []}
+{"id": "PMC12729420", "n_hits": 0, "hits": []}
+{"id": "PMC13298221", "n_hits": 0, "hits": []}
+{"id": "PMC13327405", "n_hits": 0, "hits": []}
+{"id": "PMC13114692", "n_hits": 0, "hits": []}
+{"id": "PMC13072779", "n_hits": 0, "hits": []}
+{"id": "PMC13160883", "n_hits": 0, "hits": []}
+{"id": "PMC13257657", "n_hits": 0, "hits": []}
+{"id": "PMC13638370", "n_hits": 0, "hits": []}
+{"id": "PMC12739188", "n_hits": 0, "hits": []}
+{"id": "PMC13394824", "n_hits": 0, "hits": []}
+{"id": "PMC13553253", "n_hits": 0, "hits": []}
+{"id": "PMC13111139", "n_hits": 0, "hits": []}
+{"id": "PMC13379682", "n_hits": 0, "hits": []}
+{"id": "PMC13319733", "n_hits": 0, "hits": []}
+{"id": "PMC13579065", "n_hits": 0, "hits": []}
+{"id": "PMC13664601", "n_hits": 0, "hits": []}
+{"id": "PMC13707336", "n_hits": 0, "hits": []}
+{"id": "PMC12796758", "n_hits": 0, "hits": []}
+{"id": "PMC13317439", "n_hits": 0, "hits": []}
+{"id": "PMC13585032", "n_hits": 0, "hits": []}
+{"id": "PMC13748462", "n_hits": 0, "hits": []}
+{"id": "PMC12534766", "n_hits": 0, "hits": []}
+{"id": "PMC13205361", "n_hits": 0, "hits": []}
+{"id": "PMC13072916", "n_hits": 0, "hits": []}
+{"id": "PMC13667261", "n_hits": 0, "hits": []}
+{"id": "PMC13451197", "n_hits": 0, "hits": []}
+{"id": "PMC13264670", "n_hits": 0, "hits": []}
+{"id": "PMC13752139", "n_hits": 0, "hits": []}
+{"id": "PMC13188400", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.579, "text": "McNemar P = 0.579"}]}
+{"id": "PMC13676975", "n_hits": 0, "hits": []}
+{"id": "PMC13650393", "n_hits": 0, "hits": []}
+{"id": "PMC13251683", "n_hits": 0, "hits": []}
+{"id": "PMC13727160", "n_hits": 0, "hits": []}
+{"id": "PMC13545619", "n_hits": 0, "hits": []}
+{"id": "PMC13028060", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 5.98, "text": "exact McNemar p = 5.98"}]}
+{"id": "PMC13709450", "n_hits": 0, "hits": []}
+{"id": "PMC12686419", "n_hits": 0, "hits": []}
+{"id": "PMC13005611", "n_hits": 0, "hits": []}
+{"id": "PMC12648225", "n_hits": 0, "hits": []}
+{"id": "PMC13303010", "n_hits": 0, "hits": []}
+{"id": "PMC13318371", "n_hits": 0, "hits": []}
+{"id": "PMC13146231", "n_hits": 0, "hits": []}
+{"id": "PMC13116963", "n_hits": 0, "hits": []}
+{"id": "PMC13745543", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.035, "text": "McNemar p = 0.035"}]}
+{"id": "PMC13317317", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.031, "text": "McNemar P = 0.031"}]}
+{"id": "PMC12915854", "n_hits": 0, "hits": []}
+{"id": "PMC13314648", "n_hits": 0, "hits": []}
+{"id": "PMC13701665", "n_hits": 0, "hits": []}
+{"id": "PMC13440719", "n_hits": 0, "hits": []}
+{"id": "PMC12988990", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "exact McNemar p = 1.00"}, {"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "exact McNemar p = 1.00"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}]}
+{"id": "PMC13632933", "n_hits": 0, "hits": []}
+{"id": "PMC13471146", "n_hits": 0, "hits": []}
+{"id": "PMC12887389", "n_hits": 0, "hits": []}
+{"id": "PMC13407308", "n_hits": 0, "hits": []}
+{"id": "PMC13375817", "n_hits": 0, "hits": []}
+{"id": "PMC13651699", "n_hits": 0, "hits": []}
+{"id": "PMC13668456", "n_hits": 0, "hits": []}
+{"id": "PMC13128733", "n_hits": 0, "hits": []}
+{"id": "PMC13703640", "n_hits": 0, "hits": []}
+{"id": "PMC13133442", "n_hits": 0, "hits": []}
+{"id": "PMC13026276", "n_hits": 0, "hits": []}
+{"id": "PMC13549554", "n_hits": 0, "hits": []}
+{"id": "PMC13043644", "n_hits": 0, "hits": []}
+{"id": "PMC13613784", "n_hits": 0, "hits": []}
+{"id": "PMC13052837", "n_hits": 0, "hits": []}
+{"id": "PMC12985114", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}]}
+{"id": "PMC13337065", "n_hits": 0, "hits": []}
+{"id": "PMC12334947", "n_hits": 0, "hits": []}
+{"id": "PMC12727190", "n_hits": 0, "hits": []}
+{"id": "PMC13703794", "n_hits": 0, "hits": []}
+{"id": "PMC13527901", "n_hits": 0, "hits": []}
+{"id": "PMC13223534", "n_hits": 0, "hits": []}
+{"id": "PMC13278696", "n_hits": 0, "hits": []}
+{"id": "PMC13708411", "n_hits": 0, "hits": []}
+{"id": "PMC12996475", "n_hits": 0, "hits": []}
+{"id": "PMC12698563", "n_hits": 0, "hits": []}
+{"id": "PMC12695352", "n_hits": 0, "hits": []}
+{"id": "PMC13217706", "n_hits": 0, "hits": []}
+{"id": "PMC13380782", "n_hits": 0, "hits": []}
+{"id": "PMC13660856", "n_hits": 0, "hits": []}
+{"id": "PMC13457258", "n_hits": 0, "hits": []}
+{"id": "PMC12916463", "n_hits": 0, "hits": []}
+{"id": "PMC13661473", "n_hits": 0, "hits": []}
+{"id": "PMC13205942", "n_hits": 0, "hits": []}
+{"id": "PMC13300737", "n_hits": 0, "hits": []}
+{"id": "PMC13601820", "n_hits": 0, "hits": []}
+{"id": "PMC13616786", "n_hits": 0, "hits": []}
+{"id": "PMC13282308", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.005, "text": "McNemar p = 0.005"}]}
+{"id": "PMC13673038", "n_hits": 0, "hits": []}
+{"id": "PMC13728403", "n_hits": 0, "hits": []}
+{"id": "PMC13454017", "n_hits": 0, "hits": []}
+{"id": "PMC13314733", "n_hits": 0, "hits": []}
+{"id": "PMC13662489", "n_hits": 0, "hits": []}
+{"id": "PMC13263775", "n_hits": 0, "hits": []}
+{"id": "PMC12918083", "n_hits": 0, "hits": []}
+{"id": "PMC13364535", "n_hits": 0, "hits": []}
+{"id": "PMC13729465", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.0005, "text": "McNemar p = 0.0005"}]}
+{"id": "PMC13735396", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.045, "text": "McNemar p=0.045"}]}
+{"id": "PMC13717504", "n_hits": 0, "hits": []}
+{"id": "PMC13414275", "n_hits": 0, "hits": []}
+{"id": "PMC12714643", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.015, "text": "McNemar p = 0.015"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.015, "text": "McNemar p = 0.015"}]}
+{"id": "PMC13627438", "n_hits": 0, "hits": []}
+{"id": "PMC13514620", "n_hits": 0, "hits": []}
+{"id": "PMC12553281", "n_hits": 0, "hits": []}
+{"id": "PMC13089846", "n_hits": 0, "hits": []}
+{"id": "PMC13216751", "n_hits": 0, "hits": []}
+{"id": "PMC13386753", "n_hits": 0, "hits": []}
+{"id": "PMC13246309", "n_hits": 0, "hits": []}
+{"id": "PMC12512868", "n_hits": 0, "hits": []}
+{"id": "PMC13614943", "n_hits": 0, "hits": []}
+{"id": "PMC13705686", "n_hits": 0, "hits": []}
+{"id": "PMC13155882", "n_hits": 0, "hits": []}
+{"id": "PMC12843040", "n_hits": 0, "hits": []}
+{"id": "PMC13698656", "n_hits": 0, "hits": []}
+{"id": "PMC13079290", "n_hits": 0, "hits": []}
+{"id": "PMC12960355", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.000122, "text": "McNemar p=0.000122"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.000122, "text": "McNemar P = 0.000122"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.000122, "text": "McNemar p = 0.000122"}]}
+{"id": "PMC13616504", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.012, "text": "McNemar p = 0.012"}]}
+{"id": "PMC12256754", "n_hits": 0, "hits": []}
+{"id": "PMC13604115", "n_hits": 0, "hits": []}
+{"id": "PMC13543953", "n_hits": 0, "hits": []}
+{"id": "PMC13604966", "n_hits": 0, "hits": []}
+{"id": "PMC13481390", "n_hits": 0, "hits": []}
+{"id": "PMC13272699", "n_hits": 0, "hits": []}
+{"id": "PMC13501771", "n_hits": 0, "hits": []}
+{"id": "PMC12717619", "n_hits": 0, "hits": []}
+{"id": "PMC12996842", "n_hits": 0, "hits": []}
+{"id": "PMC13572616", "n_hits": 0, "hits": []}
+{"id": "PMC12835069", "n_hits": 0, "hits": []}
+{"id": "PMC12957569", "n_hits": 0, "hits": []}
+{"id": "PMC13211575", "n_hits": 0, "hits": []}
+{"id": "PMC12490711", "n_hits": 0, "hits": []}
+{"id": "PMC13674713", "n_hits": 0, "hits": []}
+{"id": "PMC13543003", "n_hits": 0, "hits": []}
+{"id": "PMC13706855", "n_hits": 0, "hits": []}
+{"id": "PMC13665742", "n_hits": 0, "hits": []}
+{"id": "PMC13563419", "n_hits": 0, "hits": []}
+{"id": "PMC12853157", "n_hits": 0, "hits": []}
+{"id": "PMC13604411", "n_hits": 0, "hits": []}
+{"id": "PMC13077058", "n_hits": 0, "hits": []}
+{"id": "PMC12872107", "n_hits": 0, "hits": []}
+{"id": "PMC12887567", "n_hits": 0, "hits": []}
+{"id": "PMC13574659", "n_hits": 0, "hits": []}
+{"id": "PMC13368733", "n_hits": 0, "hits": []}
+{"id": "PMC12680421", "n_hits": 0, "hits": []}
+{"id": "PMC13686686", "n_hits": 0, "hits": []}
+{"id": "PMC13607438", "n_hits": 0, "hits": []}
+{"id": "PMC13398790", "n_hits": 0, "hits": []}
+{"id": "PMC12855032", "n_hits": 0, "hits": []}
+{"id": "PMC13465180", "n_hits": 0, "hits": []}
+{"id": "PMC13688968", "n_hits": 0, "hits": []}
+{"id": "PMC12506064", "n_hits": 0, "hits": []}
+{"id": "PMC13244595", "n_hits": 0, "hits": []}
+{"id": "PMC12910946", "n_hits": 6, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.004, "text": "McNemar p = 0.004"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.023, "text": "McNemar p = 0.023"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.48, "text": "McNemar p = 0.480"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.617, "text": "McNemar p = 0.617"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.617, "text": "McNemar p = 0.617"}]}
+{"id": "PMC13519281", "n_hits": 0, "hits": []}
+{"id": "PMC13694763", "n_hits": 0, "hits": []}
+{"id": "PMC13234156", "n_hits": 0, "hits": []}
+{"id": "PMC13666278", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.00027, "text": "McNemar p = 0.00027"}]}
+{"id": "PMC13000008", "n_hits": 0, "hits": []}
+{"id": "PMC13615986", "n_hits": 0, "hits": []}
+{"id": "PMC13099802", "n_hits": 0, "hits": []}
+{"id": "PMC13400016", "n_hits": 0, "hits": []}
+{"id": "PMC13094073", "n_hits": 0, "hits": []}
+{"id": "PMC12709681", "n_hits": 0, "hits": []}
+{"id": "PMC13077629", "n_hits": 0, "hits": []}
+{"id": "PMC13485558", "n_hits": 0, "hits": []}
+{"id": "PMC12707852", "n_hits": 0, "hits": []}
+{"id": "PMC13660336", "n_hits": 0, "hits": []}
+{"id": "PMC13049136", "n_hits": 0, "hits": []}
+{"id": "PMC12110413", "n_hits": 5, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.28, "text": "McNemar p = 0.28"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.18, "text": "McNemar p = 0.18"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.13, "text": "McNemar p = 0.13"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.5, "text": "McNemar p = 0.50"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.78, "text": "McNemar p = 0.78"}]}
+{"id": "PMC13703208", "n_hits": 0, "hits": []}
+{"id": "PMC13604554", "n_hits": 0, "hits": []}
+{"id": "PMC12243018", "n_hits": 0, "hits": []}
+{"id": "PMC13227939", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.001, "text": "McNemar p=0.001"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.0, "text": "McNemar p=0"}]}
+{"id": "PMC13356732", "n_hits": 0, "hits": []}
+{"id": "PMC13452790", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.0015, "text": "McNemar p = 0.0015"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.0015, "text": "McNemar p = 0.0015"}]}
+{"id": "PMC13375586", "n_hits": 0, "hits": []}
+{"id": "PMC13512676", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.008, "text": "McNemar p = 0.008"}]}
+{"id": "PMC13593741", "n_hits": 0, "hits": []}
+{"id": "PMC13218013", "n_hits": 0, "hits": []}
+{"id": "PMC13566537", "n_hits": 0, "hits": []}
+{"id": "PMC13593234", "n_hits": 0, "hits": []}
+{"id": "PMC13191914", "n_hits": 0, "hits": []}
+{"id": "PMC12701348", "n_hits": 0, "hits": []}
+{"id": "PMC13211919", "n_hits": 0, "hits": []}
+{"id": "PMC13406109", "n_hits": 0, "hits": []}
+{"id": "PMC12948641", "n_hits": 0, "hits": []}
+{"id": "PMC13733093", "n_hits": 0, "hits": []}
+{"id": "PMC13614024", "n_hits": 0, "hits": []}
+{"id": "PMC13256176", "n_hits": 0, "hits": []}
+{"id": "PMC12694769", "n_hits": 0, "hits": []}
+{"id": "PMC13319494", "n_hits": 0, "hits": []}
+{"id": "PMC13395532", "n_hits": 0, "hits": []}
+{"id": "PMC13068867", "n_hits": 0, "hits": []}
+{"id": "PMC12224123", "n_hits": 0, "hits": []}
+{"id": "PMC13601180", "n_hits": 0, "hits": []}
+{"id": "PMC13225462", "n_hits": 0, "hits": []}
+{"id": "PMC13459839", "n_hits": 0, "hits": []}
+{"id": "PMC13509205", "n_hits": 0, "hits": []}
+{"id": "PMC12452290", "n_hits": 0, "hits": []}
+{"id": "PMC12964263", "n_hits": 0, "hits": []}
+{"id": "PMC13752432", "n_hits": 0, "hits": []}
+{"id": "PMC13540340", "n_hits": 0, "hits": []}
+{"id": "PMC13202210", "n_hits": 0, "hits": []}
+{"id": "PMC13700257", "n_hits": 0, "hits": []}
+{"id": "PMC12704614", "n_hits": 0, "hits": []}
+{"id": "PMC13543682", "n_hits": 0, "hits": []}
+{"id": "PMC13062055", "n_hits": 0, "hits": []}
+{"id": "PMC13465570", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.219, "text": "exact McNemar p = 0.219"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.008, "text": "exact McNemar p = 0.008"}]}
+{"id": "PMC13432764", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.2482, "text": "McNemar p = 0.2482"}]}
+{"id": "PMC13291894", "n_hits": 0, "hits": []}
+{"id": "PMC13288303", "n_hits": 0, "hits": []}
+{"id": "PMC12950917", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.002, "text": "McNemar P = 0.002"}]}
+{"id": "PMC13475935", "n_hits": 0, "hits": []}
+{"id": "PMC13195499", "n_hits": 0, "hits": []}
+{"id": "PMC12830151", "n_hits": 0, "hits": []}
+{"id": "PMC13010492", "n_hits": 0, "hits": []}
+{"id": "PMC13041610", "n_hits": 0, "hits": []}
+{"id": "PMC13511063", "n_hits": 0, "hits": []}
+{"id": "PMC13162744", "n_hits": 0, "hits": []}
+{"id": "PMC12841922", "n_hits": 0, "hits": []}
+{"id": "PMC13495034", "n_hits": 0, "hits": []}
+{"id": "PMC13085602", "n_hits": 0, "hits": []}
+{"id": "PMC12772022", "n_hits": 0, "hits": []}
+{"id": "PMC13402489", "n_hits": 0, "hits": []}
+{"id": "PMC13284962", "n_hits": 0, "hits": []}
+{"id": "PMC13297819", "error": "HTTPError: HTTP Error 500: ", "n_hits": 0, "hits": []}
+{"id": "PMC13610336", "n_hits": 0, "hits": []}
+{"id": "PMC12738563", "n_hits": 0, "hits": []}
+{"id": "PMC13216792", "n_hits": 0, "hits": []}
+{"id": "PMC12722621", "n_hits": 0, "hits": []}
+{"id": "PMC13677902", "n_hits": 0, "hits": []}
+{"id": "PMC13209859", "n_hits": 0, "hits": []}
+{"id": "PMC13400663", "n_hits": 0, "hits": []}
+{"id": "PMC13629464", "n_hits": 0, "hits": []}
+{"id": "PMC12556241", "n_hits": 0, "hits": []}
+{"id": "PMC12830468", "n_hits": 0, "hits": []}
+{"id": "PMC13701627", "n_hits": 0, "hits": []}
+{"id": "PMC13179490", "n_hits": 0, "hits": []}
+{"id": "PMC13661511", "n_hits": 0, "hits": []}
+{"id": "PMC13624450", "n_hits": 0, "hits": []}
+{"id": "PMC13515778", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "exact McNemar p = 1.000"}]}
+{"id": "PMC13469694", "n_hits": 0, "hits": []}
+{"id": "PMC13341836", "n_hits": 0, "hits": []}
+{"id": "PMC13398512", "n_hits": 0, "hits": []}
+{"id": "PMC13531230", "n_hits": 0, "hits": []}
+{"id": "PMC13559415", "n_hits": 0, "hits": []}
+{"id": "PMC13522568", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.21, "text": "McNemar test p = 0.21"}]}
+{"id": "PMC13000441", "n_hits": 0, "hits": []}
+{"id": "PMC13753356", "n_hits": 0, "hits": []}
+{"id": "PMC13309411", "n_hits": 0, "hits": []}
+{"id": "PMC13722964", "n_hits": 0, "hits": []}
+{"id": "PMC12754190", "n_hits": 0, "hits": []}
+{"id": "PMC13357554", "n_hits": 0, "hits": []}
+{"id": "PMC12840297", "n_hits": 0, "hits": []}
+{"id": "PMC13028129", "n_hits": 0, "hits": []}
+{"id": "PMC12557219", "n_hits": 0, "hits": []}
+{"id": "PMC13605044", "n_hits": 0, "hits": []}
+{"id": "PMC13679874", "n_hits": 0, "hits": []}
+{"id": "PMC13706003", "n_hits": 0, "hits": []}
+{"id": "PMC13609597", "n_hits": 0, "hits": []}
+{"id": "PMC12641802", "n_hits": 0, "hits": []}
+{"id": "PMC13078606", "n_hits": 0, "hits": []}
+{"id": "PMC12614397", "n_hits": 0, "hits": []}
+{"id": "PMC12686151", "n_hits": 0, "hits": []}
+{"id": "PMC13613174", "n_hits": 0, "hits": []}
+{"id": "PMC13499507", "n_hits": 0, "hits": []}
+{"id": "PMC13612182", "n_hits": 0, "hits": []}
+{"id": "PMC13710056", "n_hits": 0, "hits": []}
+{"id": "PMC13635911", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.25, "text": "exact McNemar p = 0.25"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.002, "text": "exact McNemar p = 0.002"}]}
+{"id": "PMC13710073", "n_hits": 0, "hits": []}
+{"id": "PMC13592377", "n_hits": 0, "hits": []}
+{"id": "PMC12820762", "n_hits": 0, "hits": []}
+{"id": "PMC12675400", "n_hits": 2, "hits": [{"form": "chi2", "chi2": 7.11, "p_reported": 0.008, "p_asymptotic": 0.007665510967478278, "text": "McNemar \u03c7^2 = 7.11, p = 0.008"}, {"form": "chi2", "chi2": 7.11, "p_reported": 0.008, "p_asymptotic": 0.007665510967478278, "text": "McNemar \u03c7^2 = 7.11, p = 0.008"}]}
+{"id": "PMC13033562", "n_hits": 0, "hits": []}
+{"id": "PMC13707244", "n_hits": 0, "hits": []}
+{"id": "PMC12651596", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.625, "text": "McNemar p = 0.625"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.25, "text": "McNemar p = 0.25"}]}
+{"id": "PMC13473150", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.344, "text": "exact McNemar p = 0.344"}]}
+{"id": "PMC12928975", "n_hits": 0, "hits": []}
+{"id": "PMC13493216", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.008, "text": "McNemar p = 0.008"}]}
+{"id": "PMC13578374", "n_hits": 0, "hits": []}
+{"id": "PMC13385205", "n_hits": 0, "hits": []}
+{"id": "PMC13599850", "n_hits": 0, "hits": []}
+{"id": "PMC13677348", "n_hits": 0, "hits": []}
+{"id": "PMC12705298", "n_hits": 0, "hits": []}
+{"id": "PMC13613677", "n_hits": 0, "hits": []}
+{"id": "PMC13430072", "n_hits": 0, "hits": []}
+{"id": "PMC13752178", "n_hits": 0, "hits": []}
+{"id": "PMC13457189", "n_hits": 0, "hits": []}
+{"id": "PMC13283162", "n_hits": 0, "hits": []}
+{"id": "PMC13493586", "n_hits": 0, "hits": []}
+{"id": "PMC13099413", "n_hits": 0, "hits": []}
+{"id": "PMC13676044", "n_hits": 0, "hits": []}
+{"id": "PMC12620186", "n_hits": 0, "hits": []}
+{"id": "PMC13510994", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}]}
+{"id": "PMC13729163", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.002, "text": "exact McNemar P = 0.002"}]}
+{"id": "PMC12757712", "n_hits": 0, "hits": []}
+{"id": "PMC13471507", "n_hits": 0, "hits": []}
+{"id": "PMC13538690", "n_hits": 0, "hits": []}
+{"id": "PMC12500403", "n_hits": 0, "hits": []}
+{"id": "PMC12453940", "n_hits": 0, "hits": []}
+{"id": "PMC13376495", "n_hits": 0, "hits": []}
+{"id": "PMC12535953", "n_hits": 0, "hits": []}
+{"id": "PMC12117781", "n_hits": 0, "hits": []}
+{"id": "PMC13209487", "n_hits": 0, "hits": []}
+{"id": "PMC13154001", "n_hits": 0, "hits": []}
+{"id": "PMC13216115", "n_hits": 0, "hits": []}
+{"id": "PMC13718069", "n_hits": 0, "hits": []}
+{"id": "PMC13568173", "n_hits": 0, "hits": []}
+{"id": "PMC12907423", "n_hits": 0, "hits": []}
+{"id": "PMC13521412", "n_hits": 0, "hits": []}
+{"id": "PMC13576568", "n_hits": 0, "hits": []}
+{"id": "PMC12980849", "n_hits": 0, "hits": []}
+{"id": "PMC13638619", "n_hits": 0, "hits": []}
+{"id": "PMC12652133", "n_hits": 0, "hits": []}
+{"id": "PMC13668385", "n_hits": 0, "hits": []}
+{"id": "PMC12415696", "n_hits": 0, "hits": []}
+{"id": "PMC13534405", "n_hits": 0, "hits": []}
+{"id": "PMC13585220", "n_hits": 0, "hits": []}
+{"id": "PMC13355505", "n_hits": 0, "hits": []}
+{"id": "PMC13027504", "n_hits": 0, "hits": []}
+{"id": "PMC13148680", "n_hits": 0, "hits": []}
+{"id": "PMC13706150", "n_hits": 0, "hits": []}
+{"id": "PMC13316838", "n_hits": 0, "hits": []}
+{"id": "PMC13359450", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.07, "text": "McNemar p = 0.07"}]}
+{"id": "PMC13616945", "n_hits": 0, "hits": []}
+{"id": "PMC13716772", "n_hits": 0, "hits": []}
+{"id": "PMC13632277", "n_hits": 0, "hits": []}
+{"id": "PMC13677844", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.248, "text": "exact McNemar p = 0.248"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.077, "text": "exact McNemar p = 0.077"}]}
+{"id": "PMC13128382", "n_hits": 0, "hits": []}
+{"id": "PMC12165988", "n_hits": 0, "hits": []}
+{"id": "PMC13120748", "n_hits": 0, "hits": []}
+{"id": "PMC13270395", "n_hits": 0, "hits": []}
+{"id": "PMC12724205", "n_hits": 0, "hits": []}
+{"id": "PMC13042833", "n_hits": 0, "hits": []}
+{"id": "PMC12943828", "n_hits": 0, "hits": []}
+{"id": "PMC13403919", "n_hits": 0, "hits": []}
+{"id": "PMC13194471", "n_hits": 0, "hits": []}
+{"id": "PMC13115822", "n_hits": 0, "hits": []}
+{"id": "PMC13262170", "n_hits": 0, "hits": []}
+{"id": "PMC12623556", "n_hits": 0, "hits": []}
+{"id": "PMC12954205", "n_hits": 0, "hits": []}
+{"id": "PMC13611938", "n_hits": 0, "hits": []}
+{"id": "PMC12625114", "n_hits": 0, "hits": []}
+{"id": "PMC13709590", "n_hits": 0, "hits": []}
+{"id": "PMC13226995", "n_hits": 0, "hits": []}
+{"id": "PMC13667534", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 4.7, "text": "exact McNemar p = 4.7"}]}
+{"id": "PMC13706137", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "exact McNemar p = 1.000"}]}
+{"id": "PMC12065546", "n_hits": 0, "hits": []}
+{"id": "PMC13228082", "n_hits": 0, "hits": []}
+{"id": "PMC13465935", "n_hits": 0, "hits": []}
+{"id": "PMC13574556", "n_hits": 0, "hits": []}
+{"id": "PMC13459633", "n_hits": 0, "hits": []}
+{"id": "PMC13600661", "n_hits": 0, "hits": []}
+{"id": "PMC13461868", "n_hits": 0, "hits": []}
+{"id": "PMC13604324", "n_hits": 0, "hits": []}
+{"id": "PMC13012405", "n_hits": 0, "hits": []}
+{"id": "PMC13319661", "n_hits": 0, "hits": []}
+{"id": "PMC13242373", "n_hits": 0, "hits": []}
+{"id": "PMC13385142", "n_hits": 0, "hits": []}
+{"id": "PMC13439471", "n_hits": 0, "hits": []}
+{"id": "PMC13685258", "n_hits": 0, "hits": []}
+{"id": "PMC13173302", "n_hits": 1, "hits": [{"form": "chi2", "chi2": 4.56, "p_reported": 0.027, "p_asymptotic": 0.03272707342303847, "text": "McNemar \u03c7^2 = 4.56, p = 0.027"}]}
+{"id": "PMC13611294", "n_hits": 0, "hits": []}
+{"id": "PMC12653662", "n_hits": 0, "hits": []}
+{"id": "PMC13235978", "n_hits": 0, "hits": []}
+{"id": "PMC13267712", "n_hits": 0, "hits": []}
+{"id": "PMC13558279", "n_hits": 0, "hits": []}
+{"id": "PMC13589890", "n_hits": 0, "hits": []}
+{"id": "PMC12414932", "n_hits": 0, "hits": []}
+{"id": "PMC13539036", "n_hits": 0, "hits": []}
+{"id": "PMC12962423", "n_hits": 0, "hits": []}
+{"id": "PMC11984522", "n_hits": 0, "hits": []}
+{"id": "PMC13553868", "n_hits": 0, "hits": []}
+{"id": "PMC13437551", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.238, "text": "McNemar p = 0.238"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.824, "text": "McNemar p = 0.824"}]}
+{"id": "PMC13059270", "n_hits": 0, "hits": []}
+{"id": "PMC13260493", "n_hits": 0, "hits": []}
+{"id": "PMC13668012", "n_hits": 0, "hits": []}
+{"id": "PMC13566529", "n_hits": 0, "hits": []}
+{"id": "PMC12976183", "n_hits": 0, "hits": []}
+{"id": "PMC13548285", "n_hits": 0, "hits": []}
+{"id": "PMC12596963", "n_hits": 0, "hits": []}
+{"id": "PMC12860228", "n_hits": 0, "hits": []}
+{"id": "PMC12969371", "n_hits": 0, "hits": []}
+{"id": "PMC13006377", "n_hits": 0, "hits": []}
+{"id": "PMC13073843", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.027, "text": "McNemar p = 0.027"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.027, "text": "McNemar p = 0.027"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.018, "text": "McNemar p = 0.018"}]}
+{"id": "PMC13546449", "n_hits": 0, "hits": []}
+{"id": "PMC13556237", "n_hits": 0, "hits": []}
+{"id": "PMC12746245", "n_hits": 0, "hits": []}
+{"id": "PMC13633119", "n_hits": 0, "hits": []}
+{"id": "PMC13233491", "n_hits": 0, "hits": []}
+{"id": "PMC13196850", "n_hits": 0, "hits": []}
+{"id": "PMC12473744", "n_hits": 0, "hits": []}
+{"id": "PMC13511260", "n_hits": 0, "hits": []}
+{"id": "PMC12418999", "n_hits": 0, "hits": []}
+{"id": "PMC12469724", "n_hits": 0, "hits": []}
+{"id": "PMC12866232", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.804, "text": "McNemar Test p = 0.804"}]}
+{"id": "PMC13194195", "n_hits": 0, "hits": []}
+{"id": "PMC13239444", "n_hits": 0, "hits": []}
+{"id": "PMC13568279", "n_hits": 0, "hits": []}
+{"id": "PMC12754056", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.02, "text": "McNemar p = 0.02"}]}
+{"id": "PMC13545754", "n_hits": 0, "hits": []}
+{"id": "PMC13664299", "n_hits": 0, "hits": []}
+{"id": "PMC13302416", "n_hits": 0, "hits": []}
+{"id": "PMC13253228", "n_hits": 0, "hits": []}
+{"id": "PMC13021460", "n_hits": 0, "hits": []}
+{"id": "PMC13166025", "n_hits": 0, "hits": []}
+{"id": "PMC13345469", "n_hits": 0, "hits": []}
+{"id": "PMC12517908", "n_hits": 0, "hits": []}
+{"id": "PMC13255884", "n_hits": 0, "hits": []}
+{"id": "PMC13525487", "n_hits": 0, "hits": []}
+{"id": "PMC12558792", "n_hits": 0, "hits": []}
+{"id": "PMC13458254", "n_hits": 0, "hits": []}
+{"id": "PMC12939269", "n_hits": 0, "hits": []}
+{"id": "PMC13388800", "n_hits": 0, "hits": []}
+{"id": "PMC12934217", "n_hits": 0, "hits": []}
+{"id": "PMC13231103", "n_hits": 0, "hits": []}
+{"id": "PMC13707178", "n_hits": 0, "hits": []}
+{"id": "PMC13671684", "n_hits": 0, "hits": []}
+{"id": "PMC12387308", "n_hits": 0, "hits": []}
+{"id": "PMC13446205", "n_hits": 0, "hits": []}
+{"id": "PMC13426897", "n_hits": 0, "hits": []}
+{"id": "PMC12802096", "n_hits": 0, "hits": []}
+{"id": "PMC12687708", "n_hits": 0, "hits": []}
+{"id": "PMC13165281", "n_hits": 0, "hits": []}
+{"id": "PMC13403877", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.29, "text": "McNemar P=0.29"}]}
+{"id": "PMC12571296", "n_hits": 0, "hits": []}
+{"id": "PMC13629101", "n_hits": 0, "hits": []}
+{"id": "PMC12213426", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.0039, "text": "McNemar test P = 0.0039"}]}
+{"id": "PMC13564509", "n_hits": 0, "hits": []}
+{"id": "PMC13095523", "n_hits": 0, "hits": []}
+{"id": "PMC13563033", "n_hits": 0, "hits": []}
+{"id": "PMC12872367", "n_hits": 0, "hits": []}
+{"id": "PMC13216003", "n_hits": 0, "hits": []}
+{"id": "PMC12915950", "n_hits": 0, "hits": []}
+{"id": "PMC13393871", "n_hits": 0, "hits": []}
+{"id": "PMC13499296", "n_hits": 0, "hits": []}
+{"id": "PMC13695340", "n_hits": 0, "hits": []}
+{"id": "PMC13363888", "n_hits": 0, "hits": []}
+{"id": "PMC12651365", "n_hits": 0, "hits": []}
+{"id": "PMC13407974", "n_hits": 0, "hits": []}
+{"id": "PMC13502980", "n_hits": 0, "hits": []}
+{"id": "PMC13554102", "n_hits": 0, "hits": []}
+{"id": "PMC13534841", "n_hits": 0, "hits": []}
+{"id": "PMC13703522", "n_hits": 0, "hits": []}
+{"id": "PMC12850567", "n_hits": 0, "hits": []}
+{"id": "PMC12949456", "n_hits": 0, "hits": []}
+{"id": "PMC13737126", "n_hits": 0, "hits": []}
+{"id": "PMC13664984", "n_hits": 0, "hits": []}
+{"id": "PMC13155576", "n_hits": 0, "hits": []}
+{"id": "PMC13326372", "n_hits": 0, "hits": []}
+{"id": "PMC13249691", "n_hits": 0, "hits": []}
+{"id": "PMC12586082", "n_hits": 0, "hits": []}
+{"id": "PMC13691368", "n_hits": 0, "hits": []}
+{"id": "PMC13510312", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.000"}]}
+{"id": "PMC12688481", "n_hits": 0, "hits": []}
+{"id": "PMC12414884", "n_hits": 0, "hits": []}
+{"id": "PMC12743079", "n_hits": 0, "hits": []}
+{"id": "PMC13106190", "n_hits": 0, "hits": []}
+{"id": "PMC12923396", "n_hits": 0, "hits": []}
+{"id": "PMC12561371", "n_hits": 0, "hits": []}
+{"id": "PMC13667714", "n_hits": 0, "hits": []}
+{"id": "PMC13599099", "n_hits": 0, "hits": []}
+{"id": "PMC13326724", "n_hits": 0, "hits": []}
+{"id": "PMC12488442", "n_hits": 0, "hits": []}
+{"id": "PMC12156464", "n_hits": 0, "hits": []}
+{"id": "PMC13712533", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.804, "text": "McNemar p = 0.804"}]}
+{"id": "PMC13548596", "n_hits": 0, "hits": []}
+{"id": "PMC13724942", "n_hits": 0, "hits": []}
+{"id": "PMC13293451", "n_hits": 0, "hits": []}
+{"id": "PMC13716656", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 1.0, "text": "exact McNemar p = 1.00"}]}
+{"id": "PMC13012234", "n_hits": 0, "hits": []}
+{"id": "PMC12753931", "n_hits": 0, "hits": []}
+{"id": "PMC12290317", "n_hits": 0, "hits": []}
+{"id": "PMC12828310", "n_hits": 0, "hits": []}
+{"id": "PMC12629045", "n_hits": 0, "hits": []}
+{"id": "PMC13112139", "n_hits": 0, "hits": []}
+{"id": "PMC13702344", "n_hits": 0, "hits": []}
+{"id": "PMC12569488", "n_hits": 0, "hits": []}
+{"id": "PMC13564537", "n_hits": 0, "hits": []}
+{"id": "PMC12289812", "n_hits": 0, "hits": []}
+{"id": "PMC13262557", "n_hits": 0, "hits": []}
+{"id": "PMC13108824", "n_hits": 0, "hits": []}
+{"id": "PMC12625792", "n_hits": 0, "hits": []}
+{"id": "PMC13275326", "n_hits": 0, "hits": []}
+{"id": "PMC12034518", "n_hits": 0, "hits": []}
+{"id": "PMC13627239", "n_hits": 0, "hits": []}
+{"id": "PMC12843914", "n_hits": 0, "hits": []}
+{"id": "PMC13669914", "n_hits": 0, "hits": []}
+{"id": "PMC13744254", "n_hits": 0, "hits": []}
+{"id": "PMC13662503", "n_hits": 0, "hits": []}
+{"id": "PMC13267344", "n_hits": 0, "hits": []}
+{"id": "PMC12801315", "n_hits": 0, "hits": []}
+{"id": "PMC12596404", "n_hits": 0, "hits": []}
+{"id": "PMC12903663", "n_hits": 0, "hits": []}
+{"id": "PMC13570898", "n_hits": 0, "hits": []}
+{"id": "PMC13665566", "n_hits": 0, "hits": []}
+{"id": "PMC12006660", "n_hits": 0, "hits": []}
+{"id": "PMC13651032", "n_hits": 0, "hits": []}
+{"id": "PMC13431331", "n_hits": 0, "hits": []}
+{"id": "PMC12971162", "n_hits": 0, "hits": []}
+{"id": "PMC12707663", "n_hits": 0, "hits": []}
+{"id": "PMC13731530", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.63, "text": "McNemar p = 0.63"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.63, "text": "McNemar p = 0.63"}]}
+{"id": "PMC12608166", "n_hits": 0, "hits": []}
+{"id": "PMC13651070", "n_hits": 0, "hits": []}
+{"id": "PMC12347758", "n_hits": 0, "hits": []}
+{"id": "PMC13369234", "n_hits": 0, "hits": []}
+{"id": "PMC13724938", "n_hits": 0, "hits": []}
+{"id": "PMC12894815", "n_hits": 0, "hits": []}
+{"id": "PMC12893646", "n_hits": 0, "hits": []}
+{"id": "PMC13443805", "n_hits": 0, "hits": []}
+{"id": "PMC12911219", "n_hits": 0, "hits": []}
+{"id": "PMC13609655", "n_hits": 0, "hits": []}
+{"id": "PMC13398544", "n_hits": 0, "hits": []}
+{"id": "PMC13611152", "n_hits": 0, "hits": []}
+{"id": "PMC13671107", "n_hits": 0, "hits": []}
+{"id": "PMC13112655", "n_hits": 0, "hits": []}
+{"id": "PMC13240571", "n_hits": 0, "hits": []}
+{"id": "PMC12528050", "n_hits": 0, "hits": []}
+{"id": "PMC13471379", "n_hits": 0, "hits": []}
+{"id": "PMC12133650", "n_hits": 0, "hits": []}
+{"id": "PMC13358310", "n_hits": 0, "hits": []}
+{"id": "PMC13296925", "n_hits": 0, "hits": []}
+{"id": "PMC13636169", "n_hits": 0, "hits": []}
+{"id": "PMC13234008", "n_hits": 0, "hits": []}
+{"id": "PMC12412262", "n_hits": 0, "hits": []}
+{"id": "PMC12516145", "n_hits": 0, "hits": []}
+{"id": "PMC12921424", "n_hits": 0, "hits": []}
+{"id": "PMC12783898", "n_hits": 0, "hits": []}
+{"id": "PMC13685101", "n_hits": 0, "hits": []}
+{"id": "PMC11800474", "n_hits": 0, "hits": []}
+{"id": "PMC12116365", "n_hits": 0, "hits": []}
+{"id": "PMC12671610", "n_hits": 0, "hits": []}
+{"id": "PMC13060369", "n_hits": 0, "hits": []}
+{"id": "PMC12592888", "n_hits": 0, "hits": []}
+{"id": "PMC12306911", "n_hits": 0, "hits": []}
+{"id": "PMC12603569", "n_hits": 0, "hits": []}
+{"id": "PMC13614015", "n_hits": 0, "hits": []}
+{"id": "PMC13713921", "n_hits": 0, "hits": []}
+{"id": "PMC12169028", "n_hits": 0, "hits": []}
+{"id": "PMC12648363", "n_hits": 0, "hits": []}
+{"id": "PMC13554755", "n_hits": 0, "hits": []}
+{"id": "PMC12793246", "n_hits": 0, "hits": []}
+{"id": "PMC13137758", "n_hits": 0, "hits": []}
+{"id": "PMC12978339", "n_hits": 0, "hits": []}
+{"id": "PMC13514953", "n_hits": 0, "hits": []}
+{"id": "PMC12943464", "n_hits": 0, "hits": []}
+{"id": "PMC13458198", "n_hits": 0, "hits": []}
+{"id": "PMC13009373", "n_hits": 0, "hits": []}
+{"id": "PMC13175358", "n_hits": 0, "hits": []}
+{"id": "PMC13331999", "n_hits": 0, "hits": []}
+{"id": "PMC13713611", "n_hits": 0, "hits": []}
+{"id": "PMC13121332", "n_hits": 0, "hits": []}
+{"id": "PMC13014391", "n_hits": 0, "hits": []}
+{"id": "PMC13116627", "n_hits": 0, "hits": []}
+{"id": "PMC12191654", "n_hits": 0, "hits": []}
+{"id": "PMC13339270", "n_hits": 0, "hits": []}
+{"id": "PMC13191856", "n_hits": 0, "hits": []}
+{"id": "PMC13686345", "n_hits": 0, "hits": []}
+{"id": "PMC13702270", "n_hits": 0, "hits": []}
+{"id": "PMC13207232", "n_hits": 0, "hits": []}
+{"id": "PMC13187554", "n_hits": 0, "hits": []}
+{"id": "PMC12456274", "n_hits": 0, "hits": []}
+{"id": "PMC12928960", "n_hits": 0, "hits": []}
+{"id": "PMC13570686", "n_hits": 0, "hits": []}
+{"id": "PMC12734323", "n_hits": 0, "hits": []}
+{"id": "PMC13021436", "n_hits": 0, "hits": []}
+{"id": "PMC12971633", "n_hits": 0, "hits": []}
+{"id": "PMC12662638", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.022, "text": "exact McNemar p=0.022"}]}
+{"id": "PMC13713497", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.036, "text": "McNemar p = 0.036"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.036, "text": "exact McNemar p = 0.036"}]}
+{"id": "PMC12945386", "n_hits": 0, "hits": []}
+{"id": "PMC12957428", "n_hits": 0, "hits": []}
+{"id": "PMC13504962", "n_hits": 0, "hits": []}
+{"id": "PMC12336443", "n_hits": 0, "hits": []}
+{"id": "PMC13013908", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}]}
+{"id": "PMC13357704", "n_hits": 0, "hits": []}
+{"id": "PMC13521167", "n_hits": 0, "hits": []}
+{"id": "PMC13204067", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}]}
+{"id": "PMC12972868", "n_hits": 0, "hits": []}
+{"id": "PMC12076730", "n_hits": 0, "hits": []}
+{"id": "PMC13464384", "n_hits": 0, "hits": []}
+{"id": "PMC13126288", "n_hits": 0, "hits": []}
+{"id": "PMC12979900", "n_hits": 0, "hits": []}
+{"id": "PMC12546370", "n_hits": 0, "hits": []}
+{"id": "PMC13471464", "n_hits": 0, "hits": []}
+{"id": "PMC12208639", "n_hits": 0, "hits": []}
+{"id": "PMC13205467", "n_hits": 0, "hits": []}
+{"id": "PMC12345159", "n_hits": 0, "hits": []}
+{"id": "PMC13152941", "n_hits": 0, "hits": []}
+{"id": "PMC12938375", "n_hits": 0, "hits": []}
+{"id": "PMC13347025", "n_hits": 0, "hits": []}
+{"id": "PMC13315505", "n_hits": 0, "hits": []}
+{"id": "PMC13595186", "n_hits": 0, "hits": []}
+{"id": "PMC12772387", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.021, "text": "McNemar P = 0.021"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.0018, "text": "McNemar P = 0.0018"}]}
+{"id": "PMC13291892", "n_hits": 0, "hits": []}
+{"id": "PMC13124554", "n_hits": 0, "hits": []}
+{"id": "PMC13675435", "n_hits": 0, "hits": []}
+{"id": "PMC13556923", "n_hits": 0, "hits": []}
+{"id": "PMC12551126", "n_hits": 0, "hits": []}
+{"id": "PMC13262548", "n_hits": 0, "hits": []}
+{"id": "PMC12667625", "n_hits": 0, "hits": []}
+{"id": "PMC12512286", "n_hits": 0, "hits": []}
+{"id": "PMC12782679", "n_hits": 0, "hits": []}
+{"id": "PMC13558636", "n_hits": 0, "hits": []}
+{"id": "PMC13617774", "n_hits": 0, "hits": []}
+{"id": "PMC12758120", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.046, "text": "McNemar P = 0.046"}]}
+{"id": "PMC13430902", "n_hits": 0, "hits": []}
+{"id": "PMC13653180", "n_hits": 0, "hits": []}
+{"id": "PMC13360195", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.0024, "text": "McNemar p = 0.0024"}]}
+{"id": "PMC13604957", "n_hits": 0, "hits": []}
+{"id": "PMC12631168", "n_hits": 0, "hits": []}
+{"id": "PMC13319845", "n_hits": 0, "hits": []}
+{"id": "PMC13406017", "n_hits": 0, "hits": []}
+{"id": "PMC13345591", "n_hits": 0, "hits": []}
+{"id": "PMC13598340", "n_hits": 0, "hits": []}
+{"id": "PMC11878569", "n_hits": 0, "hits": []}
+{"id": "PMC12922001", "n_hits": 0, "hits": []}
+{"id": "PMC12866894", "n_hits": 0, "hits": []}
+{"id": "PMC12588787", "n_hits": 0, "hits": []}
+{"id": "PMC13270485", "n_hits": 0, "hits": []}
+{"id": "PMC12247405", "n_hits": 0, "hits": []}
+{"id": "PMC12825447", "n_hits": 0, "hits": []}
+{"id": "PMC13033028", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.013, "text": "McNemar p = 0.013"}]}
+{"id": "PMC13314358", "n_hits": 0, "hits": []}
+{"id": "PMC12466696", "n_hits": 0, "hits": []}
+{"id": "PMC13610386", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.332, "text": "exact McNemar p = 0.332"}]}
+{"id": "PMC13274722", "n_hits": 0, "hits": []}
+{"id": "PMC12620786", "n_hits": 0, "hits": []}
+{"id": "PMC13191388", "n_hits": 0, "hits": []}
+{"id": "PMC12777541", "n_hits": 0, "hits": []}
+{"id": "PMC12946783", "n_hits": 0, "hits": []}
+{"id": "PMC13226214", "n_hits": 0, "hits": []}
+{"id": "PMC13290819", "n_hits": 0, "hits": []}
+{"id": "PMC13362634", "n_hits": 4, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.052, "text": "McNemar p = 0.052"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.029, "text": "McNemar p = 0.029"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.053, "text": "McNemar p = 0.053"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.108, "text": "McNemar p = 0.108"}]}
+{"id": "PMC13700821", "n_hits": 0, "hits": []}
+{"id": "PMC13668359", "n_hits": 0, "hits": []}
+{"id": "PMC13227085", "n_hits": 0, "hits": []}
+{"id": "PMC13479351", "n_hits": 0, "hits": []}
+{"id": "PMC13586908", "n_hits": 0, "hits": []}
+{"id": "PMC13052908", "n_hits": 0, "hits": []}
+{"id": "PMC13249680", "n_hits": 0, "hits": []}
+{"id": "PMC11542749", "n_hits": 0, "hits": []}
+{"id": "PMC13575661", "n_hits": 0, "hits": []}
+{"id": "PMC13645855", "n_hits": 0, "hits": []}
+{"id": "PMC12874957", "n_hits": 0, "hits": []}
+{"id": "PMC12869892", "n_hits": 0, "hits": []}
+{"id": "PMC13408110", "n_hits": 0, "hits": []}
+{"id": "PMC12971601", "n_hits": 0, "hits": []}
+{"id": "PMC13020905", "n_hits": 0, "hits": []}
+{"id": "PMC13421304", "n_hits": 0, "hits": []}
+{"id": "PMC13610006", "n_hits": 0, "hits": []}
+{"id": "PMC12671774", "n_hits": 0, "hits": []}
+{"id": "PMC13689387", "n_hits": 0, "hits": []}
+{"id": "PMC12382190", "n_hits": 0, "hits": []}
+{"id": "PMC12746138", "n_hits": 0, "hits": []}
+{"id": "PMC12976782", "n_hits": 0, "hits": []}
+{"id": "PMC13095095", "n_hits": 0, "hits": []}
+{"id": "PMC12990031", "n_hits": 0, "hits": []}
+{"id": "PMC12692320", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.383, "text": "McNemar p = 0.383"}]}
+{"id": "PMC12782459", "n_hits": 0, "hits": []}
+{"id": "PMC12525240", "n_hits": 0, "hits": []}
+{"id": "PMC12640580", "n_hits": 0, "hits": []}
+{"id": "PMC13389266", "n_hits": 0, "hits": []}
+{"id": "PMC11336503", "n_hits": 0, "hits": []}
+{"id": "PMC13003632", "n_hits": 0, "hits": []}
+{"id": "PMC13661721", "n_hits": 0, "hits": []}
+{"id": "PMC13483419", "n_hits": 0, "hits": []}
+{"id": "PMC13374959", "n_hits": 0, "hits": []}
+{"id": "PMC13401001", "n_hits": 0, "hits": []}
+{"id": "PMC13313679", "n_hits": 0, "hits": []}
+{"id": "PMC13525573", "n_hits": 0, "hits": []}
+{"id": "PMC13504902", "n_hits": 0, "hits": []}
+{"id": "PMC13226313", "n_hits": 0, "hits": []}
+{"id": "PMC13380741", "n_hits": 0, "hits": []}
+{"id": "PMC13267325", "n_hits": 0, "hits": []}
+{"id": "PMC13356134", "n_hits": 0, "hits": []}
+{"id": "PMC13247802", "n_hits": 0, "hits": []}
+{"id": "PMC13399818", "n_hits": 0, "hits": []}
+{"id": "PMC13526670", "n_hits": 0, "hits": []}
+{"id": "PMC12556567", "n_hits": 0, "hits": []}
+{"id": "PMC11997131", "n_hits": 0, "hits": []}
+{"id": "PMC13402844", "n_hits": 0, "hits": []}
+{"id": "PMC12028936", "n_hits": 0, "hits": []}
+{"id": "PMC13701348", "n_hits": 0, "hits": []}
+{"id": "PMC13511066", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.153, "text": "McNemar p = 0.153"}]}
+{"id": "PMC12071224", "n_hits": 0, "hits": []}
+{"id": "PMC12092987", "n_hits": 0, "hits": []}
+{"id": "PMC13340133", "error": "TimeoutError: The read operation timed out", "n_hits": 0, "hits": []}
+{"id": "PMC13667418", "n_hits": 0, "hits": []}
+{"id": "PMC12766951", "error": "TimeoutError: The read operation timed out", "n_hits": 0, "hits": []}
+{"id": "PMC12532729", "n_hits": 0, "hits": []}
+{"id": "PMC11987617", "n_hits": 0, "hits": []}
+{"id": "PMC11888122", "n_hits": 0, "hits": []}
+{"id": "PMC13362157", "n_hits": 0, "hits": []}
+{"id": "PMC13539817", "n_hits": 0, "hits": []}
+{"id": "PMC12605080", "n_hits": 0, "hits": []}
+{"id": "PMC13592761", "n_hits": 0, "hits": []}
+{"id": "PMC12169912", "error": "TimeoutError: The read operation timed out"}
+{"id": "PMC13654162", "error": "TimeoutError: The read operation timed out", "n_hits": 0, "hits": []}
+{"id": "PMC12516890", "n_hits": 0, "hits": []}
+{"id": "PMC12829018", "error": "TimeoutError: The read operation timed out", "n_hits": 0, "hits": []}
+{"id": "PMC13350630", "error": "TimeoutError: The read operation timed out", "n_hits": 0, "hits": []}
+{"id": "PMC13419036", "n_hits": 0, "hits": []}
+{"id": "PMC13591680", "error": "TimeoutError: The read operation timed out", "n_hits": 0, "hits": []}
+{"id": "PMC13593034", "n_hits": 0, "hits": []}
+{"id": "PMC13317976", "n_hits": 0, "hits": []}
+{"id": "PMC12510009", "error": "TimeoutError: The read operation timed out", "n_hits": 0, "hits": []}
+{"id": "PMC13649893", "error": "TimeoutError: The read operation timed out", "n_hits": 0, "hits": []}
+{"id": "PMC13545652", "n_hits": 0, "hits": []}
+{"id": "PMC12866364", "error": "TimeoutError: The read operation timed out"}
+{"id": "PMC11884320", "error": "HTTPError: HTTP Error 502: Bad Gateway", "n_hits": 0, "hits": []}
+{"id": "PMC12947246", "error": "TimeoutError: The read operation timed out"}
+{"id": "PMC13435432", "n_hits": 0, "hits": []}
+{"id": "PMC13695490", "error": "HTTPError: HTTP Error 500: Internal Server Error"}
+{"id": "PMC12744536", "error": "HTTPError: HTTP Error 500: Internal Server Error", "n_hits": 0, "hits": []}
+{"id": "PMC12519638", "n_hits": 0, "hits": []}
+{"id": "PMC13558705", "error": "TimeoutError: The read operation timed out", "n_hits": 0, "hits": []}
+{"id": "PMC12743984", "n_hits": 0, "hits": []}
+{"id": "PMC13207656", "n_hits": 0, "hits": []}
+{"id": "PMC13318533", "error": "HTTPError: HTTP Error 500: Internal Server Error", "n_hits": 0, "hits": []}
+{"id": "PMC13537773", "error": "TimeoutError: The read operation timed out", "n_hits": 0, "hits": []}
+{"id": "PMC12952819", "error": "HTTPError: HTTP Error 500: Internal Server Error"}
+{"id": "PMC13718344", "error": "TimeoutError: The read operation timed out"}
+{"id": "PMC13247945", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC12804030", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC12822338", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC13751989", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC12944830", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC12587188", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC13194060", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC13611813", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC13711699", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC13513492", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC13094953", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC12387272", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC12508340", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC13519077", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC12872849", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC13301658", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC13486514", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC13468337", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"}
+{"id": "PMC13265072", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable", "n_hits": 0, "hits": []}
+{"id": "PMC13463400", "error": "TimeoutError: The read operation timed out", "n_hits": 0, "hits": []}
+{"id": "PMC12589854", "n_hits": 0, "hits": []}
+{"id": "PMC13461564", "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable", "n_hits": 0, "hits": []}
+{"id": "PMC12966197", "n_hits": 0, "hits": []}
+{"id": "PMC13603687", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.481, "text": "exact McNemar p = 0.481"}]}
+{"id": "PMC13398303", "error": "TimeoutError: The read operation timed out"}
+{"id": "PMC13712037", "n_hits": 0, "hits": []}
+{"id": "PMC13349811", "n_hits": 0, "hits": []}
+{"id": "PMC13490108", "n_hits": 0, "hits": []}
+{"id": "PMC13738037", "n_hits": 0, "hits": []}
+{"id": "PMC13662141", "n_hits": 0, "hits": []}
+{"id": "PMC12232910", "n_hits": 0, "hits": []}
+{"id": "PMC13558112", "n_hits": 0, "hits": []}
+{"id": "PMC12699247", "n_hits": 0, "hits": []}
+{"id": "PMC13669036", "error": "TimeoutError: The read operation timed out"}
+{"id": "PMC13506241", "n_hits": 0, "hits": []}
+{"id": "PMC13485713", "n_hits": 0, "hits": []}
+{"id": "PMC13553575", "n_hits": 0, "hits": []}
+{"id": "PMC12952607", "n_hits": 0, "hits": []}
+{"id": "PMC13208237", "n_hits": 0, "hits": []}
+{"id": "PMC12584745", "n_hits": 0, "hits": []}
+{"id": "PMC12403553", "n_hits": 0, "hits": []}
+{"id": "PMC12346904", "n_hits": 0, "hits": []}
+{"id": "PMC12303549", "n_hits": 0, "hits": []}
+{"id": "PMC12435873", "n_hits": 0, "hits": []}
+{"id": "PMC12008063", "error": "TimeoutError: The read operation timed out", "n_hits": 0, "hits": []}
+{"id": "PMC13190284", "n_hits": 0, "hits": []}
+{"id": "PMC13412759", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.016, "text": "McNemar p = 0.016"}]}
+{"id": "PMC13631798", "n_hits": 0, "hits": []}
+{"id": "PMC13660716", "n_hits": 0, "hits": []}
+{"id": "PMC12365438", "n_hits": 0, "hits": []}
+{"id": "PMC13381255", "n_hits": 0, "hits": []}
+{"id": "PMC13328095", "n_hits": 0, "hits": []}
+{"id": "PMC13100193", "n_hits": 0, "hits": []}
+{"id": "PMC11654445", "n_hits": 0, "hits": []}
+{"id": "PMC13276671", "n_hits": 0, "hits": []}
+{"id": "PMC12709808", "n_hits": 0, "hits": []}
+{"id": "PMC13537951", "n_hits": 0, "hits": []}
+{"id": "PMC13411469", "n_hits": 0, "hits": []}
+{"id": "PMC12733728", "n_hits": 0, "hits": []}
+{"id": "PMC13743792", "n_hits": 0, "hits": []}
+{"id": "PMC12638470", "n_hits": 0, "hits": []}
+{"id": "PMC13485940", "n_hits": 0, "hits": []}
+{"id": "PMC13604767", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.065, "text": "exact McNemar p = 0.065"}]}
+{"id": "PMC12364321", "n_hits": 0, "hits": []}
+{"id": "PMC12413558", "n_hits": 0, "hits": []}
+{"id": "PMC13513868", "n_hits": 0, "hits": []}
+{"id": "PMC13554591", "n_hits": 0, "hits": []}
+{"id": "PMC13057267", "n_hits": 0, "hits": []}
+{"id": "PMC12377240", "n_hits": 0, "hits": []}
+{"id": "PMC12765431", "n_hits": 0, "hits": []}
+{"id": "PMC13670405", "n_hits": 0, "hits": []}
+{"id": "PMC13718593", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.222, "text": "McNemar P = 0.222"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.008, "text": "McNemar P = 0.008"}]}
+{"id": "PMC13350360", "n_hits": 0, "hits": []}
+{"id": "PMC12914016", "n_hits": 0, "hits": []}
+{"id": "PMC12708989", "n_hits": 0, "hits": []}
+{"id": "PMC12472572", "n_hits": 0, "hits": []}
+{"id": "PMC13727806", "n_hits": 0, "hits": []}
+{"id": "PMC12123752", "n_hits": 0, "hits": []}
+{"id": "PMC13511257", "n_hits": 0, "hits": []}
+{"id": "PMC12068282", "n_hits": 0, "hits": []}
+{"id": "PMC13363511", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.032, "text": "McNemar p = 0.032"}]}
+{"id": "PMC12715031", "n_hits": 0, "hits": []}
+{"id": "PMC12513241", "n_hits": 0, "hits": []}
+{"id": "PMC13483952", "n_hits": 0, "hits": []}
+{"id": "PMC13700136", "n_hits": 0, "hits": []}
+{"id": "PMC13024268", "n_hits": 0, "hits": []}
+{"id": "PMC13489505", "n_hits": 0, "hits": []}
+{"id": "PMC11792429", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.002, "text": "McNemar test p = 0.002"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.018, "text": "McNemar test p = 0.018"}]}
+{"id": "PMC12550077", "n_hits": 0, "hits": []}
+{"id": "PMC12867844", "n_hits": 0, "hits": []}
+{"id": "PMC13102929", "n_hits": 0, "hits": []}
+{"id": "PMC12731989", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.371, "text": "McNemar p = 0.371"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.016, "text": "McNemar p = 0.016"}]}
+{"id": "PMC11676389", "n_hits": 0, "hits": []}
+{"id": "PMC12685205", "n_hits": 0, "hits": []}
+{"id": "PMC13410355", "n_hits": 0, "hits": []}
+{"id": "PMC13062072", "n_hits": 0, "hits": []}
+{"id": "PMC11954079", "n_hits": 0, "hits": []}
+{"id": "PMC13517839", "n_hits": 0, "hits": []}
+{"id": "PMC13467192", "n_hits": 0, "hits": []}
+{"id": "PMC12610366", "n_hits": 0, "hits": []}
+{"id": "PMC12639336", "n_hits": 0, "hits": []}
+{"id": "PMC12769139", "n_hits": 0, "hits": []}
+{"id": "PMC12654517", "n_hits": 0, "hits": []}
+{"id": "PMC13653165", "n_hits": 0, "hits": []}
+{"id": "PMC12192912", "n_hits": 0, "hits": []}
+{"id": "PMC12282933", "n_hits": 0, "hits": []}
+{"id": "PMC12897022", "n_hits": 0, "hits": []}
+{"id": "PMC13176478", "n_hits": 0, "hits": []}
+{"id": "PMC12127856", "n_hits": 0, "hits": []}
+{"id": "PMC13122886", "n_hits": 0, "hits": []}
+{"id": "PMC13490556", "n_hits": 0, "hits": []}
+{"id": "PMC13737418", "n_hits": 0, "hits": []}
+{"id": "PMC13294792", "n_hits": 0, "hits": []}
+{"id": "PMC12797098", "n_hits": 0, "hits": []}
+{"id": "PMC12503201", "n_hits": 0, "hits": []}
+{"id": "PMC12950668", "n_hits": 0, "hits": []}
+{"id": "PMC13516550", "n_hits": 0, "hits": []}
+{"id": "PMC13249688", "n_hits": 0, "hits": []}
+{"id": "PMC12907660", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.48, "text": "McNemar p = 0.48"}]}
+{"id": "PMC13667579", "n_hits": 0, "hits": []}
+{"id": "PMC12460035", "n_hits": 0, "hits": []}
+{"id": "PMC13318056", "n_hits": 0, "hits": []}
+{"id": "PMC13503565", "n_hits": 0, "hits": []}
+{"id": "PMC13608322", "n_hits": 0, "hits": []}
+{"id": "PMC13639388", "n_hits": 0, "hits": []}
+{"id": "PMC13664614", "n_hits": 0, "hits": []}
+{"id": "PMC13372093", "n_hits": 0, "hits": []}
+{"id": "PMC12983995", "n_hits": 0, "hits": []}
+{"id": "PMC12671782", "n_hits": 0, "hits": []}
+{"id": "PMC13197115", "n_hits": 0, "hits": []}
+{"id": "PMC12976112", "n_hits": 0, "hits": []}
+{"id": "PMC13748343", "n_hits": 0, "hits": []}
+{"id": "PMC13248357", "n_hits": 0, "hits": []}
+{"id": "PMC13500656", "n_hits": 0, "hits": []}
+{"id": "PMC13512842", "n_hits": 0, "hits": []}
+{"id": "PMC13663150", "n_hits": 0, "hits": []}
+{"id": "PMC13734182", "n_hits": 0, "hits": []}
+{"id": "PMC13166506", "n_hits": 0, "hits": []}
+{"id": "PMC13567728", "n_hits": 0, "hits": []}
+{"id": "PMC13230754", "n_hits": 0, "hits": []}
+{"id": "PMC12302585", "n_hits": 0, "hits": []}
+{"id": "PMC13413326", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar P = 1.00"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.45, "text": "McNemar P = 0.45"}]}
+{"id": "PMC13230770", "n_hits": 0, "hits": []}
+{"id": "PMC13407282", "n_hits": 0, "hits": []}
+{"id": "PMC13534465", "n_hits": 0, "hits": []}
+{"id": "PMC12306121", "n_hits": 0, "hits": []}
+{"id": "PMC13646599", "n_hits": 0, "hits": []}
+{"id": "PMC12698388", "n_hits": 0, "hits": []}
+{"id": "PMC13461724", "n_hits": 0, "hits": []}
+{"id": "PMC11959449", "n_hits": 4, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.0455, "text": "McNemar p = 0.0455"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.0652, "text": "exact McNemar p = 0.0652"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.0455, "text": "McNemar p = 0.0455"}, {"form": "exact_p_only", "exact": true, "p_reported": 0.0652, "text": "exact McNemar p = 0.0652"}]}
+{"id": "PMC13194942", "n_hits": 0, "hits": []}
+{"id": "PMC13703645", "n_hits": 0, "hits": []}
+{"id": "PMC12388129", "n_hits": 0, "hits": []}
+{"id": "PMC13695151", "n_hits": 0, "hits": []}
+{"id": "PMC13584460", "n_hits": 0, "hits": []}
+{"id": "PMC12764947", "n_hits": 0, "hits": []}
+{"id": "PMC12765883", "n_hits": 0, "hits": []}
+{"id": "PMC12764691", "n_hits": 0, "hits": []}
+{"id": "PMC11479358", "n_hits": 0, "hits": []}
+{"id": "PMC12976939", "n_hits": 0, "hits": []}
+{"id": "PMC13650339", "n_hits": 0, "hits": []}
+{"id": "PMC13306357", "n_hits": 0, "hits": []}
+{"id": "PMC13217786", "n_hits": 0, "hits": []}
+{"id": "PMC13655312", "n_hits": 0, "hits": []}
+{"id": "PMC13088734", "n_hits": 0, "hits": []}
+{"id": "PMC13519359", "n_hits": 0, "hits": []}
+{"id": "PMC13198153", "n_hits": 0, "hits": []}
+{"id": "PMC13636373", "n_hits": 0, "hits": []}
+{"id": "PMC12773642", "n_hits": 0, "hits": []}
+{"id": "PMC13347082", "n_hits": 0, "hits": []}
+{"id": "PMC13183353", "n_hits": 0, "hits": []}
+{"id": "PMC13250413", "n_hits": 0, "hits": []}
+{"id": "PMC12542000", "n_hits": 0, "hits": []}
+{"id": "PMC12652671", "n_hits": 0, "hits": []}
+{"id": "PMC13379000", "n_hits": 0, "hits": []}
+{"id": "PMC12451698", "n_hits": 0, "hits": []}
+{"id": "PMC13259913", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar P = 1.000"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar P = 1.000"}]}
+{"id": "PMC13221046", "n_hits": 0, "hits": []}
+{"id": "PMC12904979", "n_hits": 0, "hits": []}
+{"id": "PMC13617630", "n_hits": 0, "hits": []}
+{"id": "PMC12250409", "n_hits": 0, "hits": []}
+{"id": "PMC13507028", "n_hits": 0, "hits": []}
+{"id": "PMC12358042", "n_hits": 0, "hits": []}
+{"id": "PMC13162369", "n_hits": 0, "hits": []}
+{"id": "PMC11570426", "n_hits": 0, "hits": []}
+{"id": "PMC12565334", "n_hits": 0, "hits": []}
+{"id": "PMC11826400", "n_hits": 0, "hits": []}
+{"id": "PMC13246192", "n_hits": 0, "hits": []}
+{"id": "PMC13258676", "n_hits": 0, "hits": []}
+{"id": "PMC13448121", "n_hits": 0, "hits": []}
+{"id": "PMC13702938", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.73, "text": "McNemar p = 0.73"}]}
+{"id": "PMC11571927", "n_hits": 0, "hits": []}
+{"id": "PMC12953240", "n_hits": 0, "hits": []}
+{"id": "PMC12957752", "n_hits": 0, "hits": []}
+{"id": "PMC12476010", "n_hits": 0, "hits": []}
+{"id": "PMC13705706", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.108, "text": "exact McNemar p = 0.108"}]}
+{"id": "PMC12672012", "n_hits": 0, "hits": []}
+{"id": "PMC13611379", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 9.8, "text": "exact McNemar p = 9.8"}]}
+{"id": "PMC13450537", "n_hits": 0, "hits": []}
+{"id": "PMC13141085", "n_hits": 0, "hits": []}
+{"id": "PMC13518149", "n_hits": 0, "hits": []}
+{"id": "PMC12980953", "n_hits": 0, "hits": []}
+{"id": "PMC13110307", "n_hits": 0, "hits": []}
+{"id": "PMC13626985", "n_hits": 0, "hits": []}
+{"id": "PMC13710324", "n_hits": 0, "hits": []}
+{"id": "PMC12287208", "n_hits": 0, "hits": []}
+{"id": "PMC12839693", "n_hits": 0, "hits": []}
+{"id": "PMC13465585", "n_hits": 0, "hits": []}
+{"id": "PMC12988484", "n_hits": 0, "hits": []}
+{"id": "PMC13613646", "n_hits": 0, "hits": []}
+{"id": "PMC12694752", "n_hits": 0, "hits": []}
+{"id": "PMC13560381", "n_hits": 0, "hits": []}
+{"id": "PMC13188492", "n_hits": 0, "hits": []}
+{"id": "PMC13393106", "n_hits": 0, "hits": []}
+{"id": "PMC13237532", "n_hits": 0, "hits": []}
+{"id": "PMC13605176", "n_hits": 0, "hits": []}
+{"id": "PMC13720117", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.003, "text": "McNemar p = 0.003"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.003, "text": "McNemar p = 0.003"}]}
+{"id": "PMC13385761", "n_hits": 0, "hits": []}
+{"id": "PMC12774481", "n_hits": 0, "hits": []}
+{"id": "PMC11557834", "n_hits": 0, "hits": []}
+{"id": "PMC12861218", "n_hits": 0, "hits": []}
+{"id": "PMC13072131", "n_hits": 0, "hits": []}
+{"id": "PMC11618805", "n_hits": 0, "hits": []}
+{"id": "PMC12445221", "n_hits": 0, "hits": []}
+{"id": "PMC12919375", "n_hits": 0, "hits": []}
+{"id": "PMC13235091", "n_hits": 0, "hits": []}
+{"id": "PMC12456893", "n_hits": 0, "hits": []}
+{"id": "PMC11575196", "n_hits": 0, "hits": []}
+{"id": "PMC13691169", "n_hits": 0, "hits": []}
+{"id": "PMC13610047", "n_hits": 0, "hits": []}
+{"id": "PMC12383591", "n_hits": 0, "hits": []}
+{"id": "PMC12278154", "n_hits": 0, "hits": []}
+{"id": "PMC11997281", "n_hits": 0, "hits": []}
+{"id": "PMC12780828", "n_hits": 0, "hits": []}
+{"id": "PMC13176003", "n_hits": 0, "hits": []}
+{"id": "PMC12547353", "n_hits": 0, "hits": []}
+{"id": "PMC13296384", "n_hits": 0, "hits": []}
+{"id": "PMC13654665", "n_hits": 0, "hits": []}
+{"id": "PMC13611069", "n_hits": 0, "hits": []}
+{"id": "PMC11698257", "n_hits": 0, "hits": []}
+{"id": "PMC12703121", "n_hits": 0, "hits": []}
+{"id": "PMC12847751", "n_hits": 0, "hits": []}
+{"id": "PMC13727833", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.002, "text": "exact McNemar p = 0.002"}]}
+{"id": "PMC13701124", "n_hits": 0, "hits": []}
+{"id": "PMC13644870", "n_hits": 0, "hits": []}
+{"id": "PMC11752936", "n_hits": 0, "hits": []}
+{"id": "PMC13206913", "n_hits": 0, "hits": []}
+{"id": "PMC13521770", "n_hits": 0, "hits": []}
+{"id": "PMC12302042", "n_hits": 0, "hits": []}
+{"id": "PMC13513422", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.003, "text": "McNemar p = 0.003"}]}
+{"id": "PMC13576878", "n_hits": 0, "hits": []}
+{"id": "PMC13120028", "n_hits": 0, "hits": []}
+{"id": "PMC13473612", "n_hits": 0, "hits": []}
+{"id": "PMC13703173", "n_hits": 0, "hits": []}
+{"id": "PMC13162415", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.003, "text": "McNemar test p = 0.003"}, {"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar test p = 1.00"}]}
+{"id": "PMC13275078", "n_hits": 0, "hits": []}
+{"id": "PMC13712386", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.022, "text": "McNemar P = 0.022"}]}
+{"id": "PMC12874776", "n_hits": 0, "hits": []}
+{"id": "PMC12244301", "n_hits": 0, "hits": []}
+{"id": "PMC13509398", "n_hits": 0, "hits": []}
+{"id": "PMC12265919", "n_hits": 0, "hits": []}
+{"id": "PMC13528224", "n_hits": 0, "hits": []}
+{"id": "PMC13530578", "n_hits": 0, "hits": []}
+{"id": "PMC12487964", "n_hits": 0, "hits": []}
+{"id": "PMC13592478", "n_hits": 0, "hits": []}
+{"id": "PMC13240309", "n_hits": 0, "hits": []}
+{"id": "PMC13499149", "n_hits": 0, "hits": []}
+{"id": "PMC13221814", "n_hits": 0, "hits": []}
+{"id": "PMC13339547", "n_hits": 0, "hits": []}
+{"id": "PMC12916039", "n_hits": 0, "hits": []}
+{"id": "PMC13608328", "n_hits": 0, "hits": []}
+{"id": "PMC12886175", "n_hits": 0, "hits": []}
+{"id": "PMC13416922", "n_hits": 0, "hits": []}
+{"id": "PMC13431231", "n_hits": 0, "hits": []}
+{"id": "PMC13711976", "n_hits": 0, "hits": []}
+{"id": "PMC13701567", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.804, "text": "exact McNemar p = 0.804"}]}
+{"id": "PMC13290705", "n_hits": 0, "hits": []}
+{"id": "PMC12783343", "n_hits": 0, "hits": []}
+{"id": "PMC13626012", "n_hits": 0, "hits": []}
+{"id": "PMC12911737", "n_hits": 0, "hits": []}
+{"id": "PMC12458842", "n_hits": 0, "hits": []}
+{"id": "PMC13048535", "n_hits": 0, "hits": []}
+{"id": "PMC13081352", "n_hits": 0, "hits": []}
+{"id": "PMC12910041", "n_hits": 0, "hits": []}
+{"id": "PMC12160027", "n_hits": 0, "hits": []}
+{"id": "PMC12857403", "n_hits": 0, "hits": []}
+{"id": "PMC13615624", "n_hits": 0, "hits": []}
+{"id": "PMC13566012", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.006, "text": "exact McNemar p = 0.006"}]}
+{"id": "PMC13034742", "n_hits": 0, "hits": []}
+{"id": "PMC13114733", "n_hits": 3, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.008, "text": "McNemar p = 0.008"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.003, "text": "McNemar p = 0.003"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.049, "text": "McNemar p = 0.049"}]}
+{"id": "PMC13599594", "n_hits": 0, "hits": []}
+{"id": "PMC13577989", "n_hits": 0, "hits": []}
+{"id": "PMC11739723", "n_hits": 0, "hits": []}
+{"id": "PMC13536042", "n_hits": 0, "hits": []}
+{"id": "PMC11913197", "n_hits": 0, "hits": []}
+{"id": "PMC11395235", "n_hits": 0, "hits": []}
+{"id": "PMC12988209", "n_hits": 0, "hits": []}
+{"id": "PMC13531724", "n_hits": 0, "hits": []}
+{"id": "PMC13150889", "n_hits": 0, "hits": []}
+{"id": "PMC12847213", "n_hits": 0, "hits": []}
+{"id": "PMC12683854", "n_hits": 0, "hits": []}
+{"id": "PMC12535673", "n_hits": 0, "hits": []}
+{"id": "PMC13533427", "n_hits": 0, "hits": []}
+{"id": "PMC13462645", "n_hits": 0, "hits": []}
+{"id": "PMC12946317", "n_hits": 0, "hits": []}
+{"id": "PMC13526084", "n_hits": 0, "hits": []}
+{"id": "PMC13547353", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.149, "text": "McNemar p = 0.149"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.149, "text": "McNemar p = 0.149"}]}
+{"id": "PMC13278233", "n_hits": 0, "hits": []}
+{"id": "PMC13654177", "n_hits": 2, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.39, "text": "McNemar P=0.390"}, {"form": "exact_p_only", "exact": false, "p_reported": 0.636, "text": "McNemar P=0.636"}]}
+{"id": "PMC13202937", "n_hits": 2, "hits": [{"form": "chi2", "chi2": 5.89, "p_reported": 0.001, "p_asymptotic": 0.01522710037649163, "text": "McNemar \u03c7\u00b2 = 5.89, p = 0.001"}, {"form": "chi2", "chi2": 2.13, "p_reported": 0.001, "p_asymptotic": 0.1444407559378773, "text": "McNemar \u03c7\u00b2 = 2.13, p = 0.001"}]}
+{"id": "PMC12244643", "n_hits": 0, "hits": []}
+{"id": "PMC12181870", "n_hits": 0, "hits": []}
+{"id": "PMC13175667", "n_hits": 0, "hits": []}
+{"id": "PMC13691925", "n_hits": 0, "hits": []}
+{"id": "PMC13658371", "n_hits": 0, "hits": []}
+{"id": "PMC12179480", "n_hits": 0, "hits": []}
+{"id": "PMC13055936", "n_hits": 0, "hits": []}
+{"id": "PMC13025313", "n_hits": 0, "hits": []}
+{"id": "PMC12533351", "n_hits": 0, "hits": []}
+{"id": "PMC12905942", "n_hits": 0, "hits": []}
+{"id": "PMC13191066", "n_hits": 0, "hits": []}
+{"id": "PMC11912900", "n_hits": 0, "hits": []}
+{"id": "PMC13256871", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 1.0, "text": "McNemar p = 1.00"}]}
+{"id": "PMC13212635", "n_hits": 0, "hits": []}
+{"id": "PMC13671861", "n_hits": 0, "hits": []}
+{"id": "PMC12172520", "n_hits": 0, "hits": []}
+{"id": "PMC13753181", "n_hits": 0, "hits": []}
+{"id": "PMC12368119", "n_hits": 0, "hits": []}
+{"id": "PMC12851741", "n_hits": 0, "hits": []}
+{"id": "PMC13567995", "n_hits": 0, "hits": []}
+{"id": "PMC12972682", "n_hits": 0, "hits": []}
+{"id": "PMC13516933", "n_hits": 0, "hits": []}
+{"id": "PMC13267928", "n_hits": 0, "hits": []}
+{"id": "PMC13521289", "n_hits": 0, "hits": []}
+{"id": "PMC13150222", "n_hits": 0, "hits": []}
+{"id": "PMC13204147", "n_hits": 0, "hits": []}
+{"id": "PMC12565313", "n_hits": 0, "hits": []}
+{"id": "PMC13429889", "n_hits": 0, "hits": []}
+{"id": "PMC13655937", "n_hits": 0, "hits": []}
+{"id": "PMC13038748", "n_hits": 0, "hits": []}
+{"id": "PMC13257000", "n_hits": 0, "hits": []}
+{"id": "PMC11638234", "n_hits": 0, "hits": []}
+{"id": "PMC13462427", "n_hits": 0, "hits": []}
+{"id": "PMC13724315", "n_hits": 0, "hits": []}
+{"id": "PMC12789598", "n_hits": 0, "hits": []}
+{"id": "PMC11647190", "n_hits": 0, "hits": []}
+{"id": "PMC13466193", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.664, "text": "McNemar p = 0.664"}]}
+{"id": "PMC13343889", "n_hits": 0, "hits": []}
+{"id": "PMC11835066", "n_hits": 0, "hits": []}
+{"id": "PMC13703597", "n_hits": 0, "hits": []}
+{"id": "PMC13403375", "n_hits": 0, "hits": []}
+{"id": "PMC13308638", "n_hits": 0, "hits": []}
+{"id": "PMC13547039", "n_hits": 0, "hits": []}
+{"id": "PMC11542419", "n_hits": 0, "hits": []}
+{"id": "PMC13360225", "n_hits": 0, "hits": []}
+{"id": "PMC12591405", "n_hits": 0, "hits": []}
+{"id": "PMC13073555", "n_hits": 0, "hits": []}
+{"id": "PMC12857775", "n_hits": 0, "hits": []}
+{"id": "PMC13176433", "n_hits": 0, "hits": []}
+{"id": "PMC13256021", "n_hits": 0, "hits": []}
+{"id": "PMC13141290", "n_hits": 0, "hits": []}
+{"id": "PMC13315919", "n_hits": 0, "hits": []}
+{"id": "PMC12696191", "n_hits": 0, "hits": []}
+{"id": "PMC13415348", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.039, "text": "exact McNemar p = 0.039"}]}
+{"id": "PMC12288934", "n_hits": 0, "hits": []}
+{"id": "PMC11858173", "n_hits": 0, "hits": []}
+{"id": "PMC12569903", "n_hits": 0, "hits": []}
+{"id": "PMC12064054", "n_hits": 0, "hits": []}
+{"id": "PMC12502265", "n_hits": 0, "hits": []}
+{"id": "PMC13410419", "n_hits": 0, "hits": []}
+{"id": "PMC13354293", "n_hits": 0, "hits": []}
+{"id": "PMC12849625", "n_hits": 0, "hits": []}
+{"id": "PMC13737065", "n_hits": 0, "hits": []}
+{"id": "PMC13432258", "n_hits": 0, "hits": []}
+{"id": "PMC11853482", "n_hits": 0, "hits": []}
+{"id": "PMC12557069", "n_hits": 0, "hits": []}
+{"id": "PMC13361885", "n_hits": 0, "hits": []}
+{"id": "PMC12690432", "n_hits": 0, "hits": []}
+{"id": "PMC13585222", "n_hits": 0, "hits": []}
+{"id": "PMC12397053", "n_hits": 0, "hits": []}
+{"id": "PMC11922471", "n_hits": 0, "hits": []}
+{"id": "PMC12547013", "n_hits": 0, "hits": []}
+{"id": "PMC11731449", "n_hits": 0, "hits": []}
+{"id": "PMC12327907", "n_hits": 0, "hits": []}
+{"id": "PMC11542328", "n_hits": 0, "hits": []}
+{"id": "PMC12058039", "n_hits": 0, "hits": []}
+{"id": "PMC13743312", "n_hits": 0, "hits": []}
+{"id": "PMC13412950", "n_hits": 0, "hits": []}
+{"id": "PMC12488167", "n_hits": 0, "hits": []}
+{"id": "PMC12818525", "n_hits": 0, "hits": []}
+{"id": "PMC12384676", "n_hits": 0, "hits": []}
+{"id": "PMC12421965", "n_hits": 0, "hits": []}
+{"id": "PMC12360668", "n_hits": 0, "hits": []}
+{"id": "PMC12700372", "n_hits": 0, "hits": []}
+{"id": "PMC13015157", "n_hits": 0, "hits": []}
+{"id": "PMC12239133", "n_hits": 0, "hits": []}
+{"id": "PMC13670389", "n_hits": 0, "hits": []}
+{"id": "PMC13112640", "n_hits": 0, "hits": []}
+{"id": "PMC13205728", "n_hits": 0, "hits": []}
+{"id": "PMC12186573", "n_hits": 0, "hits": []}
+{"id": "PMC12531641", "n_hits": 0, "hits": []}
+{"id": "PMC12914532", "n_hits": 0, "hits": []}
+{"id": "PMC12607594", "n_hits": 0, "hits": []}
+{"id": "PMC13515018", "n_hits": 0, "hits": []}
+{"id": "PMC13025738", "n_hits": 0, "hits": []}
+{"id": "PMC12399934", "n_hits": 0, "hits": []}
+{"id": "PMC13281817", "n_hits": 0, "hits": []}
+{"id": "PMC12843724", "n_hits": 0, "hits": []}
+{"id": "PMC12917377", "n_hits": 0, "hits": []}
+{"id": "PMC13286519", "n_hits": 0, "hits": []}
+{"id": "PMC12810946", "n_hits": 0, "hits": []}
+{"id": "PMC13021682", "n_hits": 0, "hits": []}
+{"id": "PMC13324035", "n_hits": 0, "hits": []}
+{"id": "PMC13459378", "n_hits": 0, "hits": []}
+{"id": "PMC12193032", "n_hits": 0, "hits": []}
+{"id": "PMC12409117", "n_hits": 0, "hits": []}
+{"id": "PMC13514720", "n_hits": 0, "hits": []}
+{"id": "PMC13092694", "n_hits": 0, "hits": []}
+{"id": "PMC11945599", "n_hits": 0, "hits": []}
+{"id": "PMC12269242", "n_hits": 0, "hits": []}
+{"id": "PMC12888253", "n_hits": 0, "hits": []}
+{"id": "PMC13166536", "n_hits": 0, "hits": []}
+{"id": "PMC12396083", "n_hits": 0, "hits": []}
+{"id": "PMC13703395", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": true, "p_reported": 0.84, "text": "exact McNemar p = 0.84"}]}
+{"id": "PMC12730555", "n_hits": 0, "hits": []}
+{"id": "PMC13286814", "n_hits": 0, "hits": []}
+{"id": "PMC12857926", "n_hits": 0, "hits": []}
+{"id": "PMC12628804", "n_hits": 0, "hits": []}
+{"id": "PMC12918340", "n_hits": 0, "hits": []}
+{"id": "PMC12883004", "n_hits": 0, "hits": []}
+{"id": "PMC11704966", "n_hits": 0, "hits": []}
+{"id": "PMC12753390", "n_hits": 0, "hits": []}
+{"id": "PMC12948467", "n_hits": 0, "hits": []}
+{"id": "PMC13207946", "n_hits": 0, "hits": []}
+{"id": "PMC13513299", "n_hits": 0, "hits": []}
+{"id": "PMC11645750", "n_hits": 0, "hits": []}
+{"id": "PMC13704573", "n_hits": 0, "hits": []}
+{"id": "PMC13268259", "n_hits": 0, "hits": []}
+{"id": "PMC13323591", "n_hits": 0, "hits": []}
+{"id": "PMC13027880", "n_hits": 0, "hits": []}
+{"id": "PMC13119421", "n_hits": 0, "hits": []}
+{"id": "PMC12800075", "n_hits": 0, "hits": []}
+{"id": "PMC12006400", "n_hits": 0, "hits": []}
+{"id": "PMC12192913", "n_hits": 0, "hits": []}
+{"id": "PMC12449414", "n_hits": 0, "hits": []}
+{"id": "PMC13551558", "n_hits": 0, "hits": []}
+{"id": "PMC12773614", "n_hits": 0, "hits": []}
+{"id": "PMC12715174", "n_hits": 0, "hits": []}
+{"id": "PMC13606991", "n_hits": 0, "hits": []}
+{"id": "PMC13710261", "n_hits": 0, "hits": []}
+{"id": "PMC12454733", "n_hits": 0, "hits": []}
+{"id": "PMC13252682", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.724, "text": "McNemar p=0.724"}]}
+{"id": "PMC13294350", "n_hits": 0, "hits": []}
+{"id": "PMC13447411", "n_hits": 0, "hits": []}
+{"id": "PMC13724798", "n_hits": 0, "hits": []}
+{"id": "PMC13349071", "n_hits": 0, "hits": []}
+{"id": "PMC12577389", "n_hits": 0, "hits": []}
+{"id": "PMC12806565", "n_hits": 0, "hits": []}
+{"id": "PMC12623508", "n_hits": 0, "hits": []}
+{"id": "PMC13610292", "n_hits": 0, "hits": []}
+{"id": "PMC12977662", "n_hits": 0, "hits": []}
+{"id": "PMC13729612", "n_hits": 0, "hits": []}
+{"id": "PMC13531785", "n_hits": 0, "hits": []}
+{"id": "PMC13485531", "n_hits": 0, "hits": []}
+{"id": "PMC12783341", "n_hits": 0, "hits": []}
+{"id": "PMC11994508", "n_hits": 0, "hits": []}
+{"id": "PMC13586628", "n_hits": 0, "hits": []}
+{"id": "PMC12964938", "n_hits": 0, "hits": []}
+{"id": "PMC12672992", "n_hits": 0, "hits": []}
+{"id": "PMC12147846", "n_hits": 0, "hits": []}
+{"id": "PMC13326114", "n_hits": 0, "hits": []}
+{"id": "PMC12070612", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.0088, "text": "McNemar test p = 0.0088"}]}
+{"id": "PMC11482396", "n_hits": 0, "hits": []}
+{"id": "PMC13162466", "n_hits": 0, "hits": []}
+{"id": "PMC13330305", "n_hits": 0, "hits": []}
+{"id": "PMC13377031", "n_hits": 0, "hits": []}
+{"id": "PMC13284305", "n_hits": 0, "hits": []}
+{"id": "PMC12791844", "n_hits": 0, "hits": []}
+{"id": "PMC13657510", "n_hits": 0, "hits": []}
+{"id": "PMC13064382", "n_hits": 0, "hits": []}
+{"id": "PMC12608947", "n_hits": 0, "hits": []}
+{"id": "PMC13660459", "n_hits": 0, "hits": []}
+{"id": "PMC12661273", "n_hits": 0, "hits": []}
+{"id": "PMC12598366", "n_hits": 0, "hits": []}
+{"id": "PMC12532542", "n_hits": 0, "hits": []}
+{"id": "PMC13428446", "n_hits": 0, "hits": []}
+{"id": "PMC11747201", "n_hits": 0, "hits": []}
+{"id": "PMC13567540", "n_hits": 0, "hits": []}
+{"id": "PMC13006627", "n_hits": 0, "hits": []}
+{"id": "PMC13470031", "n_hits": 0, "hits": []}
+{"id": "PMC13286796", "n_hits": 0, "hits": []}
+{"id": "PMC13558103", "n_hits": 0, "hits": []}
+{"id": "PMC13006809", "n_hits": 0, "hits": []}
+{"id": "PMC13710933", "n_hits": 0, "hits": []}
+{"id": "PMC11629360", "n_hits": 0, "hits": []}
+{"id": "PMC12651177", "n_hits": 0, "hits": []}
+{"id": "PMC13140767", "n_hits": 0, "hits": []}
+{"id": "PMC12190219", "n_hits": 0, "hits": []}
+{"id": "PMC13632331", "n_hits": 0, "hits": []}
+{"id": "PMC13479033", "n_hits": 0, "hits": []}
+{"id": "PMC13359809", "n_hits": 0, "hits": []}
+{"id": "PMC13247288", "n_hits": 0, "hits": []}
+{"id": "PMC13166113", "n_hits": 0, "hits": []}
+{"id": "PMC13222191", "n_hits": 0, "hits": []}
+{"id": "PMC13273857", "n_hits": 0, "hits": []}
+{"id": "PMC12340391", "n_hits": 0, "hits": []}
+{"id": "PMC13205887", "n_hits": 0, "hits": []}
+{"id": "PMC12541262", "n_hits": 0, "hits": []}
+{"id": "PMC13749868", "n_hits": 1, "hits": [{"form": "exact_p_only", "exact": false, "p_reported": 0.22, "text": "McNemar p = 0.22"}]}
+{"id": "PMC13562417", "n_hits": 0, "hits": []}
+{"id": "PMC12587245", "n_hits": 0, "hits": []}
+{"id": "PMC11532542", "n_hits": 0, "hits": []}
+{"id": "PMC12419775", "n_hits": 0, "hits": []}
+{"id": "PMC13430695", "n_hits": 0, "hits": []}

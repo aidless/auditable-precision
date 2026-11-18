@@ -1,0 +1,190 @@
+{
+ "schema": "integrity-declaration/1",
+ "paper": "exactness-audit/paper/main.tex",
+ "paper_type": "empirical",
+ "declaration_date": "2026-11-17",
+ "declared_context": "Measurement note: realised type-I error computed by exact enumeration, library-call attribution from public repositories, and sentence-level rechecking of open-access full texts. No model training or inference is involved.",
+ "results": [
+  {
+   "claim": "Over all 20,540 two-by-two designs with n<=40 the uncorrected chi-square exceeds nominal alpha on 8,687 designs (42.3%), the exact path on none, and Yates on 40.",
+   "value": 8687,
+   "value_kind": "count",
+   "log": "exactness-audit/paper/evidence/run-logs/h0_rate_run1.log",
+   "exit_code": 0,
+   "warnings": 0,
+   "determinism": "deterministic",
+   "evidence": "scanner/h0_rate.py --maxn 40 --json runs/h0_rate_run{1,2,3}.json; data/h0_rate_40.json over_nominal = {exact: 0, yates: 40, raw: 8687}; selftest asserts the exact path never exceeds nominal in any design.",
+   "output_digests": [
+    "5f522f66455f28ac8fc8f3cd097f8685d2cbaf30e4b50f8107bd059d3aa138bf",
+    "5f522f66455f28ac8fc8f3cd097f8685d2cbaf30e4b50f8107bd059d3aa138bf",
+    "5f522f66455f28ac8fc8f3cd097f8685d2cbaf30e4b50f8107bd059d3aa138bf"
+   ],
+   "digest_scope": "sha256 of runs/h0_rate_run1..3.json, three repeats byte-identical"
+  },
+  {
+   "claim": "The Wilcoxon signed-rank normal approximation is worst at n=5, where its realised level is 0.0625 (1.25x nominal) while the exact test cannot reject at all.",
+   "value": 0.0625,
+   "value_kind": "effect_size",
+   "log": "exactness-audit/paper/evidence/run-logs/wilcoxon_run1.log",
+   "exit_code": 0,
+   "warnings": 0,
+   "determinism": "deterministic",
+   "evidence": "scanner/wilcoxon_h0.py --maxn 30; data/wilcoxon_h0_30.json per_n[1] has exact=0.0, approx=0.0625; flip_outcomes=1296 all toward rejection.",
+   "output_digests": [
+    "bc0b3b0dfae11af2081abdfcced15b0d7edd0acd43b6698091bb35c9d9e3688e",
+    "bc0b3b0dfae11af2081abdfcced15b0d7edd0acd43b6698091bb35c9d9e3688e",
+    "bc0b3b0dfae11af2081abdfcced15b0d7edd0acd43b6698091bb35c9d9e3688e"
+   ],
+   "digest_scope": "sha256 of runs/wilcoxon_run1..3.json, three repeats byte-identical"
+  },
+  {
+   "claim": "Over all b,c<=80 (3,320 tables) the exact and uncorrected McNemar paths disagree on 74 tables, every disagreement toward rejection.",
+   "value": 74,
+   "value_kind": "count",
+   "log": "exactness-audit/paper/evidence/run-logs/compare_run1.log",
+   "exit_code": 0,
+   "warnings": 0,
+   "determinism": "deterministic",
+   "evidence": "scanner/compare.py --maxn 80 --csv runs/mcnemar_grid_run1.csv; 3,320 rows; 74 rows differ between reject_exact and reject_raw, 0 in the opposite direction.",
+   "output_digests": [
+    "96d9c977fb85fc886ce25cb91022b6e2c958ddb8ba159537783cfaf850538b7f",
+    "96d9c977fb85fc886ce25cb91022b6e2c958ddb8ba159537783cfaf850538b7f",
+    "96d9c977fb85fc886ce25cb91022b6e2c958ddb8ba159537783cfaf850538b7f"
+   ],
+   "digest_scope": "sha256 of runs/mcnemar_grid_run1..3.csv, three repeats byte-identical"
+  },
+  {
+   "claim": "Of 1,943 harvested calls, 407 of 477 McNemar calls (85.3%) and 505 of 884 Wilcoxon calls (57.1%) pass no precision argument; after attribution only 2 McNemar calls reach the library whose default is uncorrected chi-square.",
+   "value": 1943,
+   "value_kind": "count",
+   "log": "exactness-audit/paper/evidence/run-logs/compare_run1.log",
+   "exit_code": 0,
+   "warnings": 0,
+   "determinism": "deterministic",
+   "evidence": "scanner/exposure.py --search/--fetch/--judge then scanner/attribution.py; data/callsites/judged.json (1,943 calls, 0 unparseable), data/callsites/attribution.json summary.",
+   "output_digests": [
+    "96d9c977fb85fc886ce25cb91022b6e2c958ddb8ba159537783cfaf850538b7f",
+    "96d9c977fb85fc886ce25cb91022b6e2c958ddb8ba159537783cfaf850538b7f",
+    "96d9c977fb85fc886ce25cb91022b6e2c958ddb8ba159537783cfaf850538b7f"
+   ],
+   "digest_scope": "harvest is a network measurement, not rerun here; digests are of the deterministic McNemar grid that shares this run log"
+  }
+ ],
+ "claim_numbers": [
+  {
+   "text": "the uncorrected $\\chi^2$ exceeds the nominal level in 42.3\\% of designs",
+   "value": 8687,
+   "artifact": "exactness-audit/data/h0_rate_40.json",
+   "field": "over_nominal.raw"
+  },
+  {
+   "text": "20{,}540 designs",
+   "value": 20540,
+   "artifact": "exactness-audit/data/h0_rate_40.json",
+   "field": "n_configs"
+  },
+  {
+   "text": "up to 6.7 times nominal at $n=4$",
+   "value": 0.3333,
+   "artifact": "exactness-audit/data/paper_numbers.json",
+   "field": "h0.worst_raw.raw"
+  },
+  {
+   "text": "the pooled rate, 0.0472",
+   "value": 0.0472,
+   "artifact": "exactness-audit/data/h0_rate_40.json",
+   "field": "pooled.raw"
+  },
+  {
+   "text": "its smallest attainable $p$ is 0.0625",
+   "value": 0.0625,
+   "artifact": "exactness-audit/data/paper_numbers.json",
+   "field": "wilcoxon.per_n_5.approx"
+  },
+  {
+   "text": "316 of the 407 are authors' own implementations",
+   "value": 316,
+   "artifact": "exactness-audit/data/callsites/attribution.json",
+   "field": "summary.mcnemar.attribution.own_def"
+  },
+  {
+   "text": "402 of 884 calls (45.5\\%)",
+   "value": 402,
+   "artifact": "exactness-audit/data/paper_numbers.json",
+   "field": "exposure.wilcoxon.library"
+  },
+  {
+   "text": "43 sentences do report a $\\chi^2$ statistic",
+   "value": 43,
+   "artifact": "exactness-audit/data/epmc_mcnemar_summary.json",
+   "field": "chi2_n"
+  },
+  {
+   "text": "167 significant conclusions in 107 papers",
+   "value": 167,
+   "artifact": "exactness-audit/data/paper_numbers.json",
+   "field": "lit.pon_sig_n"
+  },
+  {
+   "text": "the exact and uncorrected paths disagree on 74 tables",
+   "value": 74,
+   "artifact": "exactness-audit/data/paper_numbers.json",
+   "field": "mcnemar_grid.flip_raw"
+  },
+  {
+   "text": "1296 outcomes, all toward rejection",
+   "value": 1296,
+   "artifact": "exactness-audit/data/paper_numbers.json",
+   "field": "wilcoxon.flip_outcomes"
+  }
+ ],
+ "citations": [
+  {
+   "key": "mcnemar1947",
+   "verdict": "VERIFIED",
+   "receipt": "Crossref 10.1007/BF02295996 \u2014 Psychometrika 12(2):153-157, checked 2026-11-17"
+  },
+  {
+   "key": "yates1934",
+   "verdict": "VERIFIED",
+   "receipt": "Crossref 10.2307/2983604 \u2014 JRSS 1(2):217-235, checked 2026-11-17"
+  },
+  {
+   "key": "nuijten2016",
+   "verdict": "VERIFIED",
+   "receipt": "Crossref 10.3758/s13428-015-0664-2 \u2014 Behavior Research Methods 48(4):1205-1226, checked 2026-11-17"
+  },
+  {
+   "key": "warrant",
+   "verdict": "VERIFIED",
+   "receipt": "https://github.com/ItsShreyamHere/warrant \u2014 MIT, 2026, source vendored at scanner/borrowed/warrant_stats.py (232 lines), checked 2026-11-17"
+  }
+ ],
+ "methods": {
+  "section_heading": "Harvest",
+  "config": "exactness-audit/paper/evidence/runs/config_harvest.json",
+  "exclude_numbers": [
+   {
+    "value": 1,
+    "justification": "left half of the thousands separator in 1{,}495 and 1{,}943, split by numeral extraction; typographic, not a run parameter"
+   },
+   {
+    "value": 495,
+    "justification": "right half of the thousands separator in 1{,}495, split by numeral extraction; typographic, not a run parameter"
+   },
+   {
+    "value": 943,
+    "justification": "right half of the thousands separator in 1{,}943, split by numeral extraction; typographic, not a run parameter"
+   }
+  ]
+ },
+ "unexpected_claims": [],
+ "shortcut": {
+  "risk": "none",
+  "note": "This paper measures realised error rates by exact enumeration and audits reporting practice; there is no predictive model, no train/test split, and therefore no shortcut to exclude."
+ },
+ "frame_lock": {
+  "would_change_question": false,
+  "explained_despite": "The question is whether a reader can tell which path computed a reported test, and what the invisibility costs. Learning that the arithmetic in the sampled literature is largely correct does not change that question; it sharpens the answer from 'miscomputed' to 'unreported', which is the contribution."
+ }
+}

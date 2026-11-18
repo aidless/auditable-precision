@@ -279,11 +279,12 @@ degree of freedom yields one decision reversal at $\alpha=0.05$ (Wilson 95\%
 interval on the reversal rate, $[0.004, 0.121]$), and 35 of 43 agree to within
 0.005, with a median absolute difference of 0.00033.
 
-The reversal is a genuine reporting error rather than a path difference. One
-paper states $\chi^2=2.13$ with $p=0.001$; that $p$ is not attainable from this
-statistic, whose correct value is 0.144. The preceding sentence in the same
-paragraph reports $\chi^2=5.89$ with $p=0.001$, whose correct value is 0.015, so
-the two $p$ values appear to have been carried over between rows. This is the
+We report one disagreement that is not explained by the path difference. One
+sentence gives $\chi^2=2.13$ with $p=0.001$; that $p$ is not attainable from this
+statistic, whose correct value is 0.144. The preceding sentence reports
+$\chi^2=5.89$ with $p=0.001$, whose correct value is 0.015; the two quoted
+$p$ values are identical. We do not attribute fault to the source: the
+disagreement may arise anywhere between extraction and typesetting. This is the
 failure mode that sentence-level checking is designed to catch, and it is rare:
 1 in 43.
 
@@ -332,6 +333,8 @@ failures unretried; the reversal-rate interval reflects that sample size and is
 wide. The
 sentence parser is deliberately permissive, so a sentence reporting a corrected
 statistic under a bare \texttt{McNemar} label would be counted as uncorrected.
+An AI assistant was used for code scaffolding and copyediting; all reported
+statistics were produced and checked by the archived scripts.
 
 \section{Conclusion}
 
@@ -347,7 +350,9 @@ discordant counts costs one clause.
 \section*{Reproducibility}
 
 All numbers in this paper are regenerated from raw data by scripts in the
-accompanying archive: \texttt{scanner/h0\_rate.py} (Table~\ref{tab:h0}),
+accompanying archive, prepared for release under the MIT license at commit
+\texttt{cc81260}; no public URL is claimed at submission time.
+\texttt{scanner/h0\_rate.py} (Table~\ref{tab:h0}),
 \texttt{scanner/compare.py} (McNemar grid), \texttt{scanner/wilcoxon\_h0.py}
 (Table~\ref{tab:wilcoxon}), \texttt{scanner/exposure.py} and
 \texttt{scanner/attribution.py} (Table~\ref{tab:attrib}),

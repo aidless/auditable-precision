@@ -1,0 +1,386 @@
+\documentclass[10pt]{article}
+
+\usepackage[preprint]{tmlr}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{underscore}
+
+\title{Auditable Precision:\\ Library Defaults and Reporting Formats Both Hide\\ Whether a Test Was Exact}
+
+\author{%
+  Anonymous Author(s) \\
+  Affiliation \\
+  Address \\
+  \texttt{email}
+}
+
+\def\month{MM}
+\def\year{YYYY}
+\def\openreview{\url{https://openreview.net/forum?id=XXXX}}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Whether a significance test was computed exactly or by asymptotic approximation
+is a property that readers need and that neither library APIs nor reporting
+conventions make visible. We measure both halves of this invisibility. On the
+theoretical side we enumerate every $2\times2$ table with $n\le 40$ (20{,}540
+designs) under a hypergeometric null and compute each path's realised type-I
+error rate: the uncorrected $\chi^2$ exceeds the nominal level in 42.3\% of
+designs, up to 6.7 times nominal at $n=4$, while the exact path never exceeds it
+in any of the 20{,}540 designs. The pooled rate, 0.0472, is below nominal and
+would have hidden this entirely. For the Wilcoxon signed-rank test the
+normal approximation's worst case is 1.25 times nominal at $n=5$, where the exact
+test cannot reject at all: its smallest attainable $p$ is 0.0625. On the
+empirical side we attribute 1{,}943 calls harvested from public Python
+repositories to the implementation they resolve to. The headline share of
+silently defaulted McNemar calls, 85.3\%, collapses under attribution: 316 of
+the 407 are authors' own implementations, 279 of which carry exact-test traces,
+and the library whose default is the uncorrected $\chi^2$ is reached by 2 calls.
+The test that actually absorbs invisible approximation is the Wilcoxon
+signed-rank, where 402 of 884 calls (45.5\%) resolve to a library default that
+approximates. Finally, we look for the same invisibility in the literature. No
+recheckable $2\times2$ McNemar table appears in 1{,}000 full texts, but across
+2{,}000 texts 43 sentences report a $\chi^2$ statistic: one reversal, 35 of 43
+within 0.005. What we
+find instead is 167 significant conclusions in 107 papers stated as a bare $p$
+value with neither a table nor a statistic, which no outside reader can check.
+Precision is therefore not mainly miscomputed; it is mainly unreported.
+\end{abstract}
+
+\section{Introduction}
+
+Two numbers decide whether a reader can trust a reported test: which path was
+computed, and whether the report says so. Neither is under the reader's control.
+A library author chooses a default, and the default is invisible at the call
+site; an author chooses a reporting format, and the format is invisible in the
+prose. When both choices hide the same fact, the fact is lost.
+
+This paper measures how much is lost, in two families of tests where an exact
+path and an asymptotic path both exist and both are defensible. We separate
+three questions that are usually merged.
+
+\emph{First}, what does the approximation cost when it is used? This is a
+property of the test, computable without data. We enumerate the exact null
+distribution and report the realised type-I error rate per design.
+
+\emph{Second}, who is actually exposed? Counting call sites that omit a
+precision argument answers the wrong question, because a call that omits the
+argument may not be calling a library at all. We attribute every call to the
+implementation it resolves to before reporting any share.
+
+\emph{Third}, can the published record be audited? A reader cannot recompute a
+test from a $p$ value. We look for what is recomputable in open-access full
+texts and report both what we find and what we fail to find.
+
+The three answers point in the same direction, and it is not the direction the
+raw counts suggest. The uncorrected $\chi^2$ is genuinely dangerous as a
+default, yet almost nobody reaches that default. The approximation that
+practitioners do absorb is the one whose default is a string value buried in a
+signature. And in the literature, the arithmetic is largely right while the
+reporting is largely unauditable.
+
+\section{What the approximation costs}
+
+\subsection{Setting}
+
+For a $2\times2$ table with fixed margins, the count in the upper-left cell is
+hypergeometric under the null, so each path's realised level can be computed
+exactly rather than simulated:
+\begin{equation}
+\alpha_{\text{realised}}(\text{path}) = \sum_{\text{table}} P_{H_0}(\text{table})\cdot
+\mathbb{1}\{\text{path rejects table at } \alpha\}.
+\end{equation}
+We enumerate all $(n, r_1, c_1)$ with $n \le 40$, giving 20{,}540 designs, and
+evaluate three paths: the exact conditional test, the $\chi^2$ test with Yates'
+continuity correction, and the uncorrected $\chi^2$ test.
+
+Two summaries must be reported separately. \emph{Per design} asks on what share
+of designs the realised level exceeds nominal. \emph{Pooled} asks what happens
+on average when a table is drawn from the null. Our first implementation
+reported only the pooled figure, obtained 0.0472 for the uncorrected path, and
+concluded that nothing was wrong. The designs that exceed nominal happen to
+carry little null mass, so pooling hid them. This is the reason both columns
+appear in Table~\ref{tab:h0}.
+
+\begin{table}[t]
+\caption{Realised type-I error over all $2\times2$ designs with $n\le 40$
+(20{,}540 designs, nominal $\alpha=0.05$). The exact path never exceeds nominal,
+which is a theorem and therefore also a check on the weights; the uncorrected
+path exceeds it on 42.3\% of designs while its pooled rate stays below nominal.}
+\label{tab:h0}
+\begin{tabular}{lrrrr}
+\toprule
+Path & Pooled $\alpha$ & Designs over nominal & Share & Worst design \\
+\midrule
+Exact (conditional) & 0.0187 & 0 & 0.0\% & 0.050 \\
+$\chi^2$ with Yates & 0.0107 & 40 & 0.2\% & 0.056 \\
+$\chi^2$ uncorrected & 0.0472 & 8{,}687 & 42.3\% & 0.333 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The worst uncorrected design reaches 0.333, 6.7 times nominal, at $n=4$ with
+both margins equal to 2. Yates' correction errs in the opposite direction: it is
+conservative on average and reaches only 1.1 times nominal at worst.
+
+\subsection{McNemar}
+
+The paired case inherits the same structure with $b+c$ discordant pairs. Over
+all $b,c\le 80$ (3{,}320 tables) the exact and Yates paths disagree on 6 tables
+(0.18\%), and every disagreement runs away from rejection. The exact and
+uncorrected paths disagree on 74 tables (2.23\%), and every one runs toward
+rejection. The direction is not noise: it is a property of the approximation,
+and it is consistent across all disagreements in both comparisons.
+
+The extreme case is small. At $b=0$, $c=4$ the exact two-sided $p$ is 0.125 and
+the uncorrected $\chi^2$ gives 0.0455. Four discordant pairs, all in one
+direction, cross the threshold under one path and not the other.
+
+\subsection{Wilcoxon signed-rank}
+
+The exact null distribution of the signed-rank statistic is discrete over
+positive rank sums; we compute its counts by convolution rather than enumerating
+$2^n$ sign vectors. Table~\ref{tab:wilcoxon} reports the two paths for
+$n=4,\dots,30$.
+
+\begin{table}[t]
+\caption{Realised type-I error of the Wilcoxon signed-rank test, nominal
+$\alpha=0.05$. At $n=5$ the exact test cannot reject at any outcome because its
+smallest attainable $p$ is 0.0625, while the normal approximation rejects on
+6.25\% of null outcomes. Across all $n$ the approximation is never worse than
+1.25 times nominal, one order of magnitude below the $2\times2$ case.}
+\label{tab:wilcoxon}
+\begin{tabular}{lrrr}
+\toprule
+$n$ & Exact & Normal approximation & Ratio to nominal \\
+\midrule
+4 & 0.0000 & 0.0000 & --- \\
+5 & 0.0000 & 0.0625 & 1.25 \\
+6 & 0.0156 & 0.0625 & 1.25 \\
+7 & 0.0234 & 0.0469 & 0.94 \\
+11--20 & 0.0210--0.0247 & 0.0420--0.0522 & 0.84--1.04 \\
+21--30 & 0.0230--0.0249 & 0.0477--0.0502 & 0.95--1.00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Across all $n$ the two paths disagree on 1{,}296 outcomes, all toward rejection.
+The probability mass affected must be reported per $n$; summing across $n$ adds
+distributions that are not comparable and produces a number above one.
+
+The comparison across families is the substantive result. The $2\times2$ null is
+extremely discrete at small $n$, so the continuous approximation is furthest off
+there, at 6.7 times nominal. The signed-rank null is close to continuous by
+$n\ge 8$, so its approximation is off by at most 1.25 times. Risk tracks
+discreteness, not approximation as such, and the two families differ by an order
+of magnitude.
+
+\section{Who is exposed}
+
+\subsection{Harvest}
+
+We queried GitHub code search for calls to \texttt{mcnemar},
+\texttt{wilcoxon}, and \texttt{fisher\_exact}, downloaded 1{,}495 distinct
+Python files, and parsed 1{,}943 calls. A call is \textsc{explicit} if it passes
+any argument that determines the path and \textsc{default} otherwise; argument
+parsing is parenthesis-balanced and string-literal aware.
+
+The raw shares look alarming: 407 of 477 McNemar calls (85.3\%) and 505 of 884
+Wilcoxon calls (57.1\%) pass no precision argument.
+
+\subsection{Attribution}
+
+The raw share answers the wrong question, because a call that omits the argument
+may be calling a function the same file defines. We attribute each defaulted
+call to the implementation it resolves to, using file-level import evidence and
+a definition check, in that order of precedence: a file defining
+\texttt{def mcnemar(} is calling its own code.
+
+\begin{table}[t]
+\caption{Attribution of calls that pass no precision argument. The McNemar
+headline collapses: 316 of 407 are authors' own implementations and only 2 reach
+the library whose default is the uncorrected $\chi^2$. The Wilcoxon default is
+absorbed by 402 calls that resolve to a library, which is the population actually
+exposed to invisible approximation.}
+\label{tab:attrib}
+\begin{tabular}{lrr}
+\toprule
+ & McNemar & Wilcoxon \\
+\midrule
+Total calls & 477 & 884 \\
+Pass a precision argument & 70 & 379 \\
+Pass none (raw share) & 407 (85.3\%) & 505 (57.1\%) \\
+\quad own implementation in file & 316 & 99 \\
+\quad \quad of which carry exact-test traces & 279 & 79 \\
+\quad library, approximating default & 2 & 402 \\
+\quad unattributable & 87 & 4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Two findings follow, and both cut against the raw counts.
+
+The library whose default is the uncorrected $\chi^2$ --- \texttt{mlxtend},
+whose \texttt{mcnemar} signature is \texttt{(ary, corrected=True, exact=False)}
+--- is reached by 2 calls. The default is dangerous in principle and nearly
+unreached in practice.
+
+Among the 316 own implementations, 279 carry traces of an exact test in the same
+file. Authors who needed McNemar did not trust the library default; they wrote
+the binomial tail themselves. That is the strongest available evidence that
+visibility drives behaviour: the same community that rewrote the exact test
+left the Wilcoxon default untouched, where the switch is a string value
+\texttt{method='auto'} rather than a boolean named \texttt{exact}.
+
+Measured against the installed libraries: \texttt{scipy} 1.18.1 exposes
+\texttt{wilcoxon(x, y=None, zero\_method='wilcox', correction=False,
+alternative='two-sided', method='auto')}; \texttt{statsmodels} 0.15.0 exposes
+\texttt{mcnemar(table, exact=True, correction=True)}, which is exact by default;
+\texttt{mlxtend} 0.25.0 exposes \texttt{mcnemar(ary, corrected=True,
+exact=False)}, which is not.
+
+\section{Can the record be audited}
+
+\subsection{Tables are not there}
+
+We downloaded 1{,}000 open-access full texts from PubMed Central matching
+\texttt{McNemar} and searched for a $2\times2$ paired contingency table with
+recoverable margins. We found none. The screening excluded 437 $k\times k$
+tables and 2 tables whose columns carry different sample sizes; eight remaining
+candidates were checked against the source text and all were false positives,
+including a diagnostic $2\times2$ of true/false positives and a table whose two
+columns were \texttt{Changed} and \texttt{Maintained}.
+
+The failure is methodological rather than empirical. A table's semantics require
+its header and caption to interpret, and headers vary without limit; the reason
+statistical-report checking works at all is that APA style imposes one sentence
+format. Paired tests have no equivalent convention for tables.
+
+\subsection{Sentences are there}
+
+Paired tests are, however, reported in sentences, and sentences are regular
+enough to parse. We switched extraction target and scanned 2{,}000 open-access
+full texts, recovering 43 sentences that report a McNemar $\chi^2$ statistic and
+417 that report only a $p$ value.
+
+Recomputing the 43 statistic-bearing sentences against the asymptotic $p$ at one
+degree of freedom yields one decision reversal at $\alpha=0.05$ (Wilson 95\%
+interval on the reversal rate, $[0.004, 0.121]$), and 35 of 43 agree to within
+0.005, with a median absolute difference of 0.00033.
+
+The reversal is a genuine reporting error rather than a path difference. One
+paper states $\chi^2=2.13$ with $p=0.001$; the $\chi^2$ value cannot produce
+that $p$, whose correct value is 0.144. The preceding sentence in the same
+paragraph reports $\chi^2=5.89$ with $p=0.001$, whose correct value is 0.015, so
+the two $p$ values appear to have been carried over between rows. This is the
+failure mode that sentence-level checking is designed to catch, and it is rare:
+1 in 43.
+
+Most of the remaining disagreement is the phenomenon of this paper rather than an
+error. One paper contributes 10 sentences and its largest discrepancy is 0.011;
+its methods section states that it used the exact McNemar test, so the reported
+$p$ is exact while the quoted statistic is $\chi^2$, and the two are not
+supposed to agree.
+
+\subsection{What is actually missing}
+
+The 417 $p$-only sentences are where auditability fails. One hundred sixty-seven
+of them report $p<0.05$ in 107 papers, with neither a statistic nor a table, so
+no outside reader can recompute them. The reporting convention that makes a
+result checkable is not applied to the test family where the exact and
+asymptotic paths disagree most.
+
+\section{Discussion}
+
+The three measurements agree on a claim narrower than the one the raw counts
+suggest. The uncorrected $\chi^2$ is a genuinely bad default, and the exact path
+is genuinely safe, but the danger is not where the call-site counts point. What
+practitioners absorb is approximation whose default is a string in a signature,
+not a boolean named \texttt{exact}. What the literature loses is not arithmetic
+but reportability.
+
+Two interventions follow, both cheap. Library authors can make the computed path
+visible at the call site, for instance by returning it alongside the statistic,
+so that a reader of the calling code sees which path ran without reading the
+signature. Venues can require that a paired test report the discordant counts,
+which is the only form in which an outside reader can recompute the test; the 167
+sentences above would each become checkable with one added clause.
+
+\section{Limitations}
+
+Code search indexes only the default branch, caps each query at 1{,}000 results
+(McNemar alone returns 57{,}088), and we harvested the first 800 files per query
+rather than a random sample, so call shares describe a ranked prefix, not a
+population. Argument parsing is syntactic: a call whose path is decided by a
+variable set elsewhere is counted as default. Attribution is file-level, so a
+file importing two libraries is assigned to one, and the exact-test traces that
+classify 279 own implementations are keyword evidence, not execution. Of 1{,}495
+downloaded files, 91 could not be fetched and are counted as unattributable. The
+sentence scan covers 2{,}000 of 21{,}365 matching papers, with 55 network
+failures unretried; the reversal-rate interval reflects that sample size and is
+wide. The
+sentence parser is deliberately permissive, so a sentence reporting a corrected
+statistic under a bare \texttt{McNemar} label would be counted as uncorrected.
+
+\section{Conclusion}
+
+Precision is a property of a computation that readers need and that current
+practice hides twice: once in a library default and once in a reporting format.
+The theoretical cost of hiding it is large and design-specific, up to 6.7 times
+nominal. The practical cost is concentrated in the test family whose default is
+least visible. And the literature, where the arithmetic is largely right, loses
+auditability rather than accuracy: 167 significant conclusions that nobody can
+recompute. Making the computed path visible costs one return value; requiring
+discordant counts costs one clause.
+
+\section*{Reproducibility}
+
+All numbers in this paper are regenerated from raw data by scripts in the
+accompanying archive: \texttt{scanner/h0\_rate.py} (Table~\ref{tab:h0}),
+\texttt{scanner/compare.py} (McNemar grid), \texttt{scanner/wilcoxon\_h0.py}
+(Table~\ref{tab:wilcoxon}), \texttt{scanner/exposure.py} and
+\texttt{scanner/attribution.py} (Table~\ref{tab:attrib}),
+\texttt{scanner/lit\_pairs.py} and \texttt{scanner/scan\_mcnemar\_epmc.py}
+(sentence audit). Each script carries a \texttt{--selftest} with positive and
+negative controls. The sentence-level recomputation borrows the parsing
+approach of \citet{warrant}, which implements the statcheck method of
+\citet{nuijten2016}.
+
+\begin{thebibliography}{9}
+
+\bibitem[McNemar(1947)]{mcnemar1947}
+McNemar, Q. (1947).
+Note on the sampling error of the difference between correlated proportions or
+percentages.
+\emph{Psychometrika}, 12(2), 153--157.
+
+\bibitem[Yates(1934)]{yates1934}
+Yates, F. (1934).
+Contingency tables involving small numbers and the $\chi^2$ test.
+\emph{Journal of the Royal Statistical Society}, 1(2), 217--235.
+
+\bibitem[Nuijten et al.(2016)]{nuijten2016}
+Nuijten, M. B., Hartgerink, C. H. J., van Assen, M. A. L. M., Epskamp, S., and
+Wicherts, J. M. (2016).
+The prevalence of statistical reporting errors in psychology (1985--2013).
+\emph{Behavior Research Methods}, 48(4), 1205--1226.
+
+\bibitem[Warrant(2026)]{warrant}
+Warrant: a dependency-free reimplementation of statistical-report checking.
+Software, 2026.
+\url{https://github.com/ItsShreyamHere/warrant}
+
+\end{thebibliography}
+
+\end{document}

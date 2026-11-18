@@ -78,4 +78,6 @@ python3 exactness-audit/scanner/exposure.py --judge
 3. 自写 χ² 版 mcnemar 有 35 条——这不是「被 API 默认误导」，是**作者主动选了 χ² 路径**（或抄了某处错误模板）。误导来源不同，但错误率后果相同（42.3% 配置超标）。
 4. 修正后的叙述：**「名字带 exact 的 API 默认不精确」是真实存在的设计缺陷（42.3% 理论超标 + 2 条 mlxtend 直接暴露 + 35 条主动 χ²），而「实践中人们不知道自己在用什么」的主要受害者是 wilcoxon（45.6% 静默近似）**。论文若引用本普查，应引用分层归因，不是 85.3% 这个总数。
 
+**脚本化复算（2026-11-17 补，`scanner/attribution.py`，`--selftest` 6 条含负向控制）**：mcnemar 的计数逐项复现（477 调用 / 70 EXPLICIT / 407 DEFAULT / 85.3%、own_def 316、mlxtend 2、statsmodels 2、unknown 87），但「own_def 中带 exact 痕迹」的手工值是 271、脚本值是 **279**（关键词 `binom|exact|hypergeom|comb`），差异来自手工版逐文件读 docstring 而脚本版用同一组关键词，论文采用脚本值 279。wilcoxon 有 1 条差异：本节手工版把 statsmodels 并进 scipy 记 403，脚本分开记 **scipy 372 + statsmodels 30 = 402**，unknown 3→4。差异源于分桶粒度，不改变「约 80% 走库近似」的结论。落盘 `data/callsites/attribution.json`。
+
 归因方法局限：只看文件级 import（一个文件可能 import 了 mlxtend 却在别处 statsmodels），弱引用归因在多库共存文件里可能错；`def mcnemar(` 重名遮蔽判定是文件级的，同名不同类会误归。

@@ -39,3 +39,7 @@ node_modules/
 *.db
 vendor/
 data/
+paper/main.aux
+paper/main.log
+paper/main.out
+paper/main.pdf

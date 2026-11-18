@@ -32,30 +32,34 @@
 
 \begin{abstract}
 Whether a significance test was computed exactly or by asymptotic approximation
-is a property that readers need and that neither library APIs nor reporting
-conventions make visible. We measure both halves of this invisibility. On the
-theoretical side we enumerate every $2\times2$ table with $n\le 40$ (20{,}540
-designs) under a hypergeometric null and compute each path's realised type-I
-error rate: the uncorrected $\chi^2$ exceeds the nominal level in 42.3\% of
-designs, up to 6.7 times nominal at $n=4$, while the exact path stays within
-nominal in all 20{,}540 designs. The pooled rate, 0.0472, is below nominal and
-would have hidden this entirely. For the Wilcoxon signed-rank test the
-normal approximation's worst case is 1.25 times nominal at $n=5$, where the exact
-test has no rejection region: its smallest attainable $p$ is 0.0625. On the
-empirical side we attribute 1{,}943 calls harvested from public Python
-repositories to the implementation they resolve to. The headline share of
-silently defaulted McNemar calls, 85.3\%, collapses under attribution: 316 of
-the 407 are authors' own implementations, 279 of which carry exact-test traces,
-and the library whose default is the uncorrected $\chi^2$ is reached by 2 calls.
-The test that actually absorbs invisible approximation is the Wilcoxon
-signed-rank, where 402 of 884 calls (45.5\%) resolve to a library default that
-approximates. Finally, we look for the same invisibility in the literature. No
-recheckable $2\times2$ McNemar table appears in 1{,}000 full texts, but across
-2{,}000 texts 43 sentences report a $\chi^2$ statistic: one reversal, 35 of 43
-within 0.005. What we
-find instead is 167 significant conclusions in 107 papers stated as a bare $p$
-value with neither a table nor a statistic, which no outside reader can check.
-Precision is therefore not mainly miscomputed; it is mainly unreported.
+is a property readers need and that neither library APIs nor reporting
+conventions make visible. We measure both halves and state the result as three
+reporting standards a call-site census must meet, because each changes the
+conclusion of a less careful version of this study.
+
+On the theoretical side we enumerate every $2\times2$ table with $n\le 40$
+(20{,}540 designs) under a hypergeometric null and compute each path's realised
+type-I error rate: the uncorrected $\chi^2$ exceeds nominal in 42.3\% of designs,
+up to 6.7 times at $n=4$, while the exact path stays within nominal in all
+20{,}540. The pooled rate, 0.0472, is below nominal and would have hidden this
+entirely; reporting both summaries is the first standard, and one we failed
+ourselves. For the Wilcoxon signed-rank the normal approximation's worst case is
+1.25 times nominal at $n=5$, where the exact test has no rejection region.
+
+We attribute 1{,}943 calls from public Python repositories to the implementation
+they resolve to. The headline share of defaulted McNemar calls, 85.3\%,
+collapses to 0.8\% under attribution: 316 of the 407 are authors' own
+implementations, 279 carrying exact-test traces. The family that actually absorbs
+invisible approximation is the Wilcoxon signed-rank, where 402 of 884 calls
+(45.5\%) resolve to a library default that approximates --- a contrast a census
+reporting only the naive share does not state, because the two defaults present
+different affordances: a boolean named \texttt{exact} and a string named
+\texttt{method}.
+
+The literature loses reportability rather than arithmetic. Across 2{,}000 texts,
+43 sentences report a $\chi^2$ statistic (one reversal, 35 of 43 within 0.005),
+while 167 significant conclusions in 107 papers are stated as a bare $p$ value
+that no outside reader can check.
 \end{abstract}
 
 \section{Introduction}
@@ -91,6 +95,7 @@ signature. And in the literature, the arithmetic is largely right while the
 reporting is largely unauditable.
 
 \section{What the approximation costs}
+\label{sec:cost}
 
 \subsection{Setting}
 
@@ -188,6 +193,7 @@ discreteness, not approximation as such, and the two families differ by an order
 of magnitude.
 
 \section{Who is exposed}
+\label{sec:exposed}
 
 \subsection{Harvest}
 
@@ -252,6 +258,7 @@ alternative='two-sided', method='auto')}; \texttt{statsmodels} 0.15.0 exposes
 exact=False)}, which is not.
 
 \section{Can the record be audited}
+\label{sec:audit}
 
 \subsection{Tables are not there}
 
@@ -319,6 +326,106 @@ signature. Venues can require that a paired test report the discordant counts,
 which is the only form in which an outside reader can recompute the test; the 167
 sentences above would each become checkable with one added clause.
 
+\subsection{Three minimum reporting standards}
+
+The narrowness of the result above is not only a fact about two test families. It
+is a fact about how call-site censuses are reported, and it can be stated as three
+requirements that would each have changed the conclusion of a less careful version
+of this same study. We derive all three from measurements already in
+Sections~\ref{sec:cost}--\ref{sec:exposed}, so each is a reporting change rather
+than a new experiment.
+
+\begin{table}[t]
+\caption{Three minimum reporting standards for a call-site census, and what each
+changes. The same measurements are summarised twice: once in the form a census
+usually reports, and once with the standard applied. C1 moves the McNemar share
+by two orders of magnitude and barely moves the Wilcoxon share, so a census that
+reports only the naive share does not say which family is exposed. C2
+records the affordance each default presents. C3 shows a pooled rate sitting
+below nominal while 42.3\% of designs sit above it.}
+\label{tab:census}
+\centering
+\small
+\begin{tabular}{llll}
+\toprule
+Standard & Naive summary & With standard applied & Effect \\
+\midrule
+C1 attribution
+  & McNemar default 85.3\%
+  & 0.8\% reach an approximating library
+  & $\times 102$ fewer \\
+  & Wilcoxon default 57.1\%
+  & 45.5\% reach scipy's \texttt{auto}
+  & $\times 1.3$ fewer \\
+\midrule
+C2 path visibility
+  & ``passes no precision argument''
+  & \texttt{exact=False} (boolean) vs
+  & different \\
+  & & \texttt{method='auto'} (string) & affordances \\
+\midrule
+C3 two summaries
+  & pooled first-type rate 0.0472
+  & 8{,}687 of 20{,}540 designs exceed
+  & understates \\
+  & (below nominal 0.05)
+  & nominal, i.e.\ 42.3\% & $\times 9$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{C1 --- attribution.} Every defaulted call must be resolved to the
+implementation it reaches: a definition in the same file, a library, or
+unattributable. Without this, a share of defaults measures how much code exists
+rather than how much approximation is reached. The measurement is cheap --- a
+file-level import and definition scan --- and it changes the McNemar reading from
+85.3\% to 0.8\%, while leaving the Wilcoxon reading at 45.5\%. A census reporting
+only the naive share would have named the wrong family.
+
+\textbf{C2 --- path visibility.} Report whether the default path is selected by a
+boolean named after the path (\texttt{exact=False}) or by a string value
+(\texttt{method='auto'}). These are different affordances. This census finds the
+boolean default nearly unreached (2 calls) and the string default absorbed by 402,
+and it finds 279 files in which authors wrote the exact binomial tail themselves
+rather than trust the boolean. A census that pools the two does not state that
+contrast, which is the only predictive part of the result.
+
+\textbf{C3 --- two summaries.} For a design-level quantity, report the per-design
+rate and the pooled rate separately. Our own first pass at the McNemar grid
+computed only the pooled first-type rate, obtained 0.0472 against a nominal 0.05,
+and we read that as showing the uncorrected $\chi^2$ was approximately calibrated.
+It is not: 8{,}687 of 20{,}540 designs exceed nominal, which is 42.3\%, and the worst is
+$6.7\times$ nominal. Pooling averages over designs whose weights differ by four
+orders of magnitude, so the pooled number can sit below nominal while most designs
+sit above it. This is the standard we failed first.
+
+We state these as reporting requirements, not as criticism of any particular
+paper. Each is one added clause or one added column, and each converts an
+unfalsifiable summary into a checkable one.
+
+\subsection{How to use this paper}
+
+A reader who wants to apply the result rather than evaluate it can take three
+steps, none of which requires our corpora.
+
+\begin{enumerate}
+  \item \textbf{For your own code.} Check which path runs before checking which
+        path is default. \texttt{scipy.stats.wilcoxon} selects its path by
+        \texttt{method='auto'}, so the default is a string, not a flag, and
+        reading the signature is the only way to see it. Passing
+        \texttt{method='exact'} is a one-word change and it is what
+        Section~\ref{sec:cost} measures as safe in every design we could test.
+  \item \textbf{For reading a paper.} A paired test is recomputable only if the
+        discordant counts are reported. If a paper gives $\chi^2$ and $p$ but not
+        $(b,c)$, the test is not checkable, and the honest reading is that the
+        number is unverified rather than verified. Section~\ref{sec:audit} found
+        167 such sentences reporting $p<0.05$ in 107 papers.
+  \item \textbf{For running a census.} Apply C1--C3 before quoting any share.
+        Table~\ref{tab:census} is the template: naive summary, standard applied,
+        and the ratio between them. A census that leaves the third column empty
+        has not measured anything yet.
+\end{enumerate}
+
 \section{Limitations}
 
 Code search indexes only the default branch, caps each query at 1{,}000 results
@@ -358,8 +465,10 @@ accompanying archive, prepared for release under the MIT license at commit
 (Table~\ref{tab:wilcoxon}), \texttt{scanner/exposure.py} and
 \texttt{scanner/attribution.py} (Table~\ref{tab:attrib}),
 \texttt{scanner/lit\_pairs.py} and \texttt{scanner/scan\_mcnemar\_epmc.py}
-(sentence audit). Each script carries a \texttt{--selftest} with positive and
-negative controls. The sentence-level recomputation borrows the parsing
+(sentence audit), and \texttt{scanner/census\_checklist.py}
+(Table~\ref{tab:census}). Each script carries a \texttt{--selftest} with
+positive and negative controls; the checklist's controls assert that the three
+standards are not idle, i.e.\ that each one moves the reading. The sentence-level recomputation borrows the parsing
 approach of \citet{warrant}, which implements the statcheck method of
 \citet{nuijten2016}.
 

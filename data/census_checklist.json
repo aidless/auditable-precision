@@ -1,0 +1,48 @@
+{
+  "C1_attribution": {
+    "mcnemar": {
+      "calls": 477,
+      "default": 407,
+      "naive_share": 0.8532,
+      "own_def": 316,
+      "unknown": 87,
+      "library_reached": 4,
+      "library_share_of_calls": 0.0084,
+      "own_def_with_exact_hint": 279
+    },
+    "wilcoxon": {
+      "calls": 884,
+      "default": 505,
+      "naive_share": 0.5713,
+      "own_def": 99,
+      "unknown": 4,
+      "library_reached": 402,
+      "library_share_of_calls": 0.4548,
+      "own_def_with_exact_hint": 79
+    }
+  },
+  "C2_visibility": {
+    "mlxtend_param_kind": "boolean",
+    "scipy_param_kind": "string",
+    "mlxtend_signature": "(ary, corrected=True, exact=False)",
+    "scipy_signature": "(x, y=None, zero_method='wilcox', correction=False, alternative='two-sided', method='auto', *, axis=0, nan_policy='propagate', keepdims=False)"
+  },
+  "C3_two_summaries": {
+    "mcnemar": {
+      "designs": 20540,
+      "pooled_raw": 0.0472,
+      "pooled_exact": 0.0187,
+      "per_design_over_raw": 8687,
+      "per_design_over_share_raw": 0.4229,
+      "per_design_over_exact": 0,
+      "per_design_over_yates": 40
+    },
+    "wilcoxon": {
+      "worst_n": 5,
+      "worst_exact": 0.0,
+      "worst_approx": 0.0625,
+      "pooled_exact": 0.0245,
+      "pooled_approx": 0.049
+    }
+  }
+}

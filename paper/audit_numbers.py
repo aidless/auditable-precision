@@ -127,6 +127,39 @@ def checks():
            if h["form"] == "exact_p_only" and h["p_reported"] < 0.05]
     add("lit.pon.sig.n", len(sig), 167)
     add("lit.pon.sig.papers", len(set(p for p, _ in sig)), 107)
+
+    # Table~\ref{tab:census}: the three minimum reporting standards.  Every cell
+    # is recomputed by scanner/census_checklist.py from files already audited
+    # above, so a drift here means either the table or that script changed.
+    cl = json.loads((DATA / "census_checklist.json").read_text())
+    c1 = cl["C1_attribution"]
+    add("c1.mc.naive", round(c1["mcnemar"]["naive_share"], 3), 0.853, 1e-9)
+    add("c1.mc.lib", round(c1["mcnemar"]["library_share_of_calls"], 3), 0.008, 1e-9)
+    add("c1.mc.own", c1["mcnemar"]["own_def"], 316)
+    add("c1.mc.unknown", c1["mcnemar"]["unknown"], 87)
+    add("c1.wx.naive", round(c1["wilcoxon"]["naive_share"], 3), 0.571, 1e-9)
+    add("c1.wx.lib", round(c1["wilcoxon"]["library_share_of_calls"], 3), 0.455, 1e-9)
+    add("c1.wx.own", c1["wilcoxon"]["own_def"], 99)
+    add("c1.wx.unknown", c1["wilcoxon"]["unknown"], 4)
+    add("c2.mlxtend.kind", cl["C2_visibility"]["mlxtend_param_kind"], "boolean")
+    add("c2.scipy.kind", cl["C2_visibility"]["scipy_param_kind"], "string")
+    c3 = cl["C3_two_summaries"]
+    add("c3.mc.pooled.raw", round(c3["mcnemar"]["pooled_raw"], 4), 0.0472, 1e-9)
+    add("c3.mc.per_design.over", c3["mcnemar"]["per_design_over_raw"], 8687)
+    add("c3.mc.per_design.share",
+        round(c3["mcnemar"]["per_design_over_share_raw"], 4), 0.4229, 1e-9)
+    add("c3.wil.worst.n", c3["wilcoxon"]["worst_n"], 5)
+    add("c3.wil.worst.exact", round(c3["wilcoxon"]["worst_exact"], 4), 0.0)
+    add("c3.wil.worst.approx", round(c3["wilcoxon"]["worst_approx"], 4), 0.0625, 1e-9)
+    add("c3.wil.pooled.exact", round(c3["wilcoxon"]["pooled_exact"], 4), 0.0245, 1e-9)
+    add("c3.wil.pooled.approx", round(c3["wilcoxon"]["pooled_approx"], 4), 0.0490, 1e-9)
+    # the three ratios printed in the Effect column: naive divided by standard
+    add("c1.mc.ratio", round(c1["mcnemar"]["default"]
+                             / c1["mcnemar"]["library_reached"]), 102)
+    add("c1.wx.ratio", round(c1["wilcoxon"]["default"]
+                             / c1["wilcoxon"]["library_reached"], 1), 1.3, 1e-9)
+    add("c3.ratio", round(c3["mcnemar"]["per_design_over_share_raw"]
+                          / c3["mcnemar"]["pooled_raw"], 1), 9.0, 1e-9)
     return out
 
 

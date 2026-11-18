@@ -56,7 +56,7 @@
         "script": "exactness-audit/scanner/attribution.py",
         "hash": "d99160cfc5a2d849"
       },
-      "caption_claim": "Attribution of calls that pass no precision argument. The McNemar\nheadline collapses: 316 of 407 are authors' own implementations and only 2 reach\nthe library whose default is the uncorrected $\\chi^2$. The Wilcoxon default is\nabsorbed by 402 calls that resolve to a library, which is the population actually\nexposed to invisible approximation.",
+      "caption_claim": "Attribution of calls that pass no precision argument. The McNemar\nheadline collapses: 316 of 407 are authors' own implementations and only 2 reach\nthe library whose default is the uncorrected $\\chi^2$. The Wilcoxon default is\nreached by 402 calls that resolve to \\texttt{scipy}'s \\texttt{method='auto'},\nwhose exact-or-asymptotic path depends on sample size and ties and is not\nvisible at the call site.",
       "supported_manuscript_claims": [
         "316 of 407 are authors' own implementations",
         "402 of 884 calls (45.5\\%)"

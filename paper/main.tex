@@ -49,12 +49,13 @@ ourselves. For the Wilcoxon signed-rank the normal approximation's worst case is
 We attribute 1{,}943 calls from public Python repositories to the implementation
 they resolve to. The headline share of defaulted McNemar calls, 85.3\%,
 collapses to 0.8\% under attribution: 316 of the 407 are authors' own
-implementations, 279 carrying exact-test traces. The family that actually absorbs
-invisible approximation is the Wilcoxon signed-rank, where 402 of 884 calls
-(45.5\%) resolve to a library default that approximates --- a contrast a census
-reporting only the naive share does not state, because the two defaults present
-different affordances: a boolean named \texttt{exact} and a string named
-\texttt{method}.
+implementations, 279 carrying exact-test traces. The family where the path is least visible is the Wilcoxon signed-rank, where
+402 of 884 calls (45.5\%) resolve to a library default, \texttt{scipy}'s
+\texttt{method='auto'}. Unlike a boolean named \texttt{exact}, this string
+hides a branch: \texttt{auto} selects the exact test for short samples without
+ties and the asymptotic test otherwise, so the two defaults present different
+affordances even when the counts they produce agree --- a contrast a census
+reporting only the naive share does not state.
 
 The literature loses reportability rather than arithmetic. Across 2{,}000 texts,
 43 sentences report a $\chi^2$ statistic (one reversal, 35 of 43 within 0.005),
@@ -89,10 +90,12 @@ texts and report both what we find and what we fail to find.
 
 The three answers point in the same direction, and it is not the direction the
 raw counts suggest. The uncorrected $\chi^2$ is genuinely dangerous as a
-default, yet almost nobody reaches that default. The approximation that
-practitioners do absorb is the one whose default is a string value buried in a
-signature. And in the literature, the arithmetic is largely right while the
-reporting is largely unauditable.
+default, yet almost nobody reaches that default. The default that practitioners
+do reach instead is a string value buried in a signature --- \texttt{scipy}'s
+\texttt{method='auto'} --- whose exact-or-asymptotic path is decided at call time
+by sample size and ties and is invisible at the call site. And in the
+literature, the arithmetic is largely right while the reporting is largely
+unauditable.
 
 \section{What the approximation costs}
 \label{sec:cost}
@@ -218,8 +221,9 @@ a definition check, in that order of precedence: a file defining
 \caption{Attribution of calls that pass no precision argument. The McNemar
 headline collapses: 316 of 407 are authors' own implementations and only 2 reach
 the library whose default is the uncorrected $\chi^2$. The Wilcoxon default is
-absorbed by 402 calls that resolve to a library, which is the population actually
-exposed to invisible approximation.}
+reached by 402 calls that resolve to \texttt{scipy}'s \texttt{method='auto'},
+whose exact-or-asymptotic path depends on sample size and ties and is not
+visible at the call site.}
 \label{tab:attrib}
 \begin{tabular}{lrr}
 \toprule
@@ -230,7 +234,7 @@ Pass a precision argument & 70 & 379 \\
 Pass none (raw share) & 407 (85.3\%) & 505 (57.1\%) \\
 \quad own implementation in file & 316 & 99 \\
 \quad \quad of which carry exact-test traces & 279 & 79 \\
-\quad library, approximating default & 2 & 402 \\
+\quad library default reached & 2 & 402 \\
 \quad unattributable & 87 & 4 \\
 \bottomrule
 \end{tabular}
@@ -315,9 +319,9 @@ asymptotic paths disagree most.
 The three measurements agree on a claim narrower than the one the raw counts
 suggest. The uncorrected $\chi^2$ is a genuinely bad default, and the exact path
 is genuinely safe, but the danger is not where the call-site counts point. What
-practitioners absorb is approximation whose default is a string in a signature,
-not a boolean named \texttt{exact}. What the literature loses is not arithmetic
-but reportability.
+practitioners absorb is a default whose path is hidden behind a string in a
+signature, not a boolean named \texttt{exact}. What the literature loses is not
+arithmetic but reportability.
 
 Two interventions follow, both cheap. Library authors can make the computed path
 visible at the call site, for instance by returning it alongside the statistic,
@@ -385,9 +389,11 @@ only the naive share would have named the wrong family.
 \textbf{C2 --- path visibility.} Report whether the default path is selected by a
 boolean named after the path (\texttt{exact=False}) or by a string value
 (\texttt{method='auto'}). These are different affordances. This census finds the
-boolean default nearly unreached (2 calls) and the string default absorbed by 402,
+boolean default nearly unreached (2 calls) and the string default reached by 402,
 and it finds 279 files in which authors wrote the exact binomial tail themselves
-rather than trust the boolean. A census that pools the two does not state that
+rather than trust the boolean. The string's path is conditional: \texttt{auto}
+resolves to the exact test for short samples without ties, so the call site
+does not reveal which computation actually ran. A census that pools the two does not state that
 contrast, which is the only predictive part of the result.
 
 \textbf{C3 --- two summaries.} For a design-level quantity, report the per-design
@@ -434,7 +440,12 @@ rather than a random sample, so call shares describe a ranked prefix, not a
 population. Argument parsing is syntactic: a call whose path is decided by a
 variable set elsewhere is counted as default. Attribution is file-level, so a
 file importing two libraries is assigned to one, and the exact-test traces that
-classify 279 own implementations are keyword evidence, not execution. Of 1{,}495
+classify 279 own implementations are keyword evidence, not execution. The
+\texttt{scipy} call metadata records no sample size, and \texttt{method='auto'}
+selects the exact test only when $n \le 50$ and there are no ties or zeros; we
+therefore do not determine how many of the 402 calls that reach that default
+actually ran the approximation. This bounds what the attribution can establish, not the
+measured type-I cost of either path. Of 1{,}495
 downloaded files, 91 could not be fetched and are counted as unattributable. The
 sentence scan covers 2{,}000 of 21{,}365 matching papers, with 55 network
 failures unretried; the reversal-rate interval reflects that sample size and is

@@ -22,8 +22,8 @@
         "[CAPTION-PAIRED] caption_claim 已与稿件 label tab:wilcoxon 自己的 \\caption{} 对上"
       ],
       "covered_lines": [
-        "L165",
-        "L180"
+        "L168",
+        "L183"
       ]
     },
     {
@@ -31,12 +31,12 @@
       "verdict": "PASS",
       "issues": [],
       "advisories": [
-        "[CAPTION-COMPOSITE] caption_claim 复合，已原子分解为 2 条，需逐条判定：[\"Attribution of calls that pass no precision argument. The McNemar\\nheadline collapses: 316 of 407 are authors' own implementations\", 'only 2 reach\\nthe library whose default is the uncorrected $\\\\chi^2$. The Wilcoxon default is\\nabsorbed by 402 calls that resolve to a library, which is the population actually\\nexposed to invisible approximation']",
+        "[CAPTION-COMPOSITE] caption_claim 复合，已原子分解为 3 条，需逐条判定：[\"Attribution of calls that pass no precision argument. The McNemar\\nheadline collapses: 316 of 407 are authors' own implementations\", \"only 2 reach\\nthe library whose default is the uncorrected $\\\\chi^2$. The Wilcoxon default is\\nreached by 402 calls that resolve to \\\\texttt{scipy}'s \\\\texttt{method='auto'},\\nwhose exact-or-asymptotic path depends on sample size\", 'is not\\nvisible at the call site']",
         "[CAPTION-PAIRED] caption_claim 已与稿件 label tab:attrib 自己的 \\caption{} 对上"
       ],
       "covered_lines": [
-        "L218",
-        "L53"
+        "L221",
+        "L52"
       ]
     },
     {
@@ -48,8 +48,8 @@
         "[CAPTION-PAIRED] caption_claim 已与稿件 label tab:census 自己的 \\caption{} 对上"
       ],
       "covered_lines": [
-        "L340",
-        "L421"
+        "L344",
+        "L427"
       ]
     }
   ],

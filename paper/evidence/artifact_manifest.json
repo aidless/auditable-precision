@@ -1,7 +1,7 @@
 {
   "schema": "artifact-manifest/1",
   "root": "exactness-audit",
-  "generated_at": "2026-11-18T07:22Z",
+  "generated_at": "2026-11-20T1342Z",
   "note": "SHA-256 of every self-generated file needed to regenerate the paper's numbers. Excluded: third-party downloads (data/pmc/*.xml full texts, data/callsites/raw/*.py vendored sources, GitHub code-search pages), compiled LaTeX intermediates, and this manifest. Their id lists and derived summaries are included.",
   "files": [
     {
@@ -28,6 +28,11 @@
       "path": "data/epmc_mcnemar_summary.json",
       "bytes": 1651,
       "sha256": "8fd020c61c0c877b83113301d71de0c199b7c083457798bbf55f23576f2a5958"
+    },
+    {
+      "path": "data/fallback_region.json",
+      "bytes": 511,
+      "sha256": "7ca8f1de55cfd79244f4c4223c7a6778b08bdf53f250b3b741c43ee5e5406687"
     },
     {
       "path": "data/fetch1000.log",
@@ -121,8 +126,8 @@
     },
     {
       "path": "paper/audit_numbers.py",
-      "bytes": 8992,
-      "sha256": "920fcaf30a5e563d16d1e0d78457f5f60764a4573c359e21ef24bb22b4e1daf5"
+      "bytes": 10207,
+      "sha256": "595478e1317baa9d4a44e5081b8890e329657339a7749c5bafa36081edb03d8c"
     },
     {
       "path": "paper/evidence/figure_trace_manifest_exactness.json",
@@ -251,8 +256,8 @@
     },
     {
       "path": "paper/main.tex",
-      "bytes": 24785,
-      "sha256": "6b2660dca26627765c2ba42f0919aa180193f6cda6d28d0b854f482560690a04"
+      "bytes": 27212,
+      "sha256": "a3b857415ac6400305a17b32a9876e3dad7d21ac12e8639386ab99b1677946e1"
     },
     {
       "path": "paper/tmlr.bst",
@@ -323,6 +328,11 @@
       "path": "scanner/exposure.py",
       "bytes": 10316,
       "sha256": "6494c55aa04eb2c136720f478cdec058f23646e357815a6314df03210ff625ec"
+    },
+    {
+      "path": "scanner/fallback_region.py",
+      "bytes": 9787,
+      "sha256": "a6e1e2730467268bbbbcd15a3d3b5b8921994bfb061d639b5b48ef5de9e63eec"
     },
     {
       "path": "scanner/h0_rate.py",

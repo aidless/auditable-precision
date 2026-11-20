@@ -316,6 +316,39 @@ asymptotic paths disagree most.
 
 \section{Discussion}
 
+\subsection{Relation to an earlier audit of a named gate}
+
+An earlier and separately submitted audit studied a different object in the same
+test family: a promotion gate in a self-improving-agent codebase whose function
+was named \texttt{mcnemar\_exact} while its docstring specified an exact test only
+below $n=25$ and a normal approximation above it \citep{prior-gate-audit}. That
+audit enumerated the gate's fallback region ($26\le b+c\le 500$; 62{,}819
+discordant-count configurations on the half-grid $b\ge c$), reported that the gate
+would promote on 55{,}469 of them, and found 231 decisions that flipped against
+the two-sided exact conditional reference at $\alpha=0.05$ --- every one toward
+promotion --- with maximum $|p_{\chi^2}-p_{\mathrm{exact}}|=0.152610$ at
+$(b,c)=(14,13)$.
+
+We recompute those figures with an independent script
+(\texttt{scanner/fallback\_region.py}, archived with this paper) and verify the
+exact reference against \texttt{scipy.stats.binomtest} on 940 cells, with zero
+mismatches; the numbers reproduce exactly, including the maximising cell. We
+treat that audit as prior work rather than as a result of this paper, because
+three things differ. \emph{Region}: the earlier audit followed one gate's cutoff
+over $26\le n\le500$; here realised level is enumerated over all $n\le40$
+contingency-table designs (20{,}540) and path disagreement over all $b,c\le80$
+(3{,}320 tables). \emph{Question}: the earlier audit asked what a named function
+actually computes; this paper asks what a library default and a reporting format
+hide from a reader. \emph{Outcome}: the earlier audit counted promotion decisions
+flipped at one threshold; this paper counts realised type-I error per design and
+the significant sentences in the published record that no reader can recompute.
+The shared statistical fact --- the uncorrected $\chi^2$ path is one-sided
+anti-conservative --- is background here, not a new finding. What is new is the
+exposure estimate after resolving each call to its implementation (85.3\% naive
+McNemar default share collapses to 0.8\%) and the observation that the practically
+exposed default is a string-valued \texttt{method='auto'}, which neither a
+call-site census nor the earlier audit measures.
+
 The three measurements agree on a claim narrower than the one the raw counts
 suggest. The uncorrected $\chi^2$ is a genuinely bad default, and the exact path
 is genuinely safe, but the danger is not where the call-site counts point. What
@@ -501,6 +534,10 @@ Nuijten, M. B., Hartgerink, C. H. J., van Assen, M. A. L. M., Epskamp, S., and
 Wicherts, J. M. (2016).
 The prevalence of statistical reporting errors in psychology (1985--2013).
 \emph{Behavior Research Methods}, 48(4), 1205--1226.
+
+\bibitem[prior audit(2026)]{prior-gate-audit}
+An earlier, separately submitted audit of a named promotion gate.
+Unpublished manuscript, submission record \texttt{submit/8283943}, 2026.
 
 \bibitem[Warrant(2026)]{warrant}
 Warrant: a dependency-free reimplementation of statistical-report checking.

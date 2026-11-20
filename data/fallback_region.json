@@ -1,0 +1,28 @@
+{
+ "region": {
+  "n_min": 26,
+  "n_max": 500,
+  "half_grid": true,
+  "convention": "b >= c"
+ },
+ "alpha": 0.05,
+ "cells": 62819,
+ "cells_the_gate_would_promote": 55469,
+ "flips_uncorrected": 231,
+ "flips_toward_lax": 231,
+ "flips_toward_strict": 0,
+ "flips_yates": 9,
+ "flips_yates_toward_lax": 0,
+ "flips_yates_toward_strict": 9,
+ "max_abs_error_uncorrected": 0.15261,
+ "max_abs_error_at": [
+  14,
+  13
+ ],
+ "cross_check": {
+  "available": true,
+  "cells_checked": 940,
+  "mismatches": 0,
+  "examples": []
+ }
+}

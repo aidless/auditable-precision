@@ -128,6 +128,27 @@ def checks():
     add("lit.pon.sig.n", len(sig), 167)
     add("lit.pon.sig.papers", len(set(p for p, _ in sig)), 107)
 
+    # Relation to the earlier, separately submitted gate audit (§Discussion).
+    # Every figure below comes from scanner/fallback_region.py, which enumerates
+    # that audit's fallback region independently of this paper's own grids. The
+    # artifact carries its own 940-cell identity check against
+    # scipy.stats.binomtest; if that check fails, none of its numbers may be
+    # quoted, so it is itself gated here before the manuscript figures.
+    fb = json.loads((DATA / "fallback_region.json").read_text())
+    cc = fb["cross_check"]
+    add("fb.xcheck.available", cc["available"], True)
+    add("fb.xcheck.cells", cc["cells_checked"], 940)
+    add("fb.xcheck.mismatches", cc["mismatches"], 0)
+    add("fb.region.n_min", fb["region"]["n_min"], 26)
+    add("fb.region.n_max", fb["region"]["n_max"], 500)
+    add("fb.cells", fb["cells"], 62819)
+    add("fb.promote", fb["cells_the_gate_would_promote"], 55469)
+    add("fb.flips", fb["flips_uncorrected"], 231)
+    add("fb.flips.lax", fb["flips_toward_lax"], 231)
+    add("fb.flips.strict", fb["flips_toward_strict"], 0)
+    add("fb.worst", round(fb["max_abs_error_uncorrected"], 6), 0.152610, 1e-9)
+    add("fb.worst.at", fb["max_abs_error_at"], [14, 13])
+
     # Table~\ref{tab:census}: the three minimum reporting standards.  Every cell
     # is recomputed by scanner/census_checklist.py from files already audited
     # above, so a drift here means either the table or that script changed.

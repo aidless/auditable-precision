@@ -1,63 +1,74 @@
 {
- "script": "scanner/exposure.py + scanner/attribution.py",
- "args": [
-  "--search",
-  "--fetch",
-  "--judge"
- ],
- "code_search": {
-  "per_page": 100,
-  "max_pages": 10,
-  "sleep_seconds": 8,
-  "queries": [
-   "mcnemar",
-   "fisher_exact",
-   "wilcoxon"
+  "script": "scanner/exposure.py + scanner/attribution.py",
+  "args": [
+    "--search",
+    "--fetch",
+    "--judge"
   ],
-  "unique_hits": {
-   "mcnemar": 800,
-   "fisher_exact": 364,
-   "wilcoxon": 471
-  }
- },
- "fetch": {
-  "source": "raw.githubusercontent.com",
-  "sleep_seconds": 0.6,
-  "files_downloaded": 1495,
-  "files_targeted": 1635
- },
- "parse": {
-  "mode": "parenthesis-balanced, string-literal aware",
-  "calls_judged": 1943,
-  "unparseable": 0
- },
- "library_versions_measured": {
-  "scipy": 1.18,
-  "statsmodels": 0.15,
-  "mlxtend": 0.25
- },
- "alpha": 0.05,
- "attribution": {
-  "mcnemar": {
-   "calls": 477,
-   "explicit": 70,
-   "default": 407,
-   "default_share": 85.3,
-   "own_def": 316,
-   "own_def_exact_hint": 279,
-   "mlxtend": 2,
-   "statsmodels": 2,
-   "unknown": 87
+  "code_search": {
+    "per_page": 100,
+    "max_pages": 10,
+    "sleep_seconds": 8,
+    "queries": [
+      "mcnemar",
+      "fisher_exact",
+      "wilcoxon"
+    ],
+    "unique_hits": {
+      "mcnemar": 800,
+      "fisher_exact": 364,
+      "wilcoxon": 471
+    }
   },
-  "wilcoxon": {
-   "calls": 884,
-   "explicit": 379,
-   "default": 505,
-   "default_share": 57.1,
-   "library": 402,
-   "own_def": 99,
-   "own_def_exact_hint": 79,
-   "unknown": 4
+  "fetch": {
+    "source": "raw.githubusercontent.com",
+    "sleep_seconds": 0.6,
+    "files_downloaded": 1495,
+    "files_targeted": 1635
+  },
+  "parse": {
+    "mode": "parenthesis-balanced, string-literal aware",
+    "calls_judged": 1943,
+    "unparseable": 0,
+    "token_filter": {
+      "excluded_noncode": 154,
+      "executable_calls": 1789,
+      "note": "calls whose offset falls in STRING/COMMENT span removed before attribution"
+    }
+  },
+  "library_versions_measured": {
+    "scipy": 1.18,
+    "statsmodels": 0.15,
+    "mlxtend": 0.25
+  },
+  "alpha": 0.05,
+  "attribution": {
+    "mcnemar": {
+      "calls": 475,
+      "explicit": 70,
+      "default": 405,
+      "default_share": 85.3,
+      "own_def": 314,
+      "own_def_exact_hint": 277,
+      "mlxtend": 2,
+      "statsmodels": 2,
+      "unknown": 87,
+      "approx_reached": 2,
+      "exact_reached": 2
+    },
+    "wilcoxon": {
+      "calls": 797,
+      "explicit": 361,
+      "default": 436,
+      "default_share": 54.7,
+      "library": 390,
+      "library_share": 48.9,
+      "scipy": 388,
+      "own_def": 46,
+      "own_def_exact_hint": 28,
+      "pingouin": 2,
+      "approx_reached": 390,
+      "exact_reached": 0
+    }
   }
- }
 }

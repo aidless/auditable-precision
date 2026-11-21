@@ -54,7 +54,7 @@
    "digest_scope": "sha256 of runs/mcnemar_grid_run1..3.csv, three repeats byte-identical"
   },
   {
-   "claim": "Of 1,943 harvested calls, 407 of 477 McNemar calls (85.3%) and 505 of 884 Wilcoxon calls (57.1%) pass no precision argument; after attribution only 2 McNemar calls reach the library whose default is uncorrected chi-square.",
+   "claim": "Of 1,943 parsed calls, 154 sit in strings/comments and are discarded, leaving 1,789 executable calls: 405 of 475 McNemar calls (85.3%) and 436 of 797 Wilcoxon calls (54.7%) pass no precision argument; of the 1,272 whose path is selectable, attribution finds only 2 McNemar calls reaching an approximating library default (0.4%), while 390 executable Wilcoxon calls (48.9%) reach scipy's method='auto'.",
    "value": 1943,
    "value_kind": "count",
    "log": "exactness-audit/paper/evidence/run-logs/compare_run1.log",
@@ -102,14 +102,14 @@
    "field": "wilcoxon.per_n_5.approx"
   },
   {
-   "text": "316 of the 407 are authors' own implementations",
-   "value": 316,
+   "text": "314 of the 405 are authors' own implementations",
+   "value": 314,
    "artifact": "exactness-audit/data/callsites/attribution.json",
    "field": "summary.mcnemar.attribution.own_def"
   },
   {
-   "text": "402 of 884 calls (45.5\\%)",
-   "value": 402,
+   "text": "390 of 797 calls (48.9\\%)",
+   "value": 390,
    "artifact": "exactness-audit/data/paper_numbers.json",
    "field": "exposure.wilcoxon.library"
   },
@@ -142,22 +142,22 @@
   {
    "key": "mcnemar1947",
    "verdict": "VERIFIED",
-   "receipt": "Crossref 10.1007/BF02295996 \u2014 Psychometrika 12(2):153-157, checked 2026-11-17"
+   "receipt": "Crossref 10.1007/BF02295996 — Psychometrika 12(2):153-157, checked 2026-11-17"
   },
   {
    "key": "yates1934",
    "verdict": "VERIFIED",
-   "receipt": "Crossref 10.2307/2983604 \u2014 JRSS 1(2):217-235, checked 2026-11-17"
+   "receipt": "Crossref 10.2307/2983604 — JRSS 1(2):217-235, checked 2026-11-17"
   },
   {
    "key": "nuijten2016",
    "verdict": "VERIFIED",
-   "receipt": "Crossref 10.3758/s13428-015-0664-2 \u2014 Behavior Research Methods 48(4):1205-1226, checked 2026-11-17"
+   "receipt": "Crossref 10.3758/s13428-015-0664-2 — Behavior Research Methods 48(4):1205-1226, checked 2026-11-17"
   },
   {
    "key": "warrant",
    "verdict": "VERIFIED",
-   "receipt": "https://github.com/ItsShreyamHere/warrant \u2014 MIT, 2026, source vendored at scanner/borrowed/warrant_stats.py (232 lines), checked 2026-11-17"
+   "receipt": "https://github.com/ItsShreyamHere/warrant — MIT, 2026, source vendored at scanner/borrowed/warrant_stats.py (232 lines), checked 2026-11-17"
   }
  ],
  "methods": {
@@ -175,6 +175,10 @@
    {
     "value": 943,
     "justification": "right half of the thousands separator in 1{,}943, split by numeral extraction; typographic, not a run parameter"
+   },
+   {
+    "value": 789,
+    "justification": "right half of the thousands separator in 1{,}789 executable calls; typographic, not a run parameter"
    }
   ]
  },

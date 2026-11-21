@@ -1,73 +1,75 @@
 {
-  "n_papers": 2000,
-  "n_errors": 55,
-  "n_papers_with_hit": 221,
-  "chi2_n": 43,
-  "chi2_papers": 16,
-  "chi2_within_0.005": 35,
-  "chi2_flip_0.05": 1,
-  "chi2_away_reject": 0,
-  "chi2_toward_reject": 1,
-  "chi2_absdiff_median": 0.00033448903252172174,
-  "pon_n": 417,
-  "pon_papers": 209,
-  "pon_explicit_exact": 144,
-  "flip_examples": [
-    {
-      "pmcid": "PMC13202937",
-      "text": "McNemar χ² = 2.13, p = 0.001",
-      "reported": 0.001,
-      "asymptotic": 0.14444
-    }
-  ],
-  "flagged_examples": [
-    {
-      "pmcid": "PMC13571980",
-      "text": "McNemar χ^2=6.13, p=0.008",
-      "reported": 0.008,
-      "asymptotic": 0.01329
-    },
-    {
-      "pmcid": "PMC13571980",
-      "text": "McNemar χ^2=3.20, p=0.063",
-      "reported": 0.063,
-      "asymptotic": 0.07364
-    },
-    {
-      "pmcid": "PMC13571980",
-      "text": "McNemar χ^2=3.20, p=0.063",
-      "reported": 0.063,
-      "asymptotic": 0.07364
-    },
-    {
-      "pmcid": "PMC13571980",
-      "text": "McNemar χ^2=2.25, p=0.125",
-      "reported": 0.125,
-      "asymptotic": 0.13361
-    },
-    {
-      "pmcid": "PMC13571980",
-      "text": "McNemar χ^2=4.17, p=0.031",
-      "reported": 0.031,
-      "asymptotic": 0.04115
-    },
-    {
-      "pmcid": "PMC13173302",
-      "text": "McNemar χ^2 = 4.56, p = 0.027",
-      "reported": 0.027,
-      "asymptotic": 0.03273
-    },
-    {
-      "pmcid": "PMC13202937",
-      "text": "McNemar χ² = 5.89, p = 0.001",
-      "reported": 0.001,
-      "asymptotic": 0.01523
-    },
-    {
-      "pmcid": "PMC13202937",
-      "text": "McNemar χ² = 2.13, p = 0.001",
-      "reported": 0.001,
-      "asymptotic": 0.14444
-    }
-  ]
+ "n_papers": 2000,
+ "n_errors": 55,
+ "n_papers_with_hit": 221,
+ "chi2_n": 43,
+ "chi2_papers": 16,
+ "chi2_within_0.005": 35,
+ "chi2_flip_0.05": 1,
+ "chi2_away_reject": 0,
+ "chi2_toward_reject": 1,
+ "chi2_absdiff_median": 0.00033448903252172174,
+ "pon_n": 417,
+ "pon_papers": 209,
+ "pon_explicit_exact": 144,
+ "flip_examples": [
+  {
+   "pmcid": "PMC13202937",
+   "text": "McNemar \u03c7\u00b2 = 2.13, p = 0.001",
+   "reported": 0.001,
+   "asymptotic": 0.14444
+  }
+ ],
+ "flagged_examples": [
+  {
+   "pmcid": "PMC13571980",
+   "text": "McNemar \u03c7^2=6.13, p=0.008",
+   "reported": 0.008,
+   "asymptotic": 0.01329
+  },
+  {
+   "pmcid": "PMC13571980",
+   "text": "McNemar \u03c7^2=3.20, p=0.063",
+   "reported": 0.063,
+   "asymptotic": 0.07364
+  },
+  {
+   "pmcid": "PMC13571980",
+   "text": "McNemar \u03c7^2=3.20, p=0.063",
+   "reported": 0.063,
+   "asymptotic": 0.07364
+  },
+  {
+   "pmcid": "PMC13571980",
+   "text": "McNemar \u03c7^2=2.25, p=0.125",
+   "reported": 0.125,
+   "asymptotic": 0.13361
+  },
+  {
+   "pmcid": "PMC13571980",
+   "text": "McNemar \u03c7^2=4.17, p=0.031",
+   "reported": 0.031,
+   "asymptotic": 0.04115
+  },
+  {
+   "pmcid": "PMC13173302",
+   "text": "McNemar \u03c7^2 = 4.56, p = 0.027",
+   "reported": 0.027,
+   "asymptotic": 0.03273
+  },
+  {
+   "pmcid": "PMC13202937",
+   "text": "McNemar \u03c7\u00b2 = 5.89, p = 0.001",
+   "reported": 0.001,
+   "asymptotic": 0.01523
+  },
+  {
+   "pmcid": "PMC13202937",
+   "text": "McNemar \u03c7\u00b2 = 2.13, p = 0.001",
+   "reported": 0.001,
+   "asymptotic": 0.14444
+  }
+ ],
+ "pmc13571980_chi2_n": 10,
+ "pmc13571980_below_asymptotic": 8
 }

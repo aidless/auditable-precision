@@ -1,24 +1,32 @@
 {
   "C1_attribution": {
     "mcnemar": {
-      "calls": 477,
-      "default": 407,
-      "naive_share": 0.8532,
-      "own_def": 316,
+      "parsed": 477,
+      "code": 475,
+      "excluded_noncode": 2,
+      "calls": 475,
+      "default": 405,
+      "naive_share": 0.8526,
+      "own_def": 314,
       "unknown": 87,
-      "library_reached": 4,
-      "library_share_of_calls": 0.0084,
-      "own_def_with_exact_hint": 279
+      "library_reached": 2,
+      "library_share_of_calls": 0.0042,
+      "exact_library_reached": 2,
+      "own_def_with_exact_hint": 277
     },
     "wilcoxon": {
-      "calls": 884,
-      "default": 505,
-      "naive_share": 0.5713,
-      "own_def": 99,
-      "unknown": 4,
-      "library_reached": 402,
-      "library_share_of_calls": 0.4548,
-      "own_def_with_exact_hint": 79
+      "parsed": 884,
+      "code": 797,
+      "excluded_noncode": 87,
+      "calls": 797,
+      "default": 436,
+      "naive_share": 0.5471,
+      "own_def": 46,
+      "unknown": 0,
+      "library_reached": 390,
+      "library_share_of_calls": 0.4893,
+      "exact_library_reached": 0,
+      "own_def_with_exact_hint": 28
     }
   },
   "C2_visibility": {

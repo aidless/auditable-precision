@@ -59,49 +59,61 @@
  },
  "exposure": {
   "mcnemar": {
-   "calls": 477,
+   "calls": 475,
    "explicit": 70,
-   "default": 407,
-   "default_share": 0.8532,
+   "default": 405,
+   "default_share": 0.8526,
    "attribution": {
-    "own_def": 316,
+    "own_def": 314,
     "unknown": 87,
     "statsmodels": 2,
     "mlxtend": 2
    },
-   "own_def_exact_hint": 279,
-   "own_def_no_hint": 37
+   "own_def_exact_hint": 277,
+   "own_def_no_hint": 37,
+   "approx_reached": 2,
+   "exact_reached": 2,
+   "parsed": 477,
+   "code": 475,
+   "excluded_noncode": 2
   },
   "wilcoxon": {
-   "calls": 884,
-   "explicit": 379,
-   "default": 505,
-   "default_share": 0.5713,
+   "calls": 797,
+   "explicit": 361,
+   "default": 436,
+   "default_share": 0.5471,
    "attribution": {
-    "scipy": 372,
-    "own_def": 99,
-    "statsmodels": 30,
-    "unknown": 4
+    "scipy": 388,
+    "own_def": 46,
+    "pingouin": 2
    },
-   "own_def_exact_hint": 79,
-   "own_def_no_hint": 20,
-   "library": 402,
-   "library_share": 0.4548
+   "own_def_exact_hint": 28,
+   "own_def_no_hint": 18,
+   "approx_reached": 390,
+   "exact_reached": 0,
+   "parsed": 884,
+   "code": 797,
+   "excluded_noncode": 87,
+   "library": 390,
+   "library_share": 0.4893
   },
   "fisher_exact": {
-   "calls": 582,
+   "calls": 517,
    "explicit": 0,
-   "default": 582,
+   "default": 517,
    "default_share": 1.0,
    "attribution": {
-    "scipy": 326,
-    "own_def": 212,
-    "unknown": 9,
-    "statsmodels": 34,
-    "mlxtend": 1
+    "scipy": 336,
+    "own_def": 172,
+    "unknown": 9
    },
-   "own_def_exact_hint": 212,
-   "own_def_no_hint": 0
+   "own_def_exact_hint": 172,
+   "own_def_no_hint": 0,
+   "approx_reached": 0,
+   "exact_reached": 336,
+   "parsed": 582,
+   "code": 517,
+   "excluded_noncode": 65
   }
  },
  "lit": {

@@ -83,15 +83,26 @@ def c1(attr):
     for tag in ("mcnemar", "wilcoxon"):
         a = attr[tag]
         att = a["attribution"]
-        lib = sum(v for k, v in att.items() if k not in ("own_def", "unknown"))
+        # Only a library whose *default* lands on an approximation counts here.
+        # The old rule summed every named library, which wrongly included
+        # statsmodels.mcnemar (exact=True by default).  approx_reached is
+        # computed by scanner/attribution.py from the export table + defaults.
+        approx = a.get("approx_reached")
+        if approx is None:
+            raise KeyError("attribution.json lacks approx_reached; regenerate it "
+                           "with scanner/attribution.py --json")
         out[tag] = {
+            "parsed": a.get("parsed", a["calls"]),
+            "code": a.get("code", a["calls"]),
+            "excluded_noncode": a.get("excluded_noncode", 0),
             "calls": a["calls"],
             "default": a["default"],
             "naive_share": round(a["default"] / a["calls"], 4),
             "own_def": att.get("own_def", 0),
             "unknown": att.get("unknown", 0),
-            "library_reached": lib,
-            "library_share_of_calls": round(lib / a["calls"], 4),
+            "library_reached": approx,
+            "library_share_of_calls": round(approx / a["calls"], 4),
+            "exact_library_reached": a.get("exact_reached", 0),
             "own_def_with_exact_hint": a.get("own_def_exact_hint", 0),
         }
     return out

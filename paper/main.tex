@@ -32,35 +32,32 @@
 
 \begin{abstract}
 Whether a significance test was computed exactly or by asymptotic approximation
-is a property readers need and that neither library APIs nor reporting
-conventions make visible. We measure both halves and state the result as three
-reporting standards a call-site census must meet, because each changes the
-conclusion of a less careful version of this study.
+is hidden by library APIs and reporting conventions. We measure both and give
+three reporting standards a call-site census must meet; each changes a less
+careful study's conclusion.
 
-On the theoretical side we enumerate every $2\times2$ table with $n\le 40$
-(20{,}540 designs) under a hypergeometric null and compute each path's realised
-type-I error rate: the uncorrected $\chi^2$ exceeds nominal in 42.3\% of designs,
+Enumerating every $2\times2$ table with $n\le 40$ (20{,}540 designs) under a
+hypergeometric null gives each path's realised type-I error rate: the uncorrected $\chi^2$ exceeds nominal in 42.3\% of designs,
 up to 6.7 times at $n=4$, while the exact path stays within nominal in all
 20{,}540. The pooled rate, 0.0472, is below nominal and would have hidden this
-entirely; reporting both summaries is the first standard, and one we failed
-ourselves. For the Wilcoxon signed-rank the normal approximation's worst case is
-1.25 times nominal at $n=5$, where the exact test has no rejection region.
+entirely; reporting both is the first standard, one we failed ourselves. For
+Wilcoxon the normal approximation peaks at 1.25 times nominal at $n=5$, where
+the exact test has no rejection region.
 
-We attribute 1{,}943 calls from public Python repositories to the implementation
-they resolve to. The headline share of defaulted McNemar calls, 85.3\%,
-collapses to 0.8\% under attribution: 316 of the 407 are authors' own
-implementations, 279 carrying exact-test traces. The family where the path is least visible is the Wilcoxon signed-rank, where
-402 of 884 calls (45.5\%) resolve to a library default, \texttt{scipy}'s
-\texttt{method='auto'}. Unlike a boolean named \texttt{exact}, this string
-hides a branch: \texttt{auto} selects the exact test for short samples without
-ties and the asymptotic test otherwise, so the two defaults present different
-affordances even when the counts they produce agree --- a contrast a census
-reporting only the naive share does not state.
+We parse 1{,}943 calls from public Python repositories, discard the 154 that sit
+in strings, docstrings or comments, and attribute the 1{,}272 whose path is
+selectable in executable code. The headline share of defaulted McNemar calls, 85.3\%,
+collapses to 0.4\% under attribution: 314 of the 405 are authors' own
+implementations, 277 carrying exact-test traces. The family where the path is least visible is Wilcoxon: 390 of 797 calls
+(48.9\%) resolve to a library default forwarding to \texttt{scipy}'s
+\texttt{method='auto'}. Unlike a boolean \texttt{exact}, this string hides a
+branch --- \texttt{auto} picks the exact test for short untied samples and the
+asymptotic test otherwise, so the defaults differ in affordance.
 
 The literature loses reportability rather than arithmetic. Across 2{,}000 texts,
 43 sentences report a $\chi^2$ statistic (one reversal, 35 of 43 within 0.005),
-while 167 significant conclusions in 107 papers are stated as a bare $p$ value
-that no outside reader can check.
+while 167 significant conclusions in 107 papers report only a bare $p$ value,
+omitting the discordant counts needed to check it.
 \end{abstract}
 
 \section{Introduction}
@@ -89,8 +86,9 @@ reader with no way to recompute the test. We look for what is recomputable in op
 texts and report both what we find and what we fail to find.
 
 The three answers point in the same direction, and it is not the direction the
-raw counts suggest. The uncorrected $\chi^2$ is genuinely dangerous as a
-default, yet almost nobody reaches that default. The default that practitioners
+raw counts suggest. The uncorrected $\chi^2$ is genuinely dangerous as a path,
+yet no library default in our census computes it: the reachable McNemar
+defaults are an exact test and a continuity-corrected one. What practitioners
 do reach instead is a string value buried in a signature --- \texttt{scipy}'s
 \texttt{method='auto'} --- whose exact-or-asymptotic path is decided at call time
 by sample size and ties and is invisible at the call site. And in the
@@ -117,8 +115,9 @@ Two summaries must be reported separately. \emph{Per design} asks on what share
 of designs the realised level exceeds nominal. \emph{Pooled} asks what happens
 on average when a table is drawn from the null. Our first implementation
 reported only the pooled figure, obtained 0.0472 for the uncorrected path, and we
-read that as showing nothing was wrong. The designs that exceed nominal happen to
-carry little null mass, so pooling hid them. This is the reason both columns
+read that as showing nothing was wrong. The designs that exceed nominal are many
+but individually small-$n$, so an equal-weight average over designs can sit below
+nominal while most designs sit above it. This is the reason both columns
 appear in Table~\ref{tab:h0}.
 
 \begin{table}[t]
@@ -202,12 +201,15 @@ of magnitude.
 
 We queried GitHub code search for calls to \texttt{mcnemar},
 \texttt{wilcoxon}, and \texttt{fisher\_exact}, downloaded 1{,}495 distinct
-Python files, and parsed 1{,}943 calls. A call is \textsc{explicit} if it passes
+Python files, and parsed 1{,}943 calls. A token-level filter drops calls whose
+source offset falls inside a string, docstring or comment (154 calls), leaving
+1{,}789 executable calls; these are the population every share below describes.
+A call is \textsc{explicit} if it passes
 any argument that determines the path and \textsc{default} otherwise; argument
 parsing is parenthesis-balanced and string-literal aware.
 
-The raw shares look alarming: 407 of 477 McNemar calls (85.3\%) and 505 of 884
-Wilcoxon calls (57.1\%) pass no precision argument.
+The raw shares look alarming: 405 of 475 McNemar calls (85.3\%) and 436 of 797
+Wilcoxon calls (54.7\%) pass no precision argument.
 
 \subsection{Attribution}
 
@@ -218,40 +220,48 @@ a definition check, in that order of precedence: a file defining
 \texttt{def mcnemar(} is calling its own code.
 
 \begin{table}[t]
-\caption{Attribution of calls that pass no precision argument. The McNemar
-headline collapses: 316 of 407 are authors' own implementations and only 2 reach
-the library whose default is the uncorrected $\chi^2$. The Wilcoxon default is
-reached by 402 calls that resolve to \texttt{scipy}'s \texttt{method='auto'},
-whose exact-or-asymptotic path depends on sample size and ties and is not
-visible at the call site.}
+\caption{Attribution of calls that pass no precision argument, restricted to
+executable code (strings, docstrings and comments removed). The McNemar
+headline collapses: 314 of 405 are authors' own implementations and only 2 reach
+a library whose default is an approximating test. The Wilcoxon default is
+reached by 390 calls that resolve to \texttt{scipy}'s \texttt{method='auto'}
+(or to \texttt{pingouin}, which forwards to it), whose exact-or-asymptotic path
+depends on sample size and ties and is not visible at the call site.}
 \label{tab:attrib}
 \begin{tabular}{lrr}
 \toprule
  & McNemar & Wilcoxon \\
 \midrule
-Total calls & 477 & 884 \\
-Pass a precision argument & 70 & 379 \\
-Pass none (raw share) & 407 (85.3\%) & 505 (57.1\%) \\
-\quad own implementation in file & 316 & 99 \\
-\quad \quad of which carry exact-test traces & 279 & 79 \\
-\quad library default reached & 2 & 402 \\
-\quad unattributable & 87 & 4 \\
+Executable calls & 475 & 797 \\
+Pass a precision argument & 70 & 361 \\
+Pass none (raw share) & 405 (85.3\%) & 436 (54.7\%) \\
+\quad own implementation in file & 314 & 46 \\
+\quad \quad of which carry exact-test traces & 277 & 28 \\
+\quad approximating library default reached & 2 & 390 \\
+\quad exact library default reached & 2 & 0 \\
+\quad unattributable & 87 & 0 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 Two findings follow, and both cut against the raw counts.
 
-The library whose default is the uncorrected $\chi^2$ --- \texttt{mlxtend},
-whose \texttt{mcnemar} signature is \texttt{(ary, corrected=True, exact=False)}
---- is reached by 2 calls. The default is dangerous in principle and nearly
-unreached in practice.
+The only McNemar library default that is reached by any defaulted call is
+\texttt{mlxtend}'s, whose \texttt{mcnemar} signature is \texttt{(ary,
+corrected=True, exact=False)}: an approximating test, though a
+continuity-corrected one rather than the uncorrected $\chi^2$ we measured above.
+It is reached by 2 calls. The other 2 calls that reach a library default reach
+\texttt{statsmodels}, whose \texttt{mcnemar} defaults to \texttt{exact=True} and
+therefore to the exact test. So of 405 defaulted McNemar calls, none reaches the
+uncorrected $\chi^2$ through a library default. We do not determine which of the
+37 own implementations without an exact-test trace compute it.
 
-Among the 316 own implementations, 279 carry traces of an exact test in the same
-file. Authors who needed McNemar did not trust the library default; they wrote
-the binomial tail themselves. That is the strongest available evidence that
-visibility drives behaviour: the same community that rewrote the exact test
-left the Wilcoxon default untouched, where the switch is a string value
+Among the 314 own implementations, 277 carry traces of an exact test in the same
+file. Authors who needed McNemar mostly did not rely on the library default.
+This is an association, not an identified effect: the traces are file-level
+keywords, and we do not observe which path any one call executed. What it shows
+is that the same community that rewrote the exact test left the Wilcoxon default
+comparatively untouched, where the switch is a string value
 \texttt{method='auto'} rather than a boolean named \texttt{exact}.
 
 Measured against the installed libraries: \texttt{scipy} 1.18.1 exposes
@@ -259,7 +269,8 @@ Measured against the installed libraries: \texttt{scipy} 1.18.1 exposes
 alternative='two-sided', method='auto')}; \texttt{statsmodels} 0.15.0 exposes
 \texttt{mcnemar(table, exact=True, correction=True)}, which is exact by default;
 \texttt{mlxtend} 0.25.0 exposes \texttt{mcnemar(ary, corrected=True,
-exact=False)}, which is not.
+exact=False)}, which is not, but the default it reaches is the corrected,
+not the uncorrected, $\chi^2$.
 
 \section{Can the record be audited}
 \label{sec:audit}
@@ -289,7 +300,9 @@ full texts, recovering 43 sentences that report a McNemar $\chi^2$ statistic and
 Recomputing the 43 statistic-bearing sentences against the asymptotic $p$ at one
 degree of freedom yields one decision reversal at $\alpha=0.05$ (Wilson 95\%
 interval on the reversal rate, $[0.004, 0.121]$), and 35 of 43 agree to within
-0.005, with a median absolute difference of 0.00033.
+0.005, with a median absolute difference of 0.00033. The unit here is the
+sentence: the 43 cluster in 16 papers, so a per-paper interval would be wider
+still ($1/16$, Wilson $[0.011, 0.283]$).
 
 We report one disagreement that is not explained by the path difference. One
 sentence gives $\chi^2=2.13$ with $p=0.001$; that $p$ is not attainable from this
@@ -304,13 +317,16 @@ Most of the remaining disagreement is the phenomenon of this paper rather than a
 error. One paper contributes 10 sentences and its largest discrepancy is 0.011;
 its methods section states that it used the exact McNemar test, so the reported
 $p$ is exact while the quoted statistic is $\chi^2$, and the two are not
-supposed to agree.
+supposed to agree. Eight of those ten sentences report a $p$ below the asymptotic
+value, which the exact path does not produce; we flag them as unresolved rather
+than fold them into the exact-path explanation.
 
 \subsection{What is actually missing}
 
 The 417 $p$-only sentences are where auditability fails. One hundred sixty-seven
 of them report $p<0.05$ in 107 papers, with neither a statistic nor a table, so
-no outside reader can recompute them. The reporting convention that makes a
+the reports omit the discordant counts an outside reader would need to recompute
+them. The reporting convention that makes a
 result checkable is not applied to the test family where the exact and
 asymptotic paths disagree most.
 
@@ -341,18 +357,20 @@ contingency-table designs (20{,}540) and path disagreement over all $b,c\le80$
 actually computes; this paper asks what a library default and a reporting format
 hide from a reader. \emph{Outcome}: the earlier audit counted promotion decisions
 flipped at one threshold; this paper counts realised type-I error per design and
-the significant sentences in the published record that no reader can recompute.
+the significant sentences in the published record that outside readers have to
+take on trust.
 The shared statistical fact --- the uncorrected $\chi^2$ path is one-sided
 anti-conservative --- is background here, not a new finding. What is new is the
 exposure estimate after resolving each call to its implementation (85.3\% naive
-McNemar default share collapses to 0.8\%) and the observation that the practically
+McNemar default share collapses to 0.4\%) and the observation that the practically
 exposed default is a string-valued \texttt{method='auto'}, which neither a
 call-site census nor the earlier audit measures.
 
 The three measurements agree on a claim narrower than the one the raw counts
-suggest. The uncorrected $\chi^2$ is a genuinely bad default, and the exact path
-is genuinely safe, but the danger is not where the call-site counts point. What
-practitioners absorb is a default whose path is hidden behind a string in a
+suggest. The uncorrected $\chi^2$ is genuinely dangerous as a path --- but no
+library default in this census computes it; the reachable McNemar default is the
+continuity-corrected one, and the exact path is genuinely safe. What the sampled
+code absorbs is a default whose path is hidden behind a string in a
 signature, not a boolean named \texttt{exact}. What the literature loses is not
 arithmetic but reportability.
 
@@ -389,11 +407,11 @@ Standard & Naive summary & With standard applied & Effect \\
 \midrule
 C1 attribution
   & McNemar default 85.3\%
-  & 0.8\% reach an approximating library
-  & $\times 102$ fewer \\
-  & Wilcoxon default 57.1\%
-  & 45.5\% reach scipy's \texttt{auto}
-  & $\times 1.3$ fewer \\
+  & 0.4\% reach an approximating library
+  & $\times 202$ fewer \\
+  & Wilcoxon default 54.7\%
+  & 48.9\% reach scipy's \texttt{auto}
+  & $\times 1.1$ fewer \\
 \midrule
 C2 path visibility
   & ``passes no precision argument''
@@ -415,16 +433,17 @@ C3 two summaries
 implementation it reaches: a definition in the same file, a library, or
 unattributable. Without this, a share of defaults measures how much code exists
 rather than how much approximation is reached. The measurement is cheap --- a
-file-level import and definition scan --- and it changes the McNemar reading from
-85.3\% to 0.8\%, while leaving the Wilcoxon reading at 45.5\%. A census reporting
-only the naive share would have named the wrong family.
+file-level import and definition scan after removing non-executable calls --- and it changes the McNemar reading from
+85.3\% to 0.4\%, while changing the Wilcoxon reading from 54.7\% to 48.9\%.
+A census reporting only the naive share would have named the wrong family.
 
 \textbf{C2 --- path visibility.} Report whether the default path is selected by a
 boolean named after the path (\texttt{exact=False}) or by a string value
 (\texttt{method='auto'}). These are different affordances. This census finds the
-boolean default nearly unreached (2 calls) and the string default reached by 402,
-and it finds 279 files in which authors wrote the exact binomial tail themselves
-rather than trust the boolean. The string's path is conditional: \texttt{auto}
+McNemar library defaults nearly unreached --- 2 calls to the approximating one
+and 2 to an exact one --- against 390 to the string default, and it finds 277
+files carrying traces of an exact binomial tail rather than reliance on the
+boolean. The string's path is conditional: \texttt{auto}
 resolves to the exact test for short samples without ties, so the call site
 does not reveal which computation actually ran. A census that pools the two does not state that
 contrast, which is the only predictive part of the result.
@@ -434,8 +453,8 @@ rate and the pooled rate separately. Our own first pass at the McNemar grid
 computed only the pooled first-type rate, obtained 0.0472 against a nominal 0.05,
 and we read that as showing the uncorrected $\chi^2$ was approximately calibrated.
 It is not: 8{,}687 of 20{,}540 designs exceed nominal, which is 42.3\%, and the worst is
-$6.7\times$ nominal. Pooling averages over designs whose weights differ by four
-orders of magnitude, so the pooled number can sit below nominal while most designs
+$6.7\times$ nominal. Pooling averages over designs whose weights differ by three
+orders of magnitude ($(n-1)^2$ over $n\le40$), so the pooled number can sit below nominal while most designs
 sit above it. This is the standard we failed first.
 
 We state these as reporting requirements, not as criticism of any particular
@@ -453,7 +472,8 @@ steps, none of which requires our corpora.
         \texttt{method='auto'}, so the default is a string, not a flag, and
         reading the signature is the only way to see it. Passing
         \texttt{method='exact'} is a one-word change and it is what
-        Section~\ref{sec:cost} measures as safe in every design we could test.
+        Section~\ref{sec:cost} measures as safe across every untied design
+        with $n \le 30$ that we tested.
   \item \textbf{For reading a paper.} A paired test is recomputable only if the
         discordant counts are reported. If a paper gives $\chi^2$ and $p$ but not
         $(b,c)$, the test is not checkable, and the honest reading is that the
@@ -471,12 +491,17 @@ Code search indexes only the default branch, caps each query at 1{,}000 results
 (McNemar alone returns 57{,}088), and we harvested the first 800 files per query
 rather than a random sample, so call shares describe a ranked prefix, not a
 population. Argument parsing is syntactic: a call whose path is decided by a
-variable set elsewhere is counted as default. Attribution is file-level, so a
+variable set elsewhere is counted as default. A token-level filter removes calls
+whose offset lies inside a string, docstring or comment (154 of 1{,}943), but it
+does not remove a real call that merely sits in dead code, nor recover one hidden
+behind an alias; both directions remain unmeasured. Attribution is file-level, so a
 file importing two libraries is assigned to one, and the exact-test traces that
-classify 279 own implementations are keyword evidence, not execution. The
+classify 277 own implementations are keyword evidence, not execution --- they can
+be false positives (an approximation body next to an unrelated \texttt{exact}
+token) and they include thin wrappers around a library call. The
 \texttt{scipy} call metadata records no sample size, and \texttt{method='auto'}
 selects the exact test only when $n \le 50$ and there are no ties or zeros; we
-therefore do not determine how many of the 402 calls that reach that default
+therefore do not determine how many of the 390 calls that reach that default
 actually ran the approximation. This bounds what the attribution can establish, not the
 measured type-I cost of either path. Of 1{,}495
 downloaded files, 91 could not be fetched and are counted as unattributable. The

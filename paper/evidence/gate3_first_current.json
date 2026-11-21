@@ -1,0 +1,78 @@
+{
+  "schema": "figure-trace-report/1",
+  "traces": [
+    {
+      "artifact_id": "tab:h0",
+      "verdict": "PASS",
+      "issues": [],
+      "advisories": [
+        "[CAPTION-COMPOSITE] caption_claim 复合，已原子分解为 4 条，需逐条判定：['Realised type-I error over all $2\\\\times2$ designs with $n\\\\le 40$\\n(20{,}540 designs, nominal $\\\\alpha=0.05$). The exact path stays within nominal,\\nwhich is a theorem', 'therefore also a check on the weights', 'the uncorrected\\npath exceeds it on 42.3\\\\% of designs', 'its pooled rate stays below nominal']",
+        "[CAPTION-PAIRED] caption_claim 已与稿件 label tab:h0 自己的 \\caption{} 对上"
+      ],
+      "covered_lines": [
+        "L40"
+      ]
+    },
+    {
+      "artifact_id": "tab:wilcoxon",
+      "verdict": "PASS",
+      "issues": [],
+      "advisories": [
+        "[CAPTION-COMPOSITE] caption_claim 复合，已原子分解为 2 条，需逐条判定：['Realised type-I error of the Wilcoxon signed-rank test, nominal\\n$\\\\alpha=0.05$. At $n=5$ the exact test has no rejection region at this level because its\\nsmallest attainable $p$ is 0.0625,', \"the normal approximation rejects on\\n6.25\\\\% of null outcomes. Across all $n$ the approximation's worst case is\\n1.25 times nominal, one order of magnitude below the $2\\\\times2$ case\"]",
+        "[CAPTION-PAIRED] caption_claim 已与稿件 label tab:wilcoxon 自己的 \\caption{} 对上"
+      ],
+      "covered_lines": [
+        "L167",
+        "L182"
+      ]
+    },
+    {
+      "artifact_id": "tab:attrib",
+      "verdict": "PASS",
+      "issues": [],
+      "advisories": [
+        "[CAPTION-COMPOSITE] caption_claim 复合，已原子分解为 4 条，需逐条判定：['Attribution of calls that pass no precision argument, restricted to\\nexecutable code (strings, docstrings', \"comments removed). The McNemar\\nheadline collapses: 314 of 405 are authors' own implementations\", \"only 2 reach\\na library whose default is an approximating test. The Wilcoxon default is\\nreached by 390 calls that resolve to \\\\texttt{scipy}'s \\\\texttt{method='auto'}\\n(or to \\\\texttt{pingouin}, which forwards to it), whose exact-or-asymptotic path\\ndepends on sample size\", 'is not visible at the call site']",
+        "[CAPTION-PAIRED] caption_claim 已与稿件 label tab:attrib 自己的 \\caption{} 对上"
+      ],
+      "covered_lines": [
+        "L224",
+        "L51"
+      ]
+    },
+    {
+      "artifact_id": "tab:census",
+      "verdict": "PASS",
+      "issues": [],
+      "advisories": [
+        "[CAPTION-COMPOSITE] caption_claim 复合，已原子分解为 5 条，需逐条判定：['Three minimum reporting standards for a call-site census,', 'what each\\nchanges. The same measurements are summarised twice: once in the form a census\\nusually reports,', 'once with the standard applied. C1 moves the McNemar share\\nby two orders of magnitude', 'barely moves the Wilcoxon share, so a census that\\nreports only the naive share does not say which family is exposed. C2\\nrecords the affordance each default presents. C3 shows a pooled rate sitting\\nbelow nominal', '42.3\\\\% of designs sit above it']",
+        "[CAPTION-PAIRED] caption_claim 已与稿件 label tab:census 自己的 \\caption{} 对上"
+      ],
+      "covered_lines": [
+        "L395",
+        "L480"
+      ]
+    }
+  ],
+  "untraced": [],
+  "overrides": [],
+  "unresolved_from_first_gate": [],
+  "prior_trustworthy": null,
+  "blocked": false,
+  "verdict": "PASS",
+  "external_facts": {
+    "schema": "external-fact-report/1",
+    "rows": [],
+    "blocked": false,
+    "verdict_counts": {
+      "SELF_CONTRADICTED": 0,
+      "CONFLICT": 0,
+      "REFUTED": 0,
+      "UNVERIFIED": 0,
+      "SUPPORTED": 0
+    },
+    "block_reasons": [],
+    "scope_note": "本槽只判「外部事实有没有被核过、核的结果对不对」，不判该事实本身"
+  },
+  "block_reasons": [],
+  "note": "本闸只判溯源与叙事对不对；视觉渲染合规（10 条 checklist）见 .agent-memory/research/figure_verification_skill.md"
+}

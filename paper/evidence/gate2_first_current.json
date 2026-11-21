@@ -1,0 +1,185 @@
+{
+  "schema": "experiment-provenance-report/1",
+  "intake_mode": "run_experiments",
+  "experiments_seen": [
+    "E-epmc",
+    "E-grid",
+    "E-h0",
+    "E-harvest",
+    "E-wil"
+  ],
+  "claims": [
+    {
+      "claim_id": "C-abstract-exact",
+      "text": "the exact path stays within nominal in all 20{,}540",
+      "verdict": "ALIGNED",
+      "detail": "claim 挂在实验 ['E-h0'] 上，log/config/env/artifact/status 齐全",
+      "experiment_ids": [
+        "E-h0"
+      ],
+      "locator": "L41"
+    },
+    {
+      "claim_id": "C-abstract-wil",
+      "text": "where the exact test has no rejection region",
+      "verdict": "ALIGNED",
+      "detail": "claim 挂在实验 ['E-wil'] 上，log/config/env/artifact/status 齐全",
+      "experiment_ids": [
+        "E-wil"
+      ],
+      "locator": "L44"
+    },
+    {
+      "claim_id": "C-enumerate",
+      "text": "We enumerate all $(n, r_1, c_1)$ with $n \\le 40$, giving 20{,}540 designs",
+      "verdict": "ALIGNED",
+      "detail": "claim 挂在实验 ['E-h0'] 上，log/config/env/artifact/status 齐全",
+      "experiment_ids": [
+        "E-h0"
+      ],
+      "locator": "L110"
+    },
+    {
+      "claim_id": "C-tab-h0",
+      "text": "The exact path stays within nominal, which is a theorem and therefore also a check on the weights",
+      "verdict": "ALIGNED",
+      "detail": "claim 挂在实验 ['E-h0'] 上，log/config/env/artifact/status 齐全",
+      "experiment_ids": [
+        "E-h0"
+      ],
+      "locator": "L125"
+    },
+    {
+      "claim_id": "C-mc-dir",
+      "text": "and it is consistent across all disagreements in both comparisons",
+      "verdict": "ALIGNED",
+      "detail": "claim 挂在实验 ['E-grid'] 上，log/config/env/artifact/status 齐全",
+      "experiment_ids": [
+        "E-grid"
+      ],
+      "locator": "L152"
+    },
+    {
+      "claim_id": "C-wil-tab",
+      "text": "At $n=5$ the exact test has no rejection region at this level because its smallest attainable $p$ is 0.0625",
+      "verdict": "ALIGNED",
+      "detail": "claim 挂在实验 ['E-wil'] 上，log/config/env/artifact/status 齐全",
+      "experiment_ids": [
+        "E-wil"
+      ],
+      "locator": "L167"
+    },
+    {
+      "claim_id": "C-wil-worst",
+      "text": "Across all $n$ the approximation's worst case is 1.25 times nominal, one order of magnitude below the $2\\times2$ case",
+      "verdict": "ALIGNED",
+      "detail": "claim 挂在实验 ['E-wil'] 上，log/config/env/artifact/status 齐全",
+      "experiment_ids": [
+        "E-wil"
+      ],
+      "locator": "L169"
+    },
+    {
+      "claim_id": "C-wil-flip",
+      "text": "Across all $n$ the two paths disagree on 1{,}296 outcomes, all toward rejection",
+      "verdict": "ALIGNED",
+      "detail": "claim 挂在实验 ['E-wil'] 上，log/config/env/artifact/status 齐全",
+      "experiment_ids": [
+        "E-wil"
+      ],
+      "locator": "L186"
+    },
+    {
+      "claim_id": "C-calls",
+      "text": "downloaded 1{,}495 distinct Python files, and parsed 1{,}943 calls",
+      "verdict": "ALIGNED",
+      "detail": "claim 挂在实验 ['E-harvest'] 上，log/config/env/artifact/status 齐全",
+      "experiment_ids": [
+        "E-harvest"
+      ],
+      "locator": "L203"
+    },
+    {
+      "claim_id": "C-excl",
+      "text": "The screening excluded 437 $k\\times k$ tables and 2 tables whose columns carry different sample sizes",
+      "verdict": "ALIGNED",
+      "detail": "claim 挂在实验 ['E-epmc'] 上，log/config/env/artifact/status 齐全",
+      "experiment_ids": [
+        "E-epmc"
+      ],
+      "locator": "L282"
+    },
+    {
+      "claim_id": "C-fp",
+      "text": "candidates were checked against the source text and all were false positives",
+      "verdict": "ALIGNED",
+      "detail": "claim 挂在实验 ['E-epmc'] 上，log/config/env/artifact/status 齐全",
+      "experiment_ids": [
+        "E-epmc"
+      ],
+      "locator": "L284"
+    },
+    {
+      "claim_id": "C-flip",
+      "text": "that $p$ is not attainable from this statistic, whose correct value is 0.144",
+      "verdict": "ALIGNED",
+      "detail": "claim 挂在实验 ['E-epmc'] 上，log/config/env/artifact/status 齐全",
+      "experiment_ids": [
+        "E-epmc"
+      ],
+      "locator": "L308"
+    },
+    {
+      "claim_id": "C-repro",
+      "text": "All numbers in this paper are regenerated from raw data by scripts in the",
+      "verdict": "ALIGNED",
+      "detail": "claim 挂在实验 ['E-h0', 'E-wil', 'E-grid', 'E-harvest', 'E-epmc'] 上，log/config/env/artifact/status 齐全",
+      "experiment_ids": [
+        "E-h0",
+        "E-wil",
+        "E-grid",
+        "E-harvest",
+        "E-epmc"
+      ],
+      "locator": "L529"
+    },
+    {
+      "claim_id": "C-lit-absence",
+      "text": "43 sentences report a $\\chi^2$ statistic",
+      "verdict": "ALIGNED",
+      "detail": "kind=literature：声明里显式记为文献/缺席声明（不强求实验关联，但已对账稿件原文）",
+      "experiment_ids": [],
+      "locator": "L58"
+    }
+  ],
+  "undeclared_claims": [],
+  "overrides": [],
+  "unresolved_from_first_gate": [],
+  "prior_trustworthy": null,
+  "verdict_counts": {
+    "ALIGNED": 14,
+    "OVERSTATED": 0,
+    "NOT_SUPPORTED_BY_PROVENANCE": 0,
+    "PROVENANCE_INSUFFICIENT": 0,
+    "OVERRIDDEN": 0
+  },
+  "blocked": false,
+  "verdict": "PASS",
+  "external_facts": {
+    "schema": "external-fact-report/1",
+    "rows": [],
+    "blocked": false,
+    "verdict_counts": {
+      "SELF_CONTRADICTED": 0,
+      "CONFLICT": 0,
+      "REFUTED": 0,
+      "UNVERIFIED": 0,
+      "SUPPORTED": 0
+    },
+    "block_reasons": [],
+    "scope_note": "本槽只判「外部事实有没有被核过、核的结果对不对」，不判该事实本身"
+  },
+  "external_fact_blocked_claims": [],
+  "block_reasons": [],
+  "scope_note": "本闸只判 provenance 对不对，不评判实验本身对错（沿用 ARS 完整性门的边界）；外部事实只判「有没有被核过、核的结果对不对」，不判事实本身"
+}

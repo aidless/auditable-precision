@@ -1,7 +1,7 @@
 {
  "schema": "artifact-manifest/1",
  "root": "exactness-audit",
- "generated_at": "2026-11-21T0048Z",
+ "generated_at": "2026-11-21T0053Z",
  "note": "SHA-256 of every self-generated file needed to regenerate the paper's numbers. Excluded: third-party downloads (data/pmc/*.xml full texts, data/callsites/raw/*.py vendored sources, GitHub code-search pages), compiled LaTeX intermediates, and this manifest. Their id lists and derived summaries are included.",
  "files": [
   {
@@ -318,6 +318,11 @@
    "path": "reports/07-epmc-2000.md",
    "bytes": 3162,
    "sha256": "403f73fbc80cf6e9938252aefcfbe08d676b1b4fb36192183b9fafd762312971"
+  },
+  {
+   "path": "reports/14-noncode-filter.md",
+   "bytes": 4407,
+   "sha256": "86eabfff581110762486304e96b7ced759452ddcf453d641e4cae0b2ead9093c"
   },
   {
    "path": "scanner/analyze_epmc.py",

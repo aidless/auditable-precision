@@ -1,0 +1,13 @@
+source: local rejection archive, ~/arxiv-publication/rejection-overlap-audit-20261027/
+        rejected-meta/rejected_papers.json (read 2026-11-22)
+
+record for the earlier audit cited as {prior-gate-audit}:
+  submission_id  submit/8283943
+  decision       hard
+  rejected_at    2026-10-27
+  title          "The Name Is the Contract: A Promotion Gate Called mcnemar exact Is Not
+                  Exact -- and, Against the Two-Sided Exact Reference, Every Flip Favors
+                  Promotion"
+
+reading: the manuscript cites this work by submission record because a hard rejection
+means no arXiv identifier was ever issued; the archive contains no arXiv id for it.

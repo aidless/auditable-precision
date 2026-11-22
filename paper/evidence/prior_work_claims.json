@@ -1,0 +1,47 @@
+[
+ {
+  "id": "X1",
+  "work": "Nuijten et al. (2016)",
+  "verdict": "confirmed",
+  "fragment_in_paper": true,
+  "evidence_file": "nuijten2016_crossref.txt",
+  "evidence_present": true,
+  "note": "Crossref: the title, journal and pages are a real record (DOI 10.3758/s13428-015-0664-2); the citation year is the issue year while Crossref's is the online-first year"
+ },
+ {
+  "id": "X2",
+  "work": "warrant (software)",
+  "verdict": "confirmed",
+  "fragment_in_paper": true,
+  "evidence_file": "warrant_implements_statcheck.txt",
+  "evidence_present": true,
+  "note": "the vendored file exposes p_t/p_f/p_chi2/p_z/p_r plus a statcheck() entry point and a note on statcheck's best-known false positive, so the attribution rests on the code rather than on the library's name"
+ },
+ {
+  "id": "X3",
+  "work": "McNemar (1947)",
+  "verdict": "confirmed",
+  "fragment_in_paper": true,
+  "evidence_file": "mcnemar1947_crossref.txt",
+  "evidence_present": true,
+  "note": "Crossref: Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages, 1947 (DOI 10.1007/bf02295996)"
+ },
+ {
+  "id": "X4",
+  "work": "Yates (1934)",
+  "verdict": "confirmed",
+  "fragment_in_paper": true,
+  "evidence_file": "yates1934_crossref.txt",
+  "evidence_present": true,
+  "note": "Crossref: Contingency Tables Involving Small Numbers and the chi2 Test, 1934 (DOI 10.2307/2983604), the note that introduced the correction"
+ },
+ {
+  "id": "X5",
+  "work": "earlier audit (submission 8283943)",
+  "verdict": "confirmed",
+  "fragment_in_paper": true,
+  "evidence_file": "earlier_audit_8283943.txt",
+  "evidence_present": true,
+  "note": "the rejection archive's rejected_papers.json carries submission_id submit/8283943 with a 2026-10-27 hard decision; the manuscript cites it because a hard-rejected submission has no arXiv identifier"
+ }
+]

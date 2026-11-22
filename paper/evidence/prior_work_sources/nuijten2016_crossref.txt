@@ -1,0 +1,10 @@
+source: Crossref (domain_search engine=crossref), queried 2026-11-22
+query: The prevalence of statistical reporting errors in psychology 1985-2013 Nuijten
+
+hit: "The prevalence of statistical reporting errors in psychology (1985-2013)"
+     DOI 10.3758/s13428-015-0664-2, record year 2015 (online first; the journal
+     issue is Behavior Research Methods 48(4), 1205-1226, 2016)
+
+reading: the bibliography's title, journal, volume, issue and pages match a real
+record; the year in the citation is the issue year, the Crossref record year is the
+online-first year. This is the paper that introduced statcheck.

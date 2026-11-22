@@ -1,0 +1,10 @@
+source: Crossref (domain_search engine=crossref), queried 2026-11-22
+
+hit: "Note on the Sampling Error of the Difference Between Correlated Proportions or
+     Percentages", DOI 10.1007/bf02295996, 1947
+
+reading: the bibliography's author, year, title and venue (Psychometrika 12(2),
+153-157) match a real record. A companion note from the same author in 1948 on the
+"Correction for Continuity" also exists (DOI 10.1007/bf02289261), which is the
+correction the manuscript attributes to Yates 1934 rather than to McNemar -- the
+manuscript does not claim otherwise, so no change.

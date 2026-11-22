@@ -1,0 +1,8 @@
+source: Crossref (domain_search engine=crossref), queried 2026-11-22
+
+hit: "Contingency Tables Involving Small Numbers and the chi2 Test",
+     DOI 10.2307/2983604, 1934
+
+reading: the bibliography's author, year, title and venue (Journal of the Royal
+Statistical Society 1(2), 217-235) match a real record. The manuscript uses it to
+name the continuity correction, which is what this note introduced.

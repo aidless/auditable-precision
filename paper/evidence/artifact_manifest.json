@@ -185,6 +185,36 @@
    "sha256": "9c5e4445d8624d5a65c6c44ba806b4ec16b1027def9d2779dc687002a1e3d448"
   },
   {
+   "path": "paper/evidence/prior_work_claims.json",
+   "bytes": 1836,
+   "sha256": "76dbb47c95e287e1e96be54000eef94c7272a1efa104fb6b0a180787c2527fe6"
+  },
+  {
+   "path": "paper/evidence/prior_work_sources/earlier_audit_8283943.txt",
+   "bytes": 667,
+   "sha256": "1fd062c7386d0b96d53cfe6bb265474a49d2af73572828769a546b9143e809bd"
+  },
+  {
+   "path": "paper/evidence/prior_work_sources/mcnemar1947_crossref.txt",
+   "bytes": 578,
+   "sha256": "f359666c2561f849f23954e0ccf07839956d93490d8268186e2387e6b2c222ae"
+  },
+  {
+   "path": "paper/evidence/prior_work_sources/nuijten2016_crossref.txt",
+   "bytes": 610,
+   "sha256": "5f1ba14eede5f1e4137f2a4b7aba5944538969e10a95cf5b063ed918fb8500c4"
+  },
+  {
+   "path": "paper/evidence/prior_work_sources/warrant_implements_statcheck.txt",
+   "bytes": 1248,
+   "sha256": "0c1b7b63669170e1f94d580e41c1d37ac216ac68b92bad4b2010f8a1290aa107"
+  },
+  {
+   "path": "paper/evidence/prior_work_sources/yates1934_crossref.txt",
+   "bytes": 401,
+   "sha256": "3cf9a9e5fe0942511d6e046768f22030bb8902a035efe730dc781ec33b54229e"
+  },
+  {
    "path": "paper/evidence/provenance_declaration_exactness.json",
    "bytes": 7976,
    "sha256": "ef989af06088d5a449c26d90ae35df6d5979c279366f3ded5ea4d953f16d052e"
@@ -273,6 +303,11 @@
    "path": "paper/main.tex",
    "bytes": 29509,
    "sha256": "036cfb4e1648b6cf518137f72a61cc610da3428cb1a49b191cb0576bf7ec01ef"
+  },
+  {
+   "path": "paper/prior_work_claims.py",
+   "bytes": 4743,
+   "sha256": "582ca89819e1b722079c34bfd4566770a6712dbed1e2954075c184ca1ba4c68d"
   },
   {
    "path": "paper/tmlr.bst",

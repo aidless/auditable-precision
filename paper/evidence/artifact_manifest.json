@@ -1,7 +1,7 @@
 {
  "schema": "artifact-manifest/1",
  "root": "exactness-audit",
- "generated_at": "2026-11-21T0053Z",
+ "generated_at": "2026-11-22T09:30Z",
  "note": "SHA-256 of every self-generated file needed to regenerate the paper's numbers. Excluded: third-party downloads (data/pmc/*.xml full texts, data/callsites/raw/*.py vendored sources, GitHub code-search pages), compiled LaTeX intermediates, and this manifest. Their id lists and derived summaries are included.",
  "files": [
   {
@@ -131,18 +131,18 @@
   },
   {
    "path": "paper/audit_numbers.py",
-   "bytes": 11224,
-   "sha256": "f742f4909c68c977c624a9f052b6a68100373b93ebe28e1043631fe19faa07d8"
+   "bytes": 29137,
+   "sha256": "54a52fec601c4bd4c8c8bd84cc6ef9e43a4975fb0885de9fc34d4f0eebff5ea8"
   },
   {
    "path": "paper/evidence/exactness-src.tar.gz.sha256",
    "bytes": 87,
-   "sha256": "4d489636b32cfb66662e4d670c1c836a139c875181329d9b78a269deb965b345"
+   "sha256": "e3849e364c93d4ea098dec567919afba6664b4b456499c3ebb3b823ab8c77958"
   },
   {
    "path": "paper/evidence/exactness-src.zip.sha256",
    "bytes": 84,
-   "sha256": "20bfb4e1bcf8128e329adddcf5715f6af589d937b8bc169c87c0913f6b32fe22"
+   "sha256": "a8456b73985075328979d1d1d509d9a0866007a18f0c7a2701a10ade994607fc"
   },
   {
    "path": "paper/evidence/figure_trace_manifest_exactness.json",
@@ -271,8 +271,8 @@
   },
   {
    "path": "paper/main.tex",
-   "bytes": 29137,
-   "sha256": "db2364f4bf7c368f63c135cafd5e6accb723ecefd56129bc6043bec534511dba"
+   "bytes": 29509,
+   "sha256": "036cfb4e1648b6cf518137f72a61cc610da3428cb1a49b191cb0576bf7ec01ef"
   },
   {
    "path": "paper/tmlr.bst",
@@ -323,6 +323,11 @@
    "path": "reports/14-noncode-filter.md",
    "bytes": 4407,
    "sha256": "86eabfff581110762486304e96b7ced759452ddcf453d641e4cae0b2ead9093c"
+  },
+  {
+   "path": "reports/15-number-coverage.md",
+   "bytes": 4358,
+   "sha256": "6ff07f4ac69a7d0b33fb10255c7d846f748e1d5919d5a125f6392d7d65e1b341"
   },
   {
    "path": "scanner/analyze_epmc.py",

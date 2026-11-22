@@ -537,7 +537,12 @@ accompanying archive, prepared for release under the MIT license at commit
 (sentence audit), and \texttt{scanner/census\_checklist.py}
 (Table~\ref{tab:census}). Each script carries a \texttt{--selftest} with
 positive and negative controls; the checklist's controls assert that the three
-standards are not idle, i.e.\ that each one moves the reading. The sentence-level recomputation borrows the parsing
+standards are not idle, i.e.\ that each one moves the reading.
+\texttt{paper/audit\_numbers.py} then pins every printed figure to the
+artefact that produces it at the precision the text prints, table cells
+included, and reports coverage over all the numbers the manuscript prints: a
+number with no artefact behind it and no declared reason fails the audit, so
+the sentence above is a checked claim rather than a description of intent. The sentence-level recomputation borrows the parsing
 approach of \citet{warrant}, which implements the statcheck method of
 \citet{nuijten2016}.
 

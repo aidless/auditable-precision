@@ -301,8 +301,8 @@
   },
   {
    "path": "paper/main.tex",
-   "bytes": 29509,
-   "sha256": "036cfb4e1648b6cf518137f72a61cc610da3428cb1a49b191cb0576bf7ec01ef"
+   "bytes": 29495,
+   "sha256": "8bcd4bd4a7ef920c73f101b499bfec65df5d40030bf655a0f218beb72dd2a3cf"
   },
   {
    "path": "paper/prior_work_claims.py",

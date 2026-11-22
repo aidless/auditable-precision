@@ -554,6 +554,19 @@ def main():
         f["at.mc.default.share"] = 0.90  # 85.3 -> 90.0 must also move
         _, _, _, _, litbad3, _ = coverage(fact_table=f)
         assert litbad3, "the abstract's headline share is not actually pinned"
+        # A table that grows a row the map does not know must be refused.  The
+        # check has to iterate what the paper prints, not what the expectations
+        # hold: iteration driven by the expectation table cannot notice a new
+        # row (decalage shipped that shape until its sixteen-row table met a map
+        # of nine).  Backslashes are built, not escaped, so this stays readable.
+        BS = chr(92)
+        txt0 = Path(PAPER).read_text()
+        head, rest = txt0.split(BS + "bottomrule", 1)
+        phantom = ("phantom path & 0.0311 & 5 & 0.9" + BS + "% & 0.077 "
+                   + BS * 2 + "\n")
+        grown = head + phantom + BS + "bottomrule" + rest
+        grown_bad = table_cells(grown, facts())[0]
+        assert any(b[3] == "row has numbers but no spec" for b in grown_bad), grown_bad
         # and a manuscript that prints 42.8% instead of 42.3% must fail too
         txt = Path(PAPER).read_text().replace("42.3\\%", "42.8\\%", 1)
         _, _, _, und3, _, _ = coverage(paper_text=txt, fact_table=facts())

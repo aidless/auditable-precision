@@ -131,8 +131,8 @@
   },
   {
    "path": "paper/audit_numbers.py",
-   "bytes": 29137,
-   "sha256": "54a52fec601c4bd4c8c8bd84cc6ef9e43a4975fb0885de9fc34d4f0eebff5ea8"
+   "bytes": 29956,
+   "sha256": "4307e66367eae6824aef1084e41908c3a55ca2a5ba2354c6ad7761422f02e5b4"
   },
   {
    "path": "paper/evidence/exactness-src.tar.gz.sha256",

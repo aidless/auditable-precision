@@ -24,16 +24,22 @@ minute of CPU per script.
 
 ## Reproduce every number
 
+Requirements: Python 3.12 and `numpy` + `scipy` (`pip install numpy scipy`).
+Recorded run environment is in `paper/evidence/runs/environment.txt`
+(Python 3.12.3, numpy 2.5.2, scipy 1.18.1). No GPU, no network, under a minute.
+
 The manuscript's numbers are regenerated from raw data by one command:
 
 ```bash
 cd exactness-audit
-python3 paper/audit_numbers.py            # 57 checks, exits 1 on any mismatch
+python3 paper/audit_numbers.py            # 103 checks, exits 1 on any mismatch
 ```
 
 It prints `VERDICT: all manuscript numbers reproduced from raw data` when every
-figure in the paper matches the artifact it came from. `python3
-paper/audit_numbers.py --selftest` injects four known-bad values and confirms
+figure in the paper matches the artifact it came from. The same run also pins
+56 printed literals and reports coverage (95 of 135 printed numbers backed by
+an artifact, 40 declared as notation, 0 undeclared). `python3
+paper/audit_numbers.py --selftest` injects known-bad values and confirms
 the checker rejects them.
 
 ## Regenerate the artifacts
@@ -57,7 +63,9 @@ downloads are not shipped:
 - **Call-site harvest** (`scanner/exposure.py`): GitHub code search indexes only
   the default branch and caps each query at 1,000 results, so the sample is a
   ranked prefix rather than a random sample. The harvested id lists and the
-  judged call table are in `data/callsites/`.
+  judged call table are in `data/callsites/`; the one code-search page the
+  number audit reads (`search_mcnemar_p1.json`, for the 57,088 total) is
+  shipped, the other 29 pages are working intermediates and are not.
 - **Sentence scan** (`scanner/scan_mcnemar_epmc.py`): Europe PMC full texts,
   2,000 of 21,365 matching papers, with 55 network failures recorded as data.
   Per-paper records are in `data/epmc_mcnemar.jsonl`; the aggregate is
@@ -85,7 +93,7 @@ python3 scripts/research_failure_mode_gate.py \
   --root . --json-out /tmp/g1.json
 ```
 
-`paper/evidence/artifact_manifest.json` records the SHA-256 of all 72
+`paper/evidence/artifact_manifest.json` records the SHA-256 of all 80
 self-generated files. Third-party downloads (full texts, vendored repository
 sources) are excluded; their id lists and derived summaries are included.
 

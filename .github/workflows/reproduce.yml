@@ -1,0 +1,24 @@
+name: reproduce
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  numbers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy
+      - name: manuscript numbers reproduce from raw data
+        run: python3 paper/audit_numbers.py
+      - name: the checker rejects injected bad values
+        run: python3 paper/audit_numbers.py --selftest
+      - name: each enumeration's own assertions hold
+        run: |
+          for s in h0_rate wilcoxon_h0 compare inventory; do
+            python3 "scanner/$s.py" --selftest
+          done

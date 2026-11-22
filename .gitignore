@@ -45,3 +45,17 @@ paper/main.aux
 paper/main.log
 paper/main.out
 paper/main.pdf
+
+# The one code-search page the number audit reads; every other search_* page is
+# a working intermediate and stays out of the repository.
+!data/callsites/search_mcnemar_p1.json
+# session backups and build intermediates
+*.bak-*
+paper/evidence/.bak-*/
+paper/main.bbl
+paper/main.blg
+paper/main.fdb_latexmk
+paper/main.fls
+paper/main.synctex.gz
+texput.log
+data/fetch1000.log

@@ -71,7 +71,7 @@
     },
     {
       "claim_id": "C-wil-worst",
-      "text": "Across all $n$ the approximation's worst case is 1.25 times nominal, one order of magnitude below the $2\\times2$ case",
+      "text": "Across all $n$ the approximation's worst case is 1.25 times nominal, about a factor of $5.3$ below the $2\\times2$ case's $6.7$ times",
       "verdict": "ALIGNED",
       "detail": "claim 挂在实验 ['E-wil'] 上，log/config/env/artifact/status 齐全",
       "experiment_ids": [
@@ -87,7 +87,7 @@
       "experiment_ids": [
         "E-wil"
       ],
-      "locator": "L186"
+      "locator": "L187"
     },
     {
       "claim_id": "C-calls",
@@ -97,7 +97,7 @@
       "experiment_ids": [
         "E-harvest"
       ],
-      "locator": "L203"
+      "locator": "L204"
     },
     {
       "claim_id": "C-excl",
@@ -107,7 +107,7 @@
       "experiment_ids": [
         "E-epmc"
       ],
-      "locator": "L282"
+      "locator": "L283"
     },
     {
       "claim_id": "C-fp",
@@ -117,7 +117,7 @@
       "experiment_ids": [
         "E-epmc"
       ],
-      "locator": "L284"
+      "locator": "L285"
     },
     {
       "claim_id": "C-flip",
@@ -127,7 +127,7 @@
       "experiment_ids": [
         "E-epmc"
       ],
-      "locator": "L308"
+      "locator": "L309"
     },
     {
       "claim_id": "C-repro",
@@ -141,7 +141,7 @@
         "E-harvest",
         "E-epmc"
       ],
-      "locator": "L529"
+      "locator": "L530"
     },
     {
       "claim_id": "C-lit-absence",

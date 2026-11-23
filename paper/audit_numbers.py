@@ -124,6 +124,7 @@ def facts():
         f["w.n%d.exact" % n] = row["exact"]
         f["w.n%d.approx" % n] = row["approx"]
         f["w.n%d.ratio" % n] = row["approx"] / w["alpha"]
+    f["wil.over_h0_factor"] = round(f["h0.worst.raw.ratio"] / f["w.n5.ratio"], 1)
     for lo, hi in ((11, 20), (21, 30)):
         rows = [r for r in w["per_n"] if lo <= r["n"] <= hi]
         f["w.r%d.exact.lo" % lo] = min(r["exact"] for r in rows)
@@ -178,6 +179,7 @@ def pins():
     pin("h0 pooled exact",           "h0.pooled.exact", "0.0187")
     pin("h0 pooled yates",           "h0.pooled.yates", "0.0107")
     pin("h0 worst ratio",            "h0.worst.raw.ratio", "6.7")
+    pin("wilcoxon over h0 factor",   "wil.over_h0_factor", "5.3")
     pin("h0 yates worst ratio",      "h0.worst.yates.ratio", "1.1")
     pin("h0 worst design value",     "h0.worst.raw", "0.333")
     pin_derived("at mcnemar share",  "at.mc.default.share", 100.0, "85.3")

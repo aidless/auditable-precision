@@ -40,7 +40,7 @@
     "script": "exactness-audit/scanner/wilcoxon_h0.py",
     "hash": "07c0e6109cd913c9a98a4b3cac0575848af11389c8a0a9f904f785b9b4c2588d"
    },
-   "caption_claim": "Realised type-I error of the Wilcoxon signed-rank test, nominal\n$\\alpha=0.05$. At $n=5$ the exact test has no rejection region at this level because its\nsmallest attainable $p$ is 0.0625, while the normal approximation rejects on\n6.25\\% of null outcomes. Across all $n$ the approximation's worst case is\n1.25 times nominal, one order of magnitude below the $2\\times2$ case.",
+   "caption_claim": "Realised type-I error of the Wilcoxon signed-rank test, nominal\n$\\alpha=0.05$. At $n=5$ the exact test has no rejection region at this level because its\nsmallest attainable $p$ is 0.0625, while the normal approximation rejects on\n6.25\\% of null outcomes. Across all $n$ the approximation's worst case is\n1.25 times nominal, about a factor of $5.3$ below the $2\\times2$ case's\n$6.7$ times.",
    "supported_manuscript_claims": [
     "its smallest attainable $p$ is 0.0625",
     "Across all $n$ the two paths disagree on 1{,}296 outcomes, all toward rejection"

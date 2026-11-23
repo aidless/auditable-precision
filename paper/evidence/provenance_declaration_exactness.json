@@ -1,198 +1,198 @@
 {
-  "schema": "experiment-provenance-declaration/1",
-  "paper": "exactness-audit/paper/main.tex",
-  "experiment_intake_declaration": {
-    "mode": "run_experiments",
-    "note": "All three enumeration scanners were executed three times on 2026-11-17 with byte-identical output digests. The harvest and the Europe PMC scan are network measurements; the harvest was run once and the scan is resumable, with per-paper network failures recorded as data."
+ "schema": "experiment-provenance-declaration/1",
+ "paper": "exactness-audit/paper/main.tex",
+ "experiment_intake_declaration": {
+  "mode": "run_experiments",
+  "note": "All three enumeration scanners were executed three times on 2026-11-17 with byte-identical output digests. The harvest and the Europe PMC scan are network measurements; the harvest was run once and the scan is resumable, with per-paper network failures recorded as data."
+ },
+ "experiments": [
+  {
+   "id": "E-h0",
+   "desc": "Enumerate every 2x2 design with n<=40 under a hypergeometric null and compute realised type-I error for exact, Yates and uncorrected paths",
+   "log": "exactness-audit/paper/evidence/run-logs/h0_rate_run1.log",
+   "config": "exactness-audit/paper/evidence/runs/config_h0_rate.json",
+   "env": "exactness-audit/paper/evidence/runs/environment.txt",
+   "artifact": "exactness-audit/data/h0_rate_40.json",
+   "runs": 3,
+   "baseline": "the exact conditional path is the reference: its realised level is a theorem and must not exceed nominal",
+   "status": "completed 2026-11-17; 3 repeats byte-identical (sha256 5f522f66455f28a...)",
+   "digests": [
+    "5f522f66455f28ac8fc8f3cd097f8685d2cbaf30e4b50f8107bd059d3aa138bf",
+    "5f522f66455f28ac8fc8f3cd097f8685d2cbaf30e4b50f8107bd059d3aa138bf",
+    "5f522f66455f28ac8fc8f3cd097f8685d2cbaf30e4b50f8107bd059d3aa138bf"
+   ]
   },
-  "experiments": [
-    {
-      "id": "E-h0",
-      "desc": "Enumerate every 2x2 design with n<=40 under a hypergeometric null and compute realised type-I error for exact, Yates and uncorrected paths",
-      "log": "exactness-audit/paper/evidence/run-logs/h0_rate_run1.log",
-      "config": "exactness-audit/paper/evidence/runs/config_h0_rate.json",
-      "env": "exactness-audit/paper/evidence/runs/environment.txt",
-      "artifact": "exactness-audit/data/h0_rate_40.json",
-      "runs": 3,
-      "baseline": "the exact conditional path is the reference: its realised level is a theorem and must not exceed nominal",
-      "status": "completed 2026-11-17; 3 repeats byte-identical (sha256 5f522f66455f28a...)",
-      "digests": [
-        "5f522f66455f28ac8fc8f3cd097f8685d2cbaf30e4b50f8107bd059d3aa138bf",
-        "5f522f66455f28ac8fc8f3cd097f8685d2cbaf30e4b50f8107bd059d3aa138bf",
-        "5f522f66455f28ac8fc8f3cd097f8685d2cbaf30e4b50f8107bd059d3aa138bf"
-      ]
-    },
-    {
-      "id": "E-wil",
-      "desc": "Compute the exact signed-rank null by convolution and compare with the normal approximation for n=4..30",
-      "log": "exactness-audit/paper/evidence/run-logs/wilcoxon_run1.log",
-      "config": "exactness-audit/paper/evidence/runs/config_wilcoxon.json",
-      "env": "exactness-audit/paper/evidence/runs/environment.txt",
-      "artifact": "exactness-audit/data/wilcoxon_h0_30.json",
-      "runs": 3,
-      "baseline": "the exact path is the reference; group=1 selftest reproduces the baseline output byte-for-byte",
-      "status": "completed 2026-11-17; 3 repeats byte-identical (sha256 bc0b3b0dfae11af...)",
-      "digests": [
-        "bc0b3b0dfae11af2081abdfcced15b0d7edd0acd43b6698091bb35c9d9e3688e",
-        "bc0b3b0dfae11af2081abdfcced15b0d7edd0acd43b6698091bb35c9d9e3688e",
-        "bc0b3b0dfae11af2081abdfcced15b0d7edd0acd43b6698091bb35c9d9e3688e"
-      ]
-    },
-    {
-      "id": "E-grid",
-      "desc": "Compare exact, Yates and uncorrect McNemar decisions over all b,c<=80",
-      "log": "exactness-audit/paper/evidence/run-logs/compare_run1.log",
-      "config": "exactness-audit/paper/evidence/runs/config_compare.json",
-      "env": "exactness-audit/paper/evidence/runs/environment.txt",
-      "artifact": "exactness-audit/data/mcnemar_grid.csv",
-      "runs": 3,
-      "baseline": "the exact path is the reference; selftest checks a known b=0,c=4 disagreement",
-      "status": "completed 2026-11-17; 3 repeats byte-identical (sha256 96d9c977fb85fc8...)",
-      "digests": [
-        "96d9c977fb85fc886ce25cb91022b6e2c958ddb8ba159537783cfaf850538b7f",
-        "96d9c977fb85fc886ce25cb91022b6e2c958ddb8ba159537783cfaf850538b7f",
-        "96d9c977fb85fc886ce25cb91022b6e2c958ddb8ba159537783cfaf850538b7f"
-      ]
-    },
-    {
-      "id": "E-harvest",
-      "desc": "Harvest GitHub code-search hits for mcnemar/fisher_exact/wilcoxon, download source and attribute each defaulted call",
-      "log": "exactness-audit/paper/evidence/run-logs/h0_rate_run1.log",
-      "config": "exactness-audit/paper/evidence/runs/config_harvest.json",
-      "env": "exactness-audit/paper/evidence/runs/environment.txt",
-      "artifact": "exactness-audit/data/callsites/attribution.json",
-      "runs": 1,
-      "baseline": "negative control: 'def mcnemar_plot(' must not be attributed as own_def; library-check compares recomputed p with statsmodels/mlxtend at 0 difference",
-      "status": "completed 2026-11-17; 1 network harvest, attribution re-run deterministically; 1,943 calls parsed, 0 unparseable"
-    },
-    {
-      "id": "E-epmc",
-      "desc": "Scan 2,000 Europe PMC full texts for sentences reporting a McNemar statistic or p value and recompute the asymptotic p",
-      "log": "exactness-audit/paper/evidence/run-logs/h0_rate_run1.log",
-      "config": "exactness-audit/paper/evidence/runs/config_epmc.json",
-      "env": "exactness-audit/paper/evidence/runs/environment.txt",
-      "artifact": "exactness-audit/data/epmc_mcnemar_summary.json",
-      "runs": 1,
-      "baseline": "selftest with a known sentence (chi2=8.10, p=0.002 -> asymptotic 0.00443) and a p-only negative control",
-      "status": "completed 2026-11-17; 2,000 papers, 55 network failures recorded, 43 statistic-bearing sentences, 1 decision reversal"
-    }
-  ],
-  "claims": [
-    {
-      "id": "C-abstract-exact",
-      "text": "the exact path stays within nominal in all 20{,}540",
-      "experiment_ids": [
-        "E-h0"
-      ],
-      "locator": "L40"
-    },
-    {
-      "id": "C-abstract-wil",
-      "text": "where the exact test has no rejection region",
-      "experiment_ids": [
-        "E-wil"
-      ],
-      "locator": "L44"
-    },
-    {
-      "id": "C-enumerate",
-      "text": "We enumerate all $(n, r_1, c_1)$ with $n \\le 40$, giving 20{,}540 designs",
-      "experiment_ids": [
-        "E-h0"
-      ],
-      "locator": "L104"
-    },
-    {
-      "id": "C-tab-h0",
-      "text": "The exact path stays within nominal, which is a theorem and therefore also a check on the weights",
-      "experiment_ids": [
-        "E-h0"
-      ],
-      "locator": "L118"
-    },
-    {
-      "id": "C-mc-dir",
-      "text": "and it is consistent across all disagreements in both comparisons",
-      "experiment_ids": [
-        "E-grid"
-      ],
-      "locator": "L144"
-    },
-    {
-      "id": "C-wil-tab",
-      "text": "At $n=5$ the exact test has no rejection region at this level because its smallest attainable $p$ is 0.0625",
-      "experiment_ids": [
-        "E-wil"
-      ],
-      "locator": "L159"
-    },
-    {
-      "id": "C-wil-worst",
-      "text": "Across all $n$ the approximation's worst case is 1.25 times nominal, one order of magnitude below the $2\\times2$ case",
-      "experiment_ids": [
-        "E-wil"
-      ],
-      "locator": "L161"
-    },
-    {
-      "id": "C-wil-flip",
-      "text": "Across all $n$ the two paths disagree on 1{,}296 outcomes, all toward rejection",
-      "experiment_ids": [
-        "E-wil"
-      ],
-      "locator": "L178"
-    },
-    {
-      "id": "C-calls",
-      "text": "downloaded 1{,}495 distinct Python files, and parsed 1{,}943 calls",
-      "experiment_ids": [
-        "E-harvest"
-      ],
-      "locator": "L195"
-    },
-    {
-      "id": "C-excl",
-      "text": "The screening excluded 437 $k\\times k$ tables and 2 tables whose columns carry different sample sizes",
-      "experiment_ids": [
-        "E-epmc"
-      ],
-      "locator": "L257"
-    },
-    {
-      "id": "C-fp",
-      "text": "candidates were checked against the source text and all were false positives",
-      "experiment_ids": [
-        "E-epmc"
-      ],
-      "locator": "L261"
-    },
-    {
-      "id": "C-flip",
-      "text": "that $p$ is not attainable from this statistic, whose correct value is 0.144",
-      "experiment_ids": [
-        "E-epmc"
-      ],
-      "locator": "L283"
-    },
-    {
-      "id": "C-repro",
-      "text": "All numbers in this paper are regenerated from raw data by scripts in the",
-      "experiment_ids": [
-        "E-h0",
-        "E-wil",
-        "E-grid",
-        "E-harvest",
-        "E-epmc"
-      ],
-      "locator": "L349"
-    },
-    {
-      "id": "C-lit-absence",
-      "text": "43 sentences report a $\\chi^2$ statistic",
-      "kind": "literature",
-      "experiment_ids": [],
-      "locator": "L52"
-    }
-  ],
-  "note_scope": "Claims here are the sentences the reverse-coverage checker flags (STRONG_RE). Statements about what the released corpus does not fix are scoping/absence claims (kind=literature); measured statements point at the run that produced them."
+  {
+   "id": "E-wil",
+   "desc": "Compute the exact signed-rank null by convolution and compare with the normal approximation for n=4..30",
+   "log": "exactness-audit/paper/evidence/run-logs/wilcoxon_run1.log",
+   "config": "exactness-audit/paper/evidence/runs/config_wilcoxon.json",
+   "env": "exactness-audit/paper/evidence/runs/environment.txt",
+   "artifact": "exactness-audit/data/wilcoxon_h0_30.json",
+   "runs": 3,
+   "baseline": "the exact path is the reference; group=1 selftest reproduces the baseline output byte-for-byte",
+   "status": "completed 2026-11-17; 3 repeats byte-identical (sha256 bc0b3b0dfae11af...)",
+   "digests": [
+    "bc0b3b0dfae11af2081abdfcced15b0d7edd0acd43b6698091bb35c9d9e3688e",
+    "bc0b3b0dfae11af2081abdfcced15b0d7edd0acd43b6698091bb35c9d9e3688e",
+    "bc0b3b0dfae11af2081abdfcced15b0d7edd0acd43b6698091bb35c9d9e3688e"
+   ]
+  },
+  {
+   "id": "E-grid",
+   "desc": "Compare exact, Yates and uncorrect McNemar decisions over all b,c<=80",
+   "log": "exactness-audit/paper/evidence/run-logs/compare_run1.log",
+   "config": "exactness-audit/paper/evidence/runs/config_compare.json",
+   "env": "exactness-audit/paper/evidence/runs/environment.txt",
+   "artifact": "exactness-audit/data/mcnemar_grid.csv",
+   "runs": 3,
+   "baseline": "the exact path is the reference; selftest checks a known b=0,c=4 disagreement",
+   "status": "completed 2026-11-17; 3 repeats byte-identical (sha256 96d9c977fb85fc8...)",
+   "digests": [
+    "96d9c977fb85fc886ce25cb91022b6e2c958ddb8ba159537783cfaf850538b7f",
+    "96d9c977fb85fc886ce25cb91022b6e2c958ddb8ba159537783cfaf850538b7f",
+    "96d9c977fb85fc886ce25cb91022b6e2c958ddb8ba159537783cfaf850538b7f"
+   ]
+  },
+  {
+   "id": "E-harvest",
+   "desc": "Harvest GitHub code-search hits for mcnemar/fisher_exact/wilcoxon, download source and attribute each defaulted call",
+   "log": "exactness-audit/paper/evidence/run-logs/h0_rate_run1.log",
+   "config": "exactness-audit/paper/evidence/runs/config_harvest.json",
+   "env": "exactness-audit/paper/evidence/runs/environment.txt",
+   "artifact": "exactness-audit/data/callsites/attribution.json",
+   "runs": 1,
+   "baseline": "negative control: 'def mcnemar_plot(' must not be attributed as own_def; library-check compares recomputed p with statsmodels/mlxtend at 0 difference",
+   "status": "completed 2026-11-17; 1 network harvest, attribution re-run deterministically; 1,943 calls parsed, 0 unparseable"
+  },
+  {
+   "id": "E-epmc",
+   "desc": "Scan 2,000 Europe PMC full texts for sentences reporting a McNemar statistic or p value and recompute the asymptotic p",
+   "log": "exactness-audit/paper/evidence/run-logs/h0_rate_run1.log",
+   "config": "exactness-audit/paper/evidence/runs/config_epmc.json",
+   "env": "exactness-audit/paper/evidence/runs/environment.txt",
+   "artifact": "exactness-audit/data/epmc_mcnemar_summary.json",
+   "runs": 1,
+   "baseline": "selftest with a known sentence (chi2=8.10, p=0.002 -> asymptotic 0.00443) and a p-only negative control",
+   "status": "completed 2026-11-17; 2,000 papers, 55 network failures recorded, 43 statistic-bearing sentences, 1 decision reversal"
+  }
+ ],
+ "claims": [
+  {
+   "id": "C-abstract-exact",
+   "text": "the exact path stays within nominal in all 20{,}540",
+   "experiment_ids": [
+    "E-h0"
+   ],
+   "locator": "L40"
+  },
+  {
+   "id": "C-abstract-wil",
+   "text": "where the exact test has no rejection region",
+   "experiment_ids": [
+    "E-wil"
+   ],
+   "locator": "L44"
+  },
+  {
+   "id": "C-enumerate",
+   "text": "We enumerate all $(n, r_1, c_1)$ with $n \\le 40$, giving 20{,}540 designs",
+   "experiment_ids": [
+    "E-h0"
+   ],
+   "locator": "L104"
+  },
+  {
+   "id": "C-tab-h0",
+   "text": "The exact path stays within nominal, which is a theorem and therefore also a check on the weights",
+   "experiment_ids": [
+    "E-h0"
+   ],
+   "locator": "L118"
+  },
+  {
+   "id": "C-mc-dir",
+   "text": "and it is consistent across all disagreements in both comparisons",
+   "experiment_ids": [
+    "E-grid"
+   ],
+   "locator": "L144"
+  },
+  {
+   "id": "C-wil-tab",
+   "text": "At $n=5$ the exact test has no rejection region at this level because its smallest attainable $p$ is 0.0625",
+   "experiment_ids": [
+    "E-wil"
+   ],
+   "locator": "L159"
+  },
+  {
+   "id": "C-wil-worst",
+   "text": "Across all $n$ the approximation's worst case is 1.25 times nominal, about a factor of $5.3$ below the $2\\times2$ case's $6.7$ times",
+   "experiment_ids": [
+    "E-wil"
+   ],
+   "locator": "L161"
+  },
+  {
+   "id": "C-wil-flip",
+   "text": "Across all $n$ the two paths disagree on 1{,}296 outcomes, all toward rejection",
+   "experiment_ids": [
+    "E-wil"
+   ],
+   "locator": "L178"
+  },
+  {
+   "id": "C-calls",
+   "text": "downloaded 1{,}495 distinct Python files, and parsed 1{,}943 calls",
+   "experiment_ids": [
+    "E-harvest"
+   ],
+   "locator": "L195"
+  },
+  {
+   "id": "C-excl",
+   "text": "The screening excluded 437 $k\\times k$ tables and 2 tables whose columns carry different sample sizes",
+   "experiment_ids": [
+    "E-epmc"
+   ],
+   "locator": "L257"
+  },
+  {
+   "id": "C-fp",
+   "text": "candidates were checked against the source text and all were false positives",
+   "experiment_ids": [
+    "E-epmc"
+   ],
+   "locator": "L261"
+  },
+  {
+   "id": "C-flip",
+   "text": "that $p$ is not attainable from this statistic, whose correct value is 0.144",
+   "experiment_ids": [
+    "E-epmc"
+   ],
+   "locator": "L283"
+  },
+  {
+   "id": "C-repro",
+   "text": "All numbers in this paper are regenerated from raw data by scripts in the",
+   "experiment_ids": [
+    "E-h0",
+    "E-wil",
+    "E-grid",
+    "E-harvest",
+    "E-epmc"
+   ],
+   "locator": "L349"
+  },
+  {
+   "id": "C-lit-absence",
+   "text": "43 sentences report a $\\chi^2$ statistic",
+   "kind": "literature",
+   "experiment_ids": [],
+   "locator": "L52"
+  }
+ ],
+ "note_scope": "Claims here are the sentences the reverse-coverage checker flags (STRONG_RE). Statements about what the released corpus does not fix are scoping/absence claims (kind=literature); measured statements point at the run that produced them."
 }

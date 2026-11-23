@@ -131,23 +131,23 @@
   },
   {
    "path": "paper/audit_numbers.py",
-   "bytes": 29956,
-   "sha256": "4307e66367eae6824aef1084e41908c3a55ca2a5ba2354c6ad7761422f02e5b4"
+   "bytes": 30104,
+   "sha256": "ee7a454b165410c2d2f21c8555c65f27eb512d7b656d7c5bca6a025c200699e0"
   },
   {
    "path": "paper/evidence/exactness-src.tar.gz.sha256",
    "bytes": 87,
-   "sha256": "e3849e364c93d4ea098dec567919afba6664b4b456499c3ebb3b823ab8c77958"
+   "sha256": "54aac91afe64f713058153eb7c2a22ccdcd500605848ed8938dbd3fa740bdf8d"
   },
   {
    "path": "paper/evidence/exactness-src.zip.sha256",
    "bytes": 84,
-   "sha256": "a8456b73985075328979d1d1d509d9a0866007a18f0c7a2701a10ade994607fc"
+   "sha256": "ea87b865cccada64e6551931afa11a697ca8d52147431bd9659c0adb61146f29"
   },
   {
    "path": "paper/evidence/figure_trace_manifest_exactness.json",
-   "bytes": 4340,
-   "sha256": "2c559321afeeeb77d7f1b6d2f3960f989c67614d8bee4b0041167f184af6b0f1"
+   "bytes": 4356,
+   "sha256": "83123832ade9c70094f42a4c4d234c6d59a93278507ef4d57daaaca5970bf0b3"
   },
   {
    "path": "paper/evidence/gate1_final.json",
@@ -161,8 +161,8 @@
   },
   {
    "path": "paper/evidence/gate2_final.json",
-   "bytes": 5985,
-   "sha256": "e8d4378662b0f2a1f192cc6560808c101bdeacc1f3a4823aee2d0d2b599374f2"
+   "bytes": 6000,
+   "sha256": "39cde2ff2b9628571b53f7c17da7058998ed72a3c758dffcdf94d6e5dfc13d03"
   },
   {
    "path": "paper/evidence/gate2_provenance.json",
@@ -176,8 +176,8 @@
   },
   {
    "path": "paper/evidence/gate3_final.json",
-   "bytes": 4065,
-   "sha256": "bc4c3a2ed257ee1e2b009a2650d5978d42680331ad249142292cadec5942b9d6"
+   "bytes": 4082,
+   "sha256": "77358c5d05866c2889f81370fc5b47c91fea9195b14509b47dd4aaf3e1d9dbfa"
   },
   {
    "path": "paper/evidence/integrity_declaration_exactness.json",
@@ -216,8 +216,8 @@
   },
   {
    "path": "paper/evidence/provenance_declaration_exactness.json",
-   "bytes": 7976,
-   "sha256": "ef989af06088d5a449c26d90ae35df6d5979c279366f3ded5ea4d953f16d052e"
+   "bytes": 7435,
+   "sha256": "1fb36de390b428703c109619acf912b98071890e0f52598017fb0f3991513f37"
   },
   {
    "path": "paper/evidence/run-logs/compare_run1.log",
@@ -301,8 +301,8 @@
   },
   {
    "path": "paper/main.tex",
-   "bytes": 29495,
-   "sha256": "8bcd4bd4a7ef920c73f101b499bfec65df5d40030bf655a0f218beb72dd2a3cf"
+   "bytes": 29510,
+   "sha256": "d29d4004dbb1448e51edcb1ee360cfa07afaedda69563238841a4f1cc0c79015"
   },
   {
    "path": "paper/prior_work_claims.py",

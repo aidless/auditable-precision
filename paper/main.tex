@@ -32,9 +32,12 @@
 
 \begin{abstract}
 Whether a significance test was computed exactly or by asymptotic approximation
-is hidden by library APIs and reporting conventions. We measure both and give
-three reporting standards a call-site census must meet; each changes a less
-careful study's conclusion.
+is hidden by library APIs and reporting conventions. We do not only measure this
+cost; we turn it into a transferable reporting standard. We enumerate the exact
+cost, attribute a public call-site census, and show that three minimum standards
+--- attribute each call, record the default's affordance, report both a per-design
+and a pooled summary --- each change a less careful study's conclusion and together
+form a checkable specification other audits can apply.
 
 Enumerating every $2\times2$ table with $n\le 40$ (20{,}540 designs) under a
 hypergeometric null gives each path's realised type-I error rate: the uncorrected $\chi^2$ exceeds nominal in 42.3\% of designs,
@@ -47,12 +50,15 @@ the exact test has no rejection region.
 We parse 1{,}943 calls from public Python repositories, discard the 154 that sit
 in strings, docstrings or comments, and attribute the 1{,}272 whose path is
 selectable in executable code. The headline share of defaulted McNemar calls, 85.3\%,
-collapses to 0.4\% under attribution: 314 of the 405 are authors' own
-implementations, 277 carrying exact-test traces. The family where the path is least visible is Wilcoxon: 390 of 797 calls
-(48.9\%) resolve to a library default forwarding to \texttt{scipy}'s
+falls to a lower bound of 0.4\% among calls we can attribute to a library default,
+because 87 are unattributable and some own implementations have no
+exact-test trace: 314 of the 405 are authors' own implementations, 277 carrying
+exact-test traces. The family where the path is least visible is Wilcoxon: 390 of 797
+calls (48.9\%) resolve to a string-valued default, \texttt{scipy}'s
 \texttt{method='auto'}. Unlike a boolean \texttt{exact}, this string hides a
 branch --- \texttt{auto} picks the exact test for short untied samples and the
-asymptotic test otherwise, so the defaults differ in affordance.
+asymptotic test otherwise. We do not observe which branch those calls took, so
+this is a visibility difference, not a count of approximations run.
 
 The literature loses reportability rather than arithmetic. Across 2{,}000 texts,
 43 sentences report a $\chi^2$ statistic (one reversal, 35 of 43 within 0.005),
@@ -76,7 +82,7 @@ three questions that are usually merged.
 property of the test, computable without data. We enumerate the exact null
 distribution and report the realised type-I error rate per design.
 
-\emph{Second}, who is actually exposed? Counting call sites that omit a
+\emph{Second}, which calls actually reach a library default? Counting call sites that omit a
 precision argument answers the wrong question, because a call that omits the
 argument may not be calling a library at all. We attribute every call to the
 implementation it resolves to before reporting any share.
@@ -93,7 +99,19 @@ do reach instead is a string value buried in a signature --- \texttt{scipy}'s
 \texttt{method='auto'} --- whose exact-or-asymptotic path is decided at call time
 by sample size and ties and is invisible at the call site. And in the
 literature, the arithmetic is largely right while the reporting is largely
-unauditable.
+unauditable. Paired tests are the standard comparison tool in machine-learning
+evaluation, so a default whose path is hidden from the call site is a
+reproducibility concern for model comparisons, not only for the statistics
+literature.
+
+\paragraph{What we contribute.} Beyond the three findings above, the paper
+contributes a positive, portable artifact: a call-site reporting standard
+(Sec.~\ref{sec:standards}) that any audit of a statistical default can apply.
+Its three clauses are each derived from a measurement in this paper and each is
+shown to change a naive conclusion (Table~\ref{tab:census}), so the standard is
+checkable rather than advisory --- a later census can state which clauses it
+satisfied and which it violated. This is the contribution a reader can reuse
+without adopting our conclusions.
 
 \section{What the approximation costs}
 \label{sec:cost}
@@ -195,7 +213,7 @@ $n\ge 8$, so its approximation is off by at most 1.25 times. Risk tracks
 discreteness, not approximation as such, and the two families differ by an order
 of magnitude.
 
-\section{Who is exposed}
+\section{Which calls reach a library default}
 \label{sec:exposed}
 
 \subsection{Harvest}
@@ -224,10 +242,13 @@ a definition check, in that order of precedence: a file defining
 \caption{Attribution of calls that pass no precision argument, restricted to
 executable code (strings, docstrings and comments removed). The McNemar
 headline collapses: 314 of 405 are authors' own implementations and only 2 reach
-a library whose default is an approximating test. The Wilcoxon default is
-reached by 390 calls that resolve to \texttt{scipy}'s \texttt{method='auto'}
-(or to \texttt{pingouin}, which forwards to it), whose exact-or-asymptotic path
-depends on sample size and ties and is not visible at the call site.}
+a library whose default is an approximating test; 87 are unattributable, so the
+2/405 share is a lower bound. The Wilcoxon row counts 390 calls that resolve to a
+\textit{conditional} string default --- \texttt{scipy}'s \texttt{method='auto'}
+(or \texttt{pingouin}, which forwards to it). Because the call metadata records no
+sample size, these are calls whose path is invisible at the call site, not calls
+observed to run an approximation: \texttt{auto} selects the exact test for short
+untied samples.}
 \label{tab:attrib}
 \begin{tabular}{lrr}
 \toprule
@@ -238,7 +259,7 @@ Pass a precision argument & 70 & 361 \\
 Pass none (raw share) & 405 (85.3\%) & 436 (54.7\%) \\
 \quad own implementation in file & 314 & 46 \\
 \quad \quad of which carry exact-test traces & 277 & 28 \\
-\quad approximating library default reached & 2 & 390 \\
+\quad library default reached (path not determined) & 2 & 390 \\
 \quad exact library default reached & 2 & 0 \\
 \quad unattributable & 87 & 0 \\
 \bottomrule
@@ -360,8 +381,14 @@ hide from a reader. \emph{Outcome}: the earlier audit counted promotion decision
 flipped at one threshold; this paper counts realised type-I error per design and
 the significant sentences in the published record that outside readers have to
 take on trust.
-The shared statistical fact --- the uncorrected $\chi^2$ path is one-sided
-anti-conservative --- is background here, not a new finding. What is new is the
+A related line of work studies how researchers choose and report significance
+tests. \citet{dror2018} catalogue valid test choices for NLP and show that test
+selection is frequently inappropriate; \citet{nuijten2016} quantify reporting
+errors in psychology. This paper is complementary: rather than asking whether a
+chosen test is appropriate, we ask whether the report and the call site let a
+reader tell \emph{which} test was computed at all. The shared statistical fact ---
+the uncorrected $\chi^2$ path is one-sided anti-conservative --- is background
+here, not a new finding. What is new is the
 exposure estimate after resolving each call to its implementation (85.3\% naive
 McNemar default share collapses to 0.4\%) and the observation that the practically
 exposed default is a string-valued \texttt{method='auto'}, which neither a
@@ -382,7 +409,7 @@ signature. Venues can require that a paired test report the discordant counts,
 which is the only form in which an outside reader can recompute the test; the 167
 sentences above would each become checkable with one added clause.
 
-\subsection{Three minimum reporting standards}
+\subsection{Three minimum reporting standards}\label{sec:standards}
 
 The narrowness of the result above is not only a fact about two test families. It
 is a fact about how call-site censuses are reported, and it can be stated as three
@@ -408,10 +435,10 @@ Standard & Naive summary & With standard applied & Effect \\
 \midrule
 C1 attribution
   & McNemar default 85.3\%
-  & 0.4\% reach an approximating library
+  & 0.4\% reach a library default (lower bound)
   & $\times 202$ fewer \\
   & Wilcoxon default 54.7\%
-  & 48.9\% reach scipy's \texttt{auto}
+  & 48.9\% hit a conditional \texttt{auto} default
   & $\times 1.1$ fewer \\
 \midrule
 C2 path visibility
@@ -435,8 +462,10 @@ implementation it reaches: a definition in the same file, a library, or
 unattributable. Without this, a share of defaults measures how much code exists
 rather than how much approximation is reached. The measurement is cheap --- a
 file-level import and definition scan after removing non-executable calls --- and it changes the McNemar reading from
-85.3\% to 0.4\%, while changing the Wilcoxon reading from 54.7\% to 48.9\%.
-A census reporting only the naive share would have named the wrong family.
+85.3\% to a lower bound of 0.4\%, while changing the Wilcoxon reading from
+54.7\% to 48.9\% calls hitting a conditional string default --- not 48.9\%
+approximations run. A census reporting only the naive share would have named the
+wrong family.
 
 \textbf{C2 --- path visibility.} Report whether the default path is selected by a
 boolean named after the path (\texttt{exact=False}) or by a string value
@@ -446,8 +475,10 @@ and 2 to an exact one --- against 390 to the string default, and it finds 277
 files carrying traces of an exact binomial tail rather than reliance on the
 boolean. The string's path is conditional: \texttt{auto}
 resolves to the exact test for short samples without ties, so the call site
-does not reveal which computation actually ran. A census that pools the two does not state that
-contrast, which is the only predictive part of the result.
+does not reveal which computation actually ran; we do not observe the sample size
+at those calls, so 390 is a count of opaque defaults, not of approximations executed.
+A census that pools the two does not state that contrast, which is the only
+predictive part of the result.
 
 \textbf{C3 --- two summaries.} For a design-level quantity, report the per-design
 rate and the pooled rate separately. Our own first pass at the McNemar grid
@@ -472,9 +503,12 @@ or the tooling we audited.
         path is default. \texttt{scipy.stats.wilcoxon} selects its path by
         \texttt{method='auto'}, so the default is a string, not a flag, and
         reading the signature is the only way to see it. Passing
-        \texttt{method='exact'} is a one-word change and it is what
-        Section~\ref{sec:cost} measures as safe across every untied design
-        with $n \le 30$ that we tested.
+        \texttt{method='exact'} is a one-word change; Section~\ref{sec:cost}
+        measures its realised level as within nominal across the untied designs
+        with $n \le 30$ that we tested. ``Within nominal'' is a size statement,
+        not a power statement: at $n=5$ the exact test has no rejection region at
+        $\alpha=0.05$ (its smallest attainable $p$ is 0.0625, Table~\ref{tab:wilcoxon}),
+        so an exact path can be size-safe yet unable to reject.
   \item \textbf{For reading a paper.} A paired test is recomputable only if the
         discordant counts are reported. If a paper gives $\chi^2$ and $p$ but not
         $(b,c)$, the test is not checkable, and the honest reading is that the
@@ -559,6 +593,11 @@ percentages.
 Yates, F. (1934).
 Contingency tables involving small numbers and the $\chi^2$ test.
 \emph{Journal of the Royal Statistical Society}, 1(2), 217--235.
+
+\bibitem[Dror \& Reichart(2018)]{dror2018}
+Dror, R. and Reichart, R. (2018).
+Appendix --- Recommended Statistical Significance Tests for NLP Tasks.
+\emph{arXiv:1809.01448}.
 
 \bibitem[Nuijten et al.(2016)]{nuijten2016}
 Nuijten, M. B., Hartgerink, C. H. J., van Assen, M. A. L. M., Epskamp, S., and

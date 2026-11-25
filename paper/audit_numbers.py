@@ -294,6 +294,7 @@ DECLARED = {
     "48": "Behavior Research Methods volume", "1985": "first year of the survey window",
     "2013": "last year of the survey window", "2016": "Nuijten et al. year",
     "1934": "Yates year", "1947": "McNemar year", "2026": "the prior audit's year",
+    "2018": "Dror & Reichart year", "1809.01448": "arXiv id of Dror & Reichart 2018",
     "0.15": "statsmodels version 0.15.0", "0.18": "scipy version 1.18.1",
     "1.18": "the scipy minor version the paper names", "1": "a version component",
     "0.25": "mlxtend version 0.25.0", "8283943": "the prior submission record id",

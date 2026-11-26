@@ -31,36 +31,33 @@
 \maketitle
 
 \begin{abstract}
-Whether a significance test was computed exactly or by asymptotic approximation
-is hidden by library APIs and reporting conventions. We do not only measure this
-cost; we turn it into a transferable reporting standard. We enumerate the exact
+Whether a significance test ran exactly or by asymptotic approximation is
+hidden by library APIs and reporting conventions. We enumerate the exact
 cost, attribute a public call-site census, and show that three minimum standards
 --- attribute each call, record the default's affordance, report both a per-design
-and a pooled summary --- each change a less careful study's conclusion and together
-form a checkable specification other audits can apply.
+and a pooled summary --- each change a less careful study's conclusion and form a checkable
+specification.
 
 Enumerating every $2\times2$ table with $n\le 40$ (20{,}540 designs) under a
-hypergeometric null gives each path's realised type-I error rate: the uncorrected $\chi^2$ exceeds nominal in 42.3\% of designs,
+hypergeometric null gives each path's type-I error rate: the uncorrected $\chi^2$ exceeds nominal in 42.3\% of designs,
 up to 6.7 times at $n=4$, while the exact path stays within nominal in all
-20{,}540. The pooled rate, 0.0472, is below nominal and would have hidden this
-entirely; reporting both is the first standard, one we failed ourselves. For
+20{,}540. The pooled rate, 0.0472, is below nominal and would have hidden this;
+reporting both is the first standard, one we failed ourselves. For
 Wilcoxon the normal approximation peaks at 1.25 times nominal at $n=5$, where
 the exact test has no rejection region.
 
-We parse 1{,}943 calls from public Python repositories, discard the 154 that sit
-in strings, docstrings or comments, and attribute the 1{,}272 whose path is
-selectable in executable code. The headline share of defaulted McNemar calls, 85.3\%,
+We parse 1{,}943 calls from public repositories, discard 154 in strings,
+docstrings or comments, and attribute the 1{,}272 whose path is selectable. The headline share of defaulted McNemar calls, 85.3\%,
 falls to a lower bound of 0.4\% among calls we can attribute to a library default,
 because 87 are unattributable and some own implementations have no
 exact-test trace: 314 of the 405 are authors' own implementations, 277 carrying
-exact-test traces. The family where the path is least visible is Wilcoxon: 390 of 797
+exact-test traces. Wilcoxon is least visible: 390 of 797
 calls (48.9\%) resolve to a string-valued default, \texttt{scipy}'s
-\texttt{method='auto'}. Unlike a boolean \texttt{exact}, this string hides a
-branch --- \texttt{auto} picks the exact test for short untied samples and the
-asymptotic test otherwise. We do not observe which branch those calls took, so
-this is a visibility difference, not a count of approximations run.
+\texttt{method='auto'}, which hides a branch rather than naming one. We do not
+observe which branch those calls took, so this counts visibility, not
+approximations run.
 
-The literature loses reportability rather than arithmetic. Across 2{,}000 texts,
+The literature loses reportability, not arithmetic. Across 2{,}000 texts,
 43 sentences report a $\chi^2$ statistic (one reversal, 35 of 43 within 0.005),
 while 167 significant conclusions in 107 papers report only a bare $p$ value,
 omitting the discordant counts needed to check it.

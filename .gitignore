@@ -59,3 +59,7 @@ paper/main.fls
 paper/main.synctex.gz
 texput.log
 data/fetch1000.log
+# submission variants are built from paper/ (sources only, never committed)
+paper-anon/
+paper-preprint/
+dist/
